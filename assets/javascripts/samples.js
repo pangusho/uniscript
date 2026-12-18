@@ -42,7 +42,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Chinese',
 		notes: [
 			'Mandarin phonemic mapping. Every vowel-initial syllable starts with a glottal stop <code>q</code>, including Pinyin <code>y-</code>, <code>w-</code>, and bare vowels (e.g., <code>ér</code> → <code>qE2Z</code>).',
-			'The palatals <code>j</code>, <code>q</code>, and <code>x</code> preserve the historical jiānyīn/tuányīn (尖团音) distinction: jiānyīn words follow <code>z, c, s</code> (<code>D, T, s</code>; e.g., 心 → <code>si1n</code>), while tuányīn words follow <code>g, k, h</code> (<code>g, k, K</code>; e.g., 权 → <code>kua2n</code>, 兄 → <code>KiU1x</code>, 系 → <code>Ki4</code>).',
+			'The palatals <code>j</code>, <code>q</code>, and <code>x</code> preserve the historical jiānyīn/tuányīn (尖/团) distinction: jiānyīn (尖) words merge with <code>z, c, s</code> (<code>D, T, s</code>; e.g., 心 → <code>si1n</code>), while tuányīn (团) words merge with <code>g, k, h</code> (<code>g, k, K</code>; e.g., 权 → <code>kua2n</code>, 兄 → <code>KiU1x</code>, 系 → <code>Ki4</code>).',
 			'The syllabic <code>-i</code>* after <code>z, c, s, zh, ch, sh, r</code> is written <code>I</code>. Tones are marked with <code>1</code>–<code>4</code>, and the neutral tone is left unmarked (<code>mEn</code>, <code>dE</code>).',
 		],
 		tables: [
@@ -52,20 +52,24 @@ const SAMPLE_LANGUAGES = [
 				items: [
 					['b', 'b'], ['p', 'p'], ['m', 'm'], ['f', 'f'],
 					['d', 'd'], ['t', 't'], ['n', 'n'], ['l', 'l'],
-					['g', 'g'], ['k', 'k'], ['h', 'K'],
-					['j\n(tuán)', 'g'], ['q\n(tuán)', 'k'], ['x\n(tuán)', 'K'],
+					['g\nj (团)', 'g'], ['k\nq (团)', 'k'], ['h\nx (团)', 'K'],
 					['zh', 'j'], ['ch', 'c'], ['sh', 'S'], ['r', 'Z'],
-					['z', 'D'], ['c', 'T'], ['s', 's'],
-					['j\n(jiān)', 'D'], ['q\n(jiān)', 'T'], ['x\n(jiān)', 's'],
-					['∅\n(vowel-init.)', 'q'],
+					['z\nj (尖)', 'D'], ['c\nq (尖)', 'T'], ['s\nx (尖)', 's'],
+					['∅\n(vowel-init.)', 'q'], ['-ng', 'x'],
 				],
 			},
 			{
-				title: 'Vowels, coda & tones',
-				sourceLabel: 'Pinyin / Tone',
+				title: 'Vowels',
+				sourceLabel: 'Pinyin',
 				items: [
 					['a', 'a'], ['o', 'O'], ['e', 'E'], ['i', 'i'], ['u', 'U'], ['ü', 'u'],
-					['-i*', 'I'], ['-ng', 'x'],
+					['-i*', 'I'],
+				],
+			},
+			{
+				title: 'Tones',
+				sourceLabel: 'Tone',
+				items: [
 					['ā', '1', true], ['á', '2', true], ['ǎ', '3', true], ['à', '4', true],
 				],
 			},
@@ -182,22 +186,22 @@ const SAMPLE_LANGUAGES = [
 		],
 		tables: [
 			{
-				title: 'Alphabet',
+				title: 'Consonants',
 				sourceLabel: 'Greek',
 				items: [
-					['α', 'a'], ['β', 'v'], ['γ', 'G'], ['δ', 'D'], ['ε', 'e'],
-					['ζ', 'z'], ['η', 'i'], ['θ', 'T'], ['ι', 'i'], ['κ', 'k'],
-					['λ', 'l'], ['μ', 'm'], ['ν', 'n'], ['ξ', 'ks'], ['ο', 'O'],
-					['π', 'p'], ['ρ', 'r'], ['σ / ς', 's'], ['τ', 't'], ['υ', 'u'],
-					['φ', 'f'], ['χ', 'K'], ['ψ', 'ps'], ['ω', 'O'],
+					['β', 'v'], ['γ', 'G'], ['δ', 'D'], ['ζ', 'z'], ['θ', 'T'],
+					['κ', 'k'], ['λ', 'l'], ['μ', 'm'], ['ν', 'n'], ['ξ', 'ks'],
+					['π', 'p'], ['ρ', 'r'], ['σ / ς', 's'], ['τ', 't'], ['φ', 'f'],
+					['χ', 'K'], ['ψ', 'ps'],
 				],
 			},
 			{
-				title: 'Vowel digraphs & stress',
+				title: 'Vowels & stress',
 				sourceLabel: 'Greek',
 				items: [
-					['αι', 'e'], ['ει', 'i'], ['οι', 'u'], ['υι', 'u'], ['ου', 'U'],
-					['αυ', 'aw'], ['ευ', 'ew'], ['ηυ', 'iw'], ['stress', '1', true],
+					['α', 'a'], ['ε, αι', 'e'], ['η, ι, ει', 'i'], ['ο, ω', 'O'],
+					['υ, οι, υι', 'u'], ['ου', 'U'], ['αυ', 'aw'], ['ευ', 'ew'],
+					['ηυ', 'iw'], ['stress', '1', true],
 				],
 			},
 		],
@@ -213,10 +217,10 @@ const SAMPLE_LANGUAGES = [
 		],
 		tables: [
 			{
-				title: 'Consonants',
+				title: 'Consonants & nasalization',
 				sourceLabel: 'Devanagari',
 				items: [
-					['क', 'k'], ['ख', 'kq'], ['ग', 'g'], ['घ', 'gq'], ['ङ', 'x'],
+					['क', 'k'], ['ख', 'kq'], ['ग', 'g'], ['घ', 'gq'], ['ङ\nं / ँ', 'x'],
 					['च', 'c'], ['छ', 'cq'], ['ज', 'j'], ['झ', 'jq'], ['ञ', 'N'],
 					['ट', 't'], ['ठ', 'tq'], ['ड', 'd'], ['ढ', 'dq'], ['ण', 'n1'],
 					['त', 'T'], ['थ', 'Tq'], ['द', 'D'], ['ध', 'Dq'], ['न', 'n'],
@@ -233,12 +237,11 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 			{
-				title: 'Vowels & nasalization',
+				title: 'Vowels',
 				sourceLabel: 'Devanagari',
 				items: [
 					['अ', 'A'], ['आ', 'A2'], ['इ', 'i'], ['ई', 'i2'], ['उ', 'U'], ['ऊ', 'U2'],
 					['ऋ', 'ri'], ['ए', 'e'], ['ऐ', 'e3'], ['ओ', 'O'], ['औ', 'O3'],
-					['ं / ँ', 'x'],
 				],
 			},
 		],
@@ -258,7 +261,7 @@ const SAMPLE_LANGUAGES = [
 				items: [
 					['b', 'b'], ['c', 'T'], ['cs', 'c'], ['d', 'd'], ['dz', 'D'],
 					['dzs', 'j'], ['f', 'f'], ['g', 'g'], ['gy', 'G'], ['h', 'h'],
-					['j', 'y'], ['k', 'k'], ['l', 'l'], ['ly', 'y'], ['m', 'm'],
+					['j, ly', 'y'], ['k', 'k'], ['l', 'l'], ['m', 'm'],
 					['n', 'n'], ['ny', 'N'], ['p', 'p'], ['r', 'r'], ['s', 'S'],
 					['sz', 's'], ['t', 't'], ['ty', 'K'], ['v', 'v'], ['z', 'z'], ['zs', 'Z'],
 				],
@@ -370,7 +373,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Navajo',
 		notes: [
 			'Ejective consonants are followed by <code>q</code>, and vowel-initial words also begin with <code>q</code>. Labialized velars combine with <code>w</code> (e.g., <code>hw</code> → <code>Kw</code>). Both <code>h</code> and <code>x</code> are written <code>K</code> throughout, as they represent a single phoneme (/x/).',
-			'Lateral affricates are written as single letters by adding a bar (<code>2</code> or <code>4</code>) to <code>t</code> or <code>d</code>. Long vowels are doubled (<code>aa</code> → <code>AA</code>, <code>į́į́</code> → <code>i14i14</code>).',
+			'Lateral affricates are written as single letters by adding a bar (<code>2</code> or <code>4</code>) to <code>t</code> or <code>d</code>. High tone and nasalization combine (e.g., <code>į́</code> → <code>i14</code>), and long vowels are doubled (<code>aa</code> → <code>AA</code>, <code>į́į́</code> → <code>i14i14</code>).',
 		],
 		tables: [
 			{
@@ -390,7 +393,7 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Navajo',
 				items: [
 					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'],
-					['high\ná, é, í, ó', '1', true], ['nasal\ną, ę, į, ǫ', '4', true], ['high+nasal\ną́, ę́, į́, ǫ́', '14', true],
+					['high\ná, é, í, ó', '1', true], ['nasal\ną, ę, į, ǫ', '4', true],
 				],
 			},
 		],
@@ -471,10 +474,10 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Cyrillic',
 				items: [
 					['б', 'b'], ['в', 'v'], ['г', 'g'], ['д', 'd'], ['ж', 'Z'],
-					['з', 'z'], ['й', 'y'], ['к', 'k'], ['л', 'l'], ['м', 'm'],
+					['з', 'z'], ['й, ь', 'y'], ['к', 'k'], ['л', 'l'], ['м', 'm'],
 					['н', 'n'], ['п', 'p'], ['р', 'r'], ['с', 's'], ['т', 't'],
 					['ф', 'f'], ['х', 'K'], ['ц', 'T'], ['ч', 'c'], ['ш', 'S'],
-					['щ', 'S2'], ['ъ', 'w'], ['ь', 'y'],
+					['щ', 'S2'], ['ъ', 'w'],
 				],
 			},
 			{
@@ -552,7 +555,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Thai',
 		notes: [
 			'Thai’s three-way stop series is represented using voiced/unvoiced pairs and fricatives: aspirated /pʰ, tʰ, kʰ/ are written <code>p, T, k</code>, tenuis /p, t, k/ are written <code>b, D, g</code>, and voiced /b, d/ are written <code>v, z</code>. Syllable-final stops neutralize to <code>b</code> (/p/), <code>D</code> (/t/), and <code>g</code> (/k/), and final nasals to <code>m</code>, <code>n</code>, and <code>x</code>.',
-			'Long vowels are written doubled, with the tone mark on the second vowel. Mid tone is left unmarked, and <code>1</code>–<code>4</code> mark high, rising, low, and falling tones. Open-syllable Thai vowel forms are shown below (closed syllables use shortened variants such as <code>◌ั</code> and <code>◌็</code>, and short /o/ is unwritten). The sample uses a simplified version of Article 1.',
+			'Long vowels are written doubled, with the tone mark on the second vowel. Mid tone is left unmarked, and <code>1</code>–<code>4</code> mark high, rising, low, and falling tones. Open-syllable Thai vowel forms are shown using <code>อ</code> as a placeholder consonant (closed syllables use shortened variants such as <code>อั</code> and <code>อ็</code>, and short /o/ is unwritten). The sample uses a simplified version of Article 1.',
 		],
 		tables: [
 			{
@@ -567,22 +570,23 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 			{
-				title: 'Vowels (short & long)',
+				title: 'Vowels & diphthongs',
 				sourceLabel: 'Thai / IPA',
 				items: [
-					['◌ะ\n/a/', 'A'], ['◌ิ\n/i/', 'i'], ['◌ึ\n/ɯ/', 'I'], ['◌ุ\n/u/', 'U'],
-					['เ◌ะ\n/e/', 'e'], ['แ◌ะ\n/ɛ/', 'a'], ['โ◌ะ\n/o/', 'O'], ['เ◌าะ\n/ɔ/', 'o'], ['เ◌อะ\n/ɤ/', 'E'],
-					['◌า\n/aː/', 'AA'], ['◌ี\n/iː/', 'ii'], ['◌ือ\n/ɯː/', 'II'], ['◌ู\n/uː/', 'UU'],
-					['เ◌\n/eː/', 'ee'], ['แ◌\n/ɛː/', 'aa'], ['โ◌\n/oː/', 'OO'], ['◌อ\n/ɔː/', 'oo'], ['เ◌อ\n/ɤː/', 'EE'],
+					['อะ\n/a/', 'A'], ['อา\n/aː/', 'AA'], ['อิ\n/i/', 'i'], ['อี\n/iː/', 'ii'],
+					['อึ\n/ɯ/', 'I'], ['อือ\n/ɯː/', 'II'], ['อุ\n/u/', 'U'], ['อู\n/uː/', 'UU'],
+					['เอะ\n/e/', 'e'], ['เอ\n/eː/', 'ee'], ['แอะ\n/ɛ/', 'a'], ['แอ\n/ɛː/', 'aa'],
+					['โอะ\n/o/', 'O'], ['โอ\n/oː/', 'OO'], ['เอาะ\n/ɔ/', 'o'], ['ออ\n/ɔː/', 'oo'],
+					['เออะ\n/ɤ/', 'E'], ['เออ\n/ɤː/', 'EE'],
+					['เอียะ\n/ia/', 'iA'], ['เอีย\n/iːa/', 'iiA'],
+					['เอือะ\n/ɯa/', 'IA'], ['เอือ\n/ɯːa/', 'IIA'],
+					['อัวะ\n/ua/', 'UA'], ['อัว\n/uːa/', 'UUA'],
 				],
 			},
 			{
-				title: 'Diphthongs & tones',
-				sourceLabel: 'Thai / IPA',
+				title: 'Tones',
+				sourceLabel: 'Tone',
 				items: [
-					['เ◌ียะ\n/ia/', 'iA'], ['เ◌ีย\n/iːa/', 'iiA'],
-					['เ◌ือะ\n/ɯa/', 'IA'], ['เ◌ือ\n/ɯːa/', 'IIA'],
-					['◌ัวะ\n/ua/', 'UA'], ['◌ัว\n/uːa/', 'UUA'],
 					['high', '1', true], ['rising', '2', true], ['low', '3', true], ['falling', '4', true],
 				],
 			},
@@ -632,9 +636,9 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Welsh',
 				items: [
 					['b', 'b'], ['c', 'k'], ['ch', 'K'], ['d', 'd'], ['dd', 'D'],
-					['f', 'v'], ['ff', 'f'], ['g', 'g'], ['ng', 'x'], ['h', 'h'],
+					['f', 'v'], ['ff, ph', 'f'], ['g', 'g'], ['ng', 'x'], ['h', 'h'],
 					['l', 'l'], ['ll', 'r'], ['m', 'm'], ['n', 'n'], ['p', 'p'],
-					['ph', 'f'], ['r', 'Z'], ['rh', 'S'], ['s', 's'], ['t', 't'], ['th', 'T'],
+					['r', 'Z'], ['rh', 'S'], ['s', 's'], ['t', 't'], ['th', 'T'],
 				],
 			},
 			{
@@ -642,7 +646,7 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Welsh',
 				items: [
 					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'],
-					['u', 'I'], ['w', 'U'], ['y /ə/', 'E'], ['y /ɨ/', 'I'], ['long', '2', true],
+					['u, y /ɨ/', 'I'], ['w', 'U'], ['y /ə/', 'E'], ['long', '2', true],
 				],
 			},
 		],
