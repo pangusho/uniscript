@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 	<head>
+	  <meta charset="utf-8">
 	  <title>Uniscript Documentation</title>
 	  <link rel="icon" type="image/x-icon" href="./assets/images/uniscript-favicon.ico">
 	  <link rel="stylesheet" href="./assets/stylesheets/bootstrap.css">
@@ -9,10 +10,11 @@
 	<body class='body'>
 		<div class='title'>
 			<h1 class='center'>Uniscript Charts</h1>
-			<div class='center'><img class="doc-image" src="assets/images/uniscript charts.png"></div>
+			<div class='center'><span class="uniscript doc-image">yUwnIskrIpt cArts</span></div>
 			<ul class="nav nav-pills title-nav">
 				<li><a href="./index.html" class="title-nav-pill">Keyboard</a></li>
 				<li class="active"><a href="#">Charts</a></li>
+				<li><a href="./font.html" class="title-nav-pill">Font</a></li>
 			</ul>
 		</div>
 
@@ -21,43 +23,131 @@
 
 			<legend>Consonants</legend>
 
-			<div class='center'>
-				<img src="./assets/images/consonants.png"/>
+			<div class='chart-wrap'>
+				<table class="chart-table">
+					<tr>
+						<th></th>
+						<th class="cg-l">Glottal</th>
+						<th class="cg-l" colspan="2">Dorsal</th>
+						<th class="cg-l" colspan="4">Coronal</th>
+						<th class="cg-l" colspan="2">Labial</th>
+					</tr>
+					<tr class="cg-t">
+						<th class="chart-row-hdr">Nasal</th>
+						<td class="cg-l chart-empty"></td>
+						<td class="cg-l" colspan="2"><div class="chart-cell"><span class="uniscript chart-glyph">x</span><span class="chart-info"><span class="chart-key">x</span><span class="chart-desc">/&#331;/</span></span></div></td>
+						<td class="cg-l" colspan="2"><div class="chart-cell"><span class="uniscript chart-glyph">N</span><span class="chart-info"><span class="chart-key">N</span><span class="chart-desc">/&#626;/</span></span></div></td>
+						<td colspan="2"><div class="chart-cell"><span class="uniscript chart-glyph">n</span><span class="chart-info"><span class="chart-key">n</span><span class="chart-desc">/n/</span></span></div></td>
+						<td class="cg-l" colspan="2"><div class="chart-cell"><span class="uniscript chart-glyph">m</span><span class="chart-info"><span class="chart-key">m</span><span class="chart-desc">/m/</span></span></div></td>
+					</tr>
+					<tr class="cg-t">
+						<th class="chart-row-hdr" rowspan="2">Plosive</th>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">q</span><span class="chart-info"><span class="chart-key">q</span><span class="chart-desc">/&#660;/</span></span></div></td>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">g</span><span class="chart-info"><span class="chart-key">g</span><span class="chart-desc">/g/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">k</span><span class="chart-info"><span class="chart-key">k</span><span class="chart-desc">/k/</span></span></div></td>
+						<td class="cg-l chart-empty" colspan="2"></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">d</span><span class="chart-info"><span class="chart-key">d</span><span class="chart-desc">/d/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">t</span><span class="chart-info"><span class="chart-key">t</span><span class="chart-desc">/t/</span></span></div></td>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">b</span><span class="chart-info"><span class="chart-key">b</span><span class="chart-desc">/b/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">p</span><span class="chart-info"><span class="chart-key">p</span><span class="chart-desc">/p/</span></span></div></td>
+					</tr>
+					<tr>
+						<td class="cg-l chart-empty"></td>
+						<td class="cg-l chart-empty" colspan="2"></td>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">j</span><span class="chart-info"><span class="chart-key">j</span><span class="chart-desc">/d&#658;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">c</span><span class="chart-info"><span class="chart-key">c</span><span class="chart-desc">/t&#643;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">D</span><span class="chart-info"><span class="chart-key">D</span><span class="chart-desc">/dz, &#240;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">T</span><span class="chart-info"><span class="chart-key">T</span><span class="chart-desc">/ts, &#952;/</span></span></div></td>
+						<td class="cg-l chart-empty" colspan="2"></td>
+					</tr>
+					<tr class="cg-t">
+						<th class="chart-row-hdr">Fricative</th>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph chart-glyph-hook-r">h</span><span class="chart-info"><span class="chart-key">h</span><span class="chart-desc">/h/</span></span></div></td>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph chart-glyph-hook-r">G</span><span class="chart-info"><span class="chart-key">G</span><span class="chart-desc">/&#611;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">K</span><span class="chart-info"><span class="chart-key">K</span><span class="chart-desc">/x/</span></span></div></td>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">Z</span><span class="chart-info"><span class="chart-key">Z</span><span class="chart-desc">/&#658;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">S</span><span class="chart-info"><span class="chart-key">S</span><span class="chart-desc">/&#643;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">z</span><span class="chart-info"><span class="chart-key">z</span><span class="chart-desc">/z/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">s</span><span class="chart-info"><span class="chart-key">s</span><span class="chart-desc">/s/</span></span></div></td>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">v</span><span class="chart-info"><span class="chart-key">v</span><span class="chart-desc">/v/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">f</span><span class="chart-info"><span class="chart-key">f</span><span class="chart-desc">/f/</span></span></div></td>
+					</tr>
+					<tr class="cg-t">
+						<th class="chart-row-hdr">Approx.</th>
+						<td class="cg-l chart-empty"></td>
+						<td class="cg-l" colspan="2"><div class="chart-cell"><span class="uniscript chart-glyph">w</span><span class="chart-info"><span class="chart-key">w</span><span class="chart-desc">/w/</span></span></div></td>
+						<td class="cg-l" colspan="2"><div class="chart-cell"><span class="uniscript chart-glyph">y</span><span class="chart-info"><span class="chart-key">y</span><span class="chart-desc">/j, &#654;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">l</span><span class="chart-info"><span class="chart-key">l</span><span class="chart-desc">/l/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">r</span><span class="chart-info"><span class="chart-key">r</span><span class="chart-desc">/r, &#619;/</span></span></div></td>
+						<td class="cg-l chart-empty" colspan="2"></td>
+					</tr>
+				</table>
 			</div>
-			
+
 			<br/><br/>
 
 			<legend>Vowels</legend>
 
-			<div class='center'>
-				<img src="./assets/images/vowels.png"/>
+			<div class='chart-wrap'>
+				<table class="chart-table">
+					<tr>
+						<th></th>
+						<th class="cg-l" colspan="2">Back</th>
+						<th class="cg-l" colspan="2">Front</th>
+					</tr>
+					<tr class="cg-t">
+						<th class="chart-row-hdr chart-row-top" rowspan="2">High</th>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">I</span><span class="chart-info"><span class="chart-key">I</span><span class="chart-desc">/&#623;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">U</span><span class="chart-info"><span class="chart-key">U</span><span class="chart-desc">/u/</span></span></div></td>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">i</span><span class="chart-info"><span class="chart-key">i</span><span class="chart-desc">/i/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">u</span><span class="chart-info"><span class="chart-key">u</span><span class="chart-desc">/y/</span></span></div></td>
+					</tr>
+					<tr>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">E</span><span class="chart-info"><span class="chart-key">E</span><span class="chart-desc">/&#612;/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">O</span><span class="chart-info"><span class="chart-key">O</span><span class="chart-desc">/o/</span></span></div></td>
+						<td class="cg-l"><div class="chart-cell"><span class="uniscript chart-glyph">e</span><span class="chart-info"><span class="chart-key">e</span><span class="chart-desc">/e/</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">o</span><span class="chart-info"><span class="chart-key">o</span><span class="chart-desc">/&#248;/</span></span></div></td>
+					</tr>
+					<tr class="cg-t">
+						<th class="chart-row-hdr">Low</th>
+						<td class="cg-l" colspan="2"><div class="chart-cell"><span class="uniscript chart-glyph">A</span><span class="chart-info"><span class="chart-key">A</span><span class="chart-desc">/&#593;/</span></span></div></td>
+						<td class="cg-l" colspan="2"><div class="chart-cell"><span class="uniscript chart-glyph">a</span><span class="chart-info"><span class="chart-key">a</span><span class="chart-desc">/a/</span></span></div></td>
+					</tr>
+				</table>
 			</div>
-			
+
 			<br/><br/>
 
 			<legend>Diacritics</legend>
 
-			<div class='center'>
-				<img src="./assets/images/diacritics.png"/>
+			<div class='chart-wrap'>
+				<table class="chart-table chart-table-wide">
+					<tr>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph chart-diac-sample"><span class="chart-diac-base" aria-hidden="true">m</span><span class="chart-diac-mark">1</span></span><span class="chart-info"><span class="chart-key">1</span><span class="chart-desc">high tone, stressed vowel</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph chart-diac-sample"><span class="chart-diac-base" aria-hidden="true">m</span><span class="chart-diac-mark">2</span></span><span class="chart-info"><span class="chart-key">2</span><span class="chart-desc">rising tone, long vowel</span></span></div></td>
+					</tr>
+					<tr>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph chart-diac-sample"><span class="chart-diac-base" aria-hidden="true">m</span><span class="chart-diac-mark">3</span></span><span class="chart-info"><span class="chart-key">3</span><span class="chart-desc">low tone, lowered vowel</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph chart-diac-sample"><span class="chart-diac-base" aria-hidden="true">m</span><span class="chart-diac-mark">4</span></span><span class="chart-info"><span class="chart-key">4</span><span class="chart-desc">falling tone, nasal vowel</span></span></div></td>
+					</tr>
+				</table>
 			</div>
-			
+
 			<br/><br/>
 
 			<legend>Punctuation Marks</legend>
 
-			<div class='center'>
-				<img src="./assets/images/punctuation.png"/>
-			</div>
-
-			<br/><br/>
-
-			<legend>Font</legend>
-			<div class="font-card">
-				<div class="font-card-header">
-					<h4>Uniscript<span class="font-card-meta">Variable TTF &middot; Thin&ndash;Black, Regular &amp; Italic</span></h4>
-					<a class="btn btn-small btn-primary" href="./assets/fonts/Uniscript.ttf" download="Uniscript.ttf">Download Uniscript.ttf</a>
-				</div>
-				<div class="uniscript font-sample-text">Ol hyUwmIn biyixz Ar bOrn friy and iykwIl in digniti and rayts .</div>
+			<div class='chart-wrap'>
+				<table class="chart-table chart-table-wide">
+					<tr>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">,</span><span class="chart-info"><span class="chart-key">,</span><span class="chart-desc">comma</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">.</span><span class="chart-info"><span class="chart-key">.</span><span class="chart-desc">period</span></span></div></td>
+					</tr>
+					<tr>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">?</span><span class="chart-info"><span class="chart-key">?</span><span class="chart-desc">question</span></span></div></td>
+						<td><div class="chart-cell"><span class="uniscript chart-glyph">!</span><span class="chart-info"><span class="chart-key">!</span><span class="chart-desc">exclamation</span></span></div></td>
+					</tr>
+				</table>
 			</div>
 
 			<br/><br/><br/>
