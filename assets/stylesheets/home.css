@@ -1,3 +1,11 @@
+@font-face {
+	font-family: 'Uniscript';
+	src: url('../fonts/Uniscript.ttf') format('truetype');
+	font-weight: 100 900;
+	font-style: normal italic;
+	font-display: swap;
+}
+
 /*HOME*/
 
 .title {
@@ -105,4 +113,48 @@
 
 .keyboard-row {
 	margin-bottom: 8px;
+}
+
+.uniscript {
+	font-family: 'Uniscript', sans-serif;
+	font-style: normal;
+	font-weight: 400;
+	font-kerning: normal;
+	font-synthesis: none;
+}
+
+.font-card {
+	border: 1px solid #e5e5e5;
+	border-radius: 4px;
+	padding: 14px 18px 12px;
+	margin-bottom: 14px;
+	background-color: #fafafa;
+}
+
+.font-card-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.font-card-header h4 {
+	margin: 0;
+}
+
+.font-card-meta {
+	font-size: 12px;
+	color: #777;
+	margin-left: 8px;
+	font-weight: normal;
+}
+
+.font-sample-text {
+	display: block;
+	padding-left: 2px;
+	font-size: 22px;
+	line-height: 1.75;
+	color: #000;
 }
