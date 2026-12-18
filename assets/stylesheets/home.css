@@ -248,11 +248,6 @@
 	text-align: left;
 }
 
-.chart-table th.chart-row-top {
-	vertical-align: top;
-	padding-top: 18px;
-}
-
 .chart-table td {
 	padding: 6px 10px;
 	text-align: left;
@@ -266,8 +261,25 @@
 	border-left: 2px solid #444;
 }
 
-.chart-table .cg-t {
+.chart-table tr.cg-t > th:not(.cg-nt),
+.chart-table tr.cg-t > td {
 	border-top: 2px solid #444;
+}
+
+.chart-table .cg-nl {
+	border-left: none;
+}
+
+.chart-table .cg-nr {
+	border-right: none;
+}
+
+.chart-table .cg-nt {
+	border-top: none;
+}
+
+.chart-table .cg-nb {
+	border-bottom: none;
 }
 
 .chart-table td.chart-empty {
