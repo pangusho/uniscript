@@ -11,10 +11,13 @@ document.addEventListener('DOMContentLoaded', function () {
 	}
 
 	function appendNoteText(parent, note) {
-		const parts = note.split(/(<code>.*?<\/code>)/g);
+		const parts = note.split(/(<code>.*?<\/code>|<uni>.*?<\/uni>)/g);
 		parts.forEach(function (part) {
 			if (part.startsWith('<code>') && part.endsWith('</code>')) {
 				parent.appendChild(el('code', 'example-code', part.slice(6, -7)));
+			} else if (part.startsWith('<uni>') && part.endsWith('</uni>')) {
+				const text = part.slice(5, -6);
+				parent.appendChild(buildGlyphSpan(text, /^[1234]+$/.test(text), 'example-uni'));
 			} else if (part) {
 				parent.appendChild(document.createTextNode(part));
 			}
@@ -29,9 +32,10 @@ document.addEventListener('DOMContentLoaded', function () {
 		});
 	}
 
-	function buildGlyphSpan(key, isDiac) {
+	function buildGlyphSpan(key, isDiac, baseClass) {
+		const cls = baseClass || 'ex-glyph';
 		if (isDiac) {
-			const wrap = el('span', 'uniscript ex-glyph chart-diac-sample');
+			const wrap = el('span', 'uniscript ' + cls + ' chart-diac-sample');
 			wrap.setAttribute('aria-label', key);
 			const base = el('span', 'chart-diac-base', 'm');
 			base.setAttribute('aria-hidden', 'true');
@@ -52,7 +56,7 @@ document.addEventListener('DOMContentLoaded', function () {
 			return wrap;
 		}
 		const hasRightHook = /[Gh][1234]*$/.test(key);
-		return el('span', hasRightHook ? 'uniscript ex-glyph ex-glyph-hook-r' : 'uniscript ex-glyph', key);
+		return el('span', hasRightHook ? 'uniscript ' + cls + ' ' + cls + '-hook-r' : 'uniscript ' + cls, key);
 	}
 
 	function buildMappingTable(sourceLabel, items, rtlSource, sourceLang) {
