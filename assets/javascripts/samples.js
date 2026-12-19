@@ -564,7 +564,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'es',
 		name: 'Spanish',
 		notes: [
-			'This mapping is based on Castilian pronunciation, where <code>z</code> and soft <code>c</code> (/θ/) are written as <uni>T</uni>. Silent <code>h</code> is omitted, the conjunction <code>y</code> is written as <uni>i</uni>, and written stress accents are marked with <uni>1</uni>.',
+			'This mapping is based on Castilian pronunciation, where <code>z</code> and soft <code>c</code> (/θ/) are written as <uni>T</uni>. Silent <code>h</code> is omitted, and <code>y</code> is always written as <uni>i</uni>—both as a vowel and as a consonant (e.g., <code>yo</code> → <uni>iO</uni>, <code>mayo</code> → <uni>mA1iO</uni>)—reserving <uni>y</uni> for <code>ll</code> (e.g., <code>calle</code> → <uni>kA1ye</uni>). Stress is marked with <uni>1</uni> on all polysyllabic words (even when not accented in Spanish spelling).',
 		],
 		tables: [
 			{
@@ -573,7 +573,7 @@ const SAMPLE_LANGUAGES = [
 				items: [
 					['b, v', 'b'], ['c /k/, qu', 'k'], ['c /θ/, z', 'T'], ['ch', 'c'],
 					['d', 'd'], ['f', 'f'], ['g /ɡ/', 'g'], ['j, g /x/', 'K'],
-					['l', 'l'], ['ll, y', 'y'], ['m', 'm'], ['n', 'n'],
+					['l', 'l'], ['ll', 'y'], ['m', 'm'], ['n', 'n'],
 					['ñ', 'N'], ['p', 'p'], ['r', 'r'], ['rr', 'rr'],
 					['s', 's'], ['t', 't'],
 				],
@@ -582,11 +582,11 @@ const SAMPLE_LANGUAGES = [
 				title: 'Vowels & stress',
 				sourceLabel: 'Spanish',
 				items: [
-					['a', 'A'], ['e', 'e'], ['i, y /i/', 'i'], ['o', 'O'], ['u', 'U'], ['stress', '1', true],
+					['a', 'A'], ['e', 'e'], ['i, y', 'i'], ['o', 'O'], ['u', 'U'], ['stress', '1', true],
 				],
 			},
 		],
-		sample: 'tOdOs lOs seres UmAnOs nATen libres e igUAles en dignidAd i derecOs i , dOtAdOs kOmO estA1n de rATO1n i kOnTienTiA , deben kOmpOrtArse frAternAlmente lOs UnOs kOn lOs OtrOs .',
+		sample: 'tO1dOs lOs se1res UmA1nOs nA1Ten li1bres e igUA1les en dignidA1d i dere1cOs i , dOtA1dOs kO1mO estA1n de rATO1n i kOnTie1nTiA , de1ben kOmpOrtA1rse frAternAlme1nte lOs U1nOs kOn lOs O1trOs .',
 		original: 'Todos los seres humanos nacen libres e iguales en dignidad y derechos y, dotados como están de razón y conciencia, deben comportarse fraternalmente los unos con los otros.',
 	},
 	{
@@ -661,7 +661,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Thai',
 		notes: [
 			'Thai’s three-way stop series is represented using voiced/unvoiced pairs and fricatives: aspirated /pʰ, tʰ, kʰ/ are written as <uni>p</uni>, <uni>T</uni>, and <uni>k</uni>; tenuis /p, t, k/ as <uni>b</uni>, <uni>D</uni>, and <uni>g</uni>; and voiced /b, d/ as <uni>v</uni> and <uni>z</uni>. Syllable-final stops neutralize to <uni>b</uni> (/p/), <uni>D</uni> (/t/), and <uni>g</uni> (/k/), and final nasals to <uni>m</uni>, <uni>n</uni>, and <uni>x</uni>.',
-			'Long vowels are doubled, with the tone mark placed on the second vowel. The mid tone is left unmarked, while <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni> mark the high, rising, low, and falling tones. In the table, Thai vowels are shown with <code>อ</code> as a placeholder consonant, and Thai’s unwritten short /o/ is always spelled out as <uni>O</uni> (e.g., <code>คน</code> → <uni>kOn</uni>). The sample below uses a simplified version of Article 1.',
+			'Long vowels are doubled, with the tone mark placed on the second vowel. The mid tone is left unmarked, while <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni> mark the high, rising, low, and falling tones. In the table, Thai vowels are shown with <code>อ</code> as a placeholder consonant, and Thai’s unwritten short /o/ is always spelled out as <uni>O</uni> (e.g., <code>คน</code> → <uni>kOn</uni>).',
 		],
 		tables: [
 			{
@@ -697,8 +697,8 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'rAw TU1g kOn gEE3D mAA yAA3x qi3DsA3rA3 , rAw TU1g kOn mii kwAAm ki1D la1 kwAAm kA4w jAy ben koo2x rAw qeex , rAw TU1g kOn kUUAn zAA4y rA1b gAAn bA3Di3vA3D nAy TAAx ziiAw gAn .',
-		original: 'เราทุกคนเกิดมาอย่างอิสระ เราทุกคนมีความคิดและความเข้าใจเป็นของเราเอง เราทุกคนควรได้รับการปฏิบัติในทางเดียวกัน',
+		sample: 'mA1nU1D TA1xlAA2y gEE3D mAA mii qi3DsA3rA3 la1 sA3mEE2pAA4g gAn nAy gii3ADDi3sA3g la1 si3DTi1 . DAA3x mii hee3DpO2n la1 mA1nOOTAm , la1 kUUAn bA3Di3vA3D Doo3 gAn zUU4Ay jee3DDA3nAArOm haa3x pA1rAAzoonpAA4b .',
+		original: 'มนุษย์ทั้งหลายเกิดมามีอิสระและเสมอภาคกันในเกียรติศักดิ์และสิทธิ ต่างมีเหตุผลและมโนธรรม และควรปฏิบัติต่อกันด้วยเจตนารมณ์แห่งภราดรภาพ',
 	},
 	{
 		code: 'tr',
