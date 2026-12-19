@@ -73,6 +73,50 @@ const SAMPLE_LANGUAGES = [
 		original: 'يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا عقلاً وضميرًا وعليهم أن يعامل بعضهم بعضًا بروح الإخاء.',
 	},
 	{
+		code: 'yue',
+		name: 'Chinese (Cantonese)',
+		notes: [
+			'This phonemic mapping follows Standard Hong Kong Cantonese (shown in Jyutping), keeping initial <code>n</code> distinct from <code>l</code> and preserving initial <code>ng</code> as <uni>x</uni>. Bare vowel-initial syllables begin with a glottal stop <uni>q</uni> (e.g., <code>愛</code> → <uni>qOy</uni>). Final stops <code>-p</code>, <code>-t</code>, and <code>-k</code> are written as <uni>p</uni>, <uni>t</uni>, and <uni>k</uni>, final <code>-ng</code> as <uni>x</uni>, and final glides <code>-i</code> and <code>-u</code> as <uni>y</uni> and <uni>w</uni> (e.g., <code>自由</code> → <uni>Di3yE4w</uni>).',
+			'The complementary vowels <code>oe</code> and <code>eo</code> merge as <uni>o</uni> (<code>eo</code> occurs only before <code>-i</code>, <code>-n</code>, and <code>-t</code>), while long <code>aa</code> and short <code>a</code> are written as <uni>A</uni> and <uni>E</uni> (e.g., <code>三</code> → <uni>sA1m</uni>, <code>心</code> → <uni>sE1m</uni>). Tone marks sit on the vowel, with the mid-level tone (3) left unmarked; checked syllables ending in <code>-p</code>, <code>-t</code>, or <code>-k</code> reuse tones 1, 3, and 6 (e.g., <code>一</code> → <uni>yE1t</uni>, <code>八</code> → <uni>bAt</uni>, <code>六</code> → <uni>lU3k</uni>), and syllabic nasals carry the tone mark directly (e.g., <code>唔</code> → <uni>m4</uni>, <code>五</code> → <uni>x23</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Jyutping',
+				items: [
+					['b', 'b'], ['p', 'p'], ['m', 'm'], ['f', 'f'],
+					['d', 'd'], ['t', 't'], ['n', 'n'], ['l', 'l'],
+					['g', 'g'], ['k', 'k'], ['ng', 'x'], ['h', 'h'],
+					['gw', 'gw'], ['kw', 'kw'], ['w', 'w'],
+					['z', 'D'], ['c', 'T'], ['s', 's'], ['j', 'y'],
+					['∅\n(vowel-init.)', 'q'],
+				],
+			},
+			{
+				title: 'Vowels',
+				sourceLabel: 'Jyutping / IPA',
+				items: [
+					['aa\n/aː/', 'A'], ['a\n/ɐ/', 'E'], ['e\n/ɛː, e/', 'e'], ['i\n/iː, ɪ/', 'i'],
+					['o\n/ɔː, o/', 'O'], ['u\n/uː, ʊ/', 'U'], ['yu\n/yː/', 'u'], ['oe, eo\n/œː, ɵ/', 'o'],
+				],
+			},
+			{
+				title: 'Tones',
+				sourceLabel: 'Tone',
+				items: [
+					['si1 (詩)\nhigh level', '1', true],
+					['si2 (史)\nhigh rising', '2', true],
+					['si3 (試)\nmid level', '', true],
+					['si4 (時)\nlow falling', '4', true],
+					['si5 (市)\nlow rising', '23', true],
+					['si6 (事)\nlow level', '3', true],
+				],
+			},
+		],
+		sample: 'yE4nyE4n sA1xTo1tlE4y DE3w hE3y Di3yE4w ge , hE2y Du1nyi4m tU4x ku4nle3y so3x yE1tlo3t pi4xdE2x . ko23yde3y go3yyE23w le23ysix tU4x lo4xsE1m , yi4Te2 yi1xgO1y yU3x hi1xdE3y gA1n ge gwA1nhE3y lE4y wU3so1x doydO3y .',
+		original: '人人生出嚟就係自由嘅，喺尊嚴同權利上一律平等。佢哋具有理性同良心，而且應該用兄弟間嘅關係嚟互相對待。',
+	},
+	{
 		code: 'zh',
 		name: 'Chinese (Mandarin)',
 		notes: [
