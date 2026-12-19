@@ -314,6 +314,8 @@
 
 .chart-diac-sample {
 	position: relative;
+	line-height: 1.5;
+	text-align: center;
 }
 
 .chart-diac-base {
@@ -322,9 +324,26 @@
 
 .chart-diac-mark {
 	position: absolute;
-	left: 50%;
-	top: 0;
+	left: 0;
+	right: 0;
+	height: 0.417em;
+	overflow: hidden;
 	color: #000;
+}
+
+.chart-diac-top {
+	top: 0;
+}
+
+.chart-diac-bot {
+	bottom: 0;
+}
+
+.chart-diac-bot-text {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
 }
 
 .chart-info {

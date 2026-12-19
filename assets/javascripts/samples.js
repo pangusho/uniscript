@@ -6,6 +6,39 @@
 // when rendering a standalone diacritic over a placeholder circle.
 const SAMPLE_LANGUAGES = [
 	{
+		code: 'am',
+		name: 'Amharic',
+		notes: [
+			'Phonemic transcription in traditional Ge’ez (hahu) order, using the 1st-order base form and grouping letters that merged in modern Amharic at their first appearance. Ejectives are followed by <code>q</code>, geminated consonants are doubled (e.g., ሁሉ → <code>hUllU</code>), and labialized consonants add <code>w</code> (e.g., ኳ → <code>kwA</code>).',
+			'The glottal stop (አ, ዐ) is always written <code>q</code>, including word-initially (e.g., እኩልነት → <code>qIkkUlInnEt</code>, አንዱ → <code>qAndU</code>). The seven vowel orders are shown on በ; 1st-order laryngeals (ሀ, ሐ, ኀ, ኸ, አ, ዐ) are pronounced with /a/ (<code>A</code>) rather than /ə/ (<code>E</code>), and 6th-order /ɨ/ is written <code>I</code> only when pronounced.',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Ge’ez / IPA',
+				items: [
+					['ሀ, ሐ, ኀ, ኸ\n/h/', 'h'], ['ለ\n/l/', 'l'], ['መ\n/m/', 'm'], ['ሠ, ሰ\n/s/', 's'],
+					['ረ\n/r/', 'r'], ['ሸ\n/ʃ/', 'S'], ['ቀ\n/kʼ/', 'kq'], ['በ\n/b/', 'b'],
+					['ቨ\n/v/', 'v'], ['ተ\n/t/', 't'], ['ቸ\n/tʃ/', 'c'], ['ነ\n/n/', 'n'],
+					['ኘ\n/ɲ/', 'N'], ['አ, ዐ\n/ʔ/', 'q'], ['ከ\n/k/', 'k'], ['ወ\n/w/', 'w'],
+					['ዘ\n/z/', 'z'], ['ዠ\n/ʒ/', 'Z'], ['የ\n/j/', 'y'], ['ደ\n/d/', 'd'],
+					['ጀ\n/dʒ/', 'j'], ['ገ\n/ɡ/', 'g'], ['ጠ\n/tʼ/', 'tq'], ['ጨ\n/tʃʼ/', 'cq'],
+					['ጰ\n/pʼ/', 'pq'], ['ጸ, ፀ\n/sʼ/', 'sq'], ['ፈ\n/f/', 'f'], ['ፐ\n/p/', 'p'],
+				],
+			},
+			{
+				title: 'Vowels (7 orders, on በ)',
+				sourceLabel: 'Ge’ez / IPA',
+				items: [
+					['በ\n/ə/', 'E'], ['ቡ\n/u/', 'U'], ['ቢ\n/i/', 'i'], ['ባ\n/a/', 'A'],
+					['ቤ\n/e/', 'e'], ['ብ\n/ɨ/', 'I'], ['ቦ\n/o/', 'O'],
+				],
+			},
+		],
+		sample: 'yEsEw lIj hUllU siwwEllEd nEsqAnnA bEkIbrInnA bEmEbtIm qIkkUlInnEt yAllEw nEw . yEtEfEtqrO mAstEwAlInnA hIllinA sIlAllEw qAndU lelAwIn bEwEndImmAmAccInnEt mEnfEs mEmElkEt yIggEbbAwAl .',
+		original: 'የሰው ልጅ ሁሉ ሲወለድ ነጻና በክብርና በመብትም እኩልነት ያለው ነው። የተፈጥሮ ማስተዋልና ሕሊና ስላለው አንዱ ሌላውን በወንድማማችነት መንፈስ መመልከት ይገባዋል።',
+	},
+	{
 		code: 'ar',
 		name: 'Arabic',
 		dir: 'rtl',
@@ -140,6 +173,37 @@ const SAMPLE_LANGUAGES = [
 		],
 		sample: 'tU lez e3tr ume4 ne3s libr e egO A4 diNite e A4 drUa . il sO4 dUe dE re3zO4 e dE kO4siA4s e dUavt aZir lez o4 A4ve3r lez Otr dA4z o4n e3spri dE frate3rnite .',
 		original: 'Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité.',
+	},
+	{
+		code: 'ka',
+		name: 'Georgian',
+		notes: [
+			'Direct one-to-one mapping of all 33 Mkhedruli letters in Georgian alphabetical order. Ejective stops and affricates are followed by <code>q</code>, including the uvular ejective ყ (/qʼ/) → <code>Kq</code> (the ejective counterpart of ღ <code>G</code> and ხ <code>K</code>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Georgian / IPA',
+				items: [
+					['ბ\n/b/', 'b'], ['გ\n/ɡ/', 'g'], ['დ\n/d/', 'd'], ['ვ\n/v/', 'v'],
+					['ზ\n/z/', 'z'], ['თ\n/tʰ/', 't'], ['კ\n/kʼ/', 'kq'], ['ლ\n/l/', 'l'],
+					['მ\n/m/', 'm'], ['ნ\n/n/', 'n'], ['პ\n/pʼ/', 'pq'], ['ჟ\n/ʒ/', 'Z'],
+					['რ\n/r/', 'r'], ['ს\n/s/', 's'], ['ტ\n/tʼ/', 'tq'], ['ფ\n/pʰ/', 'p'],
+					['ქ\n/kʰ/', 'k'], ['ღ\n/ɣ/', 'G'], ['ყ\n/qʼ/', 'Kq'], ['შ\n/ʃ/', 'S'],
+					['ჩ\n/tʃʰ/', 'c'], ['ც\n/tsʰ/', 'T'], ['ძ\n/dz/', 'D'], ['წ\n/tsʼ/', 'Tq'],
+					['ჭ\n/tʃʼ/', 'cq'], ['ხ\n/x/', 'K'], ['ჯ\n/dʒ/', 'j'], ['ჰ\n/h/', 'h'],
+				],
+			},
+			{
+				title: 'Vowels',
+				sourceLabel: 'Georgian / IPA',
+				items: [
+					['ა\n/a/', 'A'], ['ე\n/e/', 'e'], ['ი\n/i/', 'i'], ['ო\n/o/', 'O'], ['უ\n/u/', 'U'],
+				],
+			},
+		],
+		sample: 'KqOveli AdAmiAni ibAdebA tAvisUpAli dA tAnAsTqOri tAvisi GirsebitA dA Uplebebit . mAt minicqebUli Akvt gOnebA dA sindisi dA ertmAnetis mimArt UndA ekTeOdnen DmObis sUliskqvetebit .',
+		original: 'ყოველი ადამიანი იბადება თავისუფალი და თანასწორი თავისი ღირსებითა და უფლებებით. მათ მინიჭებული აქვთ გონება და სინდისი და ერთმანეთის მიმართ უნდა ექცეოდნენ ძმობის სულისკვეთებით.',
 	},
 	{
 		code: 'de',
@@ -551,6 +615,44 @@ const SAMPLE_LANGUAGES = [
 		original: 'Watu wote wamezaliwa huru, hadhi na haki zao ni sawa. Wote wamejaliwa akili na dhamiri, hivyo yapasa watendeane kindugu.',
 	},
 	{
+		code: 'ta',
+		name: 'Tamil',
+		notes: [
+			'Phonemic mapping: native stops remain unvoiced (<code>k, c, t1, T, p, t</code>) even when voiced or lenited between vowels or after nasals. All retroflex consonants are marked with <code>1</code> (ட <code>t1</code>, ண <code>n1</code>, ழ <code>r1</code>, ள <code>l1</code>, ஷ <code>s1</code>), while dental த is <code>T</code> and alveolar ற is <code>t</code>. Grantha loan consonants are listed separately.',
+			'Long vowels are marked with <code>2</code>. Modern Tamil merges dental ந and alveolar ன as <code>n</code>. Diphthongs ஐ and ஔ are written <code>Ay</code> and <code>Aw</code>.',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Tamil / IPA',
+				items: [
+					['க\n/k/', 'k'], ['ங\n/ŋ/', 'x'], ['ச\n/tɕ/', 'c'], ['ஞ\n/ɲ/', 'N'],
+					['ட\n/ʈ/', 't1'], ['ண\n/ɳ/', 'n1'], ['த\n/t̪/', 'T'], ['ந, ன\n/n/', 'n'],
+					['ப\n/p/', 'p'], ['ம\n/m/', 'm'], ['ய\n/j/', 'y'], ['ர\n/ɾ/', 'r'],
+					['ல\n/l/', 'l'], ['வ\n/ʋ/', 'w'], ['ழ\n/ɻ/', 'r1'], ['ள\n/ɭ/', 'l1'], ['ற\n/r/', 't'],
+				],
+			},
+			{
+				title: 'Grantha consonants (loans)',
+				sourceLabel: 'Tamil / IPA',
+				items: [
+					['ஜ\n/dʒ/', 'j'], ['ஶ\n/ɕ/', 'S'], ['ஷ\n/ʂ/', 's1'], ['ஸ\n/s/', 's'], ['ஹ\n/h/', 'h'],
+				],
+			},
+			{
+				title: 'Vowels & diphthongs',
+				sourceLabel: 'Tamil / IPA',
+				items: [
+					['அ\n/a/', 'A'], ['ஆ\n/aː/', 'A2'], ['இ\n/i/', 'i'], ['ஈ\n/iː/', 'i2'],
+					['உ\n/u/', 'U'], ['ஊ\n/uː/', 'U2'], ['எ\n/e/', 'e'], ['ஏ\n/eː/', 'e2'],
+					['ஒ\n/o/', 'O'], ['ஓ\n/oː/', 'O2'], ['ஐ\n/aj/', 'Ay'], ['ஔ\n/aw/', 'Aw'],
+				],
+			},
+		],
+		sample: 'mAniTAp pitAwiyinAr cAkAlArUm cUTAnTirAmA2kAwe2 pitAkkintAnAr , AwArkAl1 mATippilUm , UrimAykAl1ilUm cAmAmA2nAwArkAl1 , AwArkAl1 niyA2yATTAyyUm mAnAccA2t1ciyAyyUm iyAtpAn1pA2kAp pettAwArkAl1 . AwArkAl1 OrUwArUt1AnOrUwAr cAkO2TArA Un1ArwUp pA2xkil nAt1AnTUkOl1l1Al we2n1t1Um .',
+		original: 'மனிதப் பிறவியினர் சகலரும் சுதந்திரமாகவே பிறக்கின்றனர்; அவர்கள் மதிப்பிலும், உரிமைகளிலும் சமமானவர்கள், அவர்கள் நியாயத்தையும் மனச்சாட்சியையும் இயற்பண்பாகப் பெற்றவர்கள். அவர்கள் ஒருவருடனொருவர் சகோதர உணர்வுப் பாங்கில் நடந்துகொள்ளல் வேண்டும்.',
+	},
+	{
 		code: 'th',
 		name: 'Thai',
 		notes: [
@@ -622,6 +724,50 @@ const SAMPLE_LANGUAGES = [
 		],
 		sample: 'butun insAnlAr hur , hAysiyat va hAklAr bAkImIndAn aSit dOGArlAr . AkIl va vijdAnA sAhiptirlar va birbirlarina kArSI kArdaSlik zihniyati ila hArakat atmalidirlar .',
 		original: 'Bütün insanlar hür, haysiyet ve haklar bakımından eşit doğarlar. Akıl ve vicdana sahiptirler ve birbirlerine karşı kardeşlik zihniyeti ile hareket etmelidirler.',
+	},
+	{
+		code: 'vi',
+		name: 'Vietnamese',
+		notes: [
+			'Preserves standard Quốc ngữ distinctions (<code>tr/ch</code>, <code>s/x</code>, <code>r/d/gi</code>), merging <code>c, k, q</code> → <code>k</code>, <code>g, gh</code> → <code>G</code>, and <code>ng, ngh</code> → <code>x</code>. The medial glide <code>o, u</code> (/w/) and final glides <code>o, u</code> (/w/) and <code>i, y</code> (/j/) are written <code>w</code> and <code>y</code> (e.g., <code>qu</code> → <code>kw</code>, <code>hóa</code> → <code>hwAA1</code>).',
+			'Short <code>ă, â</code> are written <code>A, E</code> and long <code>a, ơ</code> are doubled (<code>AA, EE</code>), keeping all diacritics free for the six tones (so <code>au/ao</code> → <code>Aw/AAw</code> and <code>ay/ai</code> → <code>Ay/AAy</code>). Before <code>nh</code> and <code>ch</code>, <code>a</code> is written <code>a</code> rather than <code>AA</code> (<code>anh</code> → <code>aN</code>, <code>ach</code> → <code>ac</code>, not <code>AAN</code> or <code>AAc</code>). Level ngang is unmarked; tones sit on the main (or second) vowel, ordered in the traditional Vietnamese sequence (sắc, huyền, hỏi, ngã, nặng).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Vietnamese / IPA',
+				items: [
+					['b\n/ɓ/', 'b'], ['c, k, q\n/k/', 'k'], ['ch\n/tɕ/', 'c'], ['d\n/z/', 'z'],
+					['đ\n/ɗ/', 'd'], ['g, gh\n/ɣ/', 'G'], ['gi\n/z/', 'Z'], ['h\n/h/', 'h'],
+					['kh\n/x/', 'K'], ['l\n/l/', 'l'], ['m\n/m/', 'm'], ['n\n/n/', 'n'],
+					['ng, ngh\n/ŋ/', 'x'], ['nh\n/ɲ/', 'N'], ['p\n/p/', 'p'], ['ph\n/f/', 'f'],
+					['r\n/ʐ/', 'r'], ['s\n/ʂ/', 'S'], ['t\n/t/', 't'], ['th\n/tʰ/', 'tq'],
+					['tr\n/ʈ/', 'T'], ['v\n/v/', 'v'], ['x\n/s/', 's'],
+					['o, u\n/w/', 'w'], ['i, y\n/j/', 'y'],
+				],
+			},
+			{
+				title: 'Vowels & diphthongs',
+				sourceLabel: 'Vietnamese / IPA',
+				items: [
+					['a\n/aː/', 'AA'], ['ă\n/a/', 'A'], ['â\n/ə/', 'E'], ['e\n/ɛ/', 'a'],
+					['ê\n/e/', 'e'], ['i, y\n/i/', 'i'], ['o\n/ɔ/', 'o'], ['ô\n/o/', 'O'],
+					['ơ\n/əː/', 'EE'], ['u\n/u/', 'U'], ['ư\n/ɯ/', 'I'],
+					['ia, iê,\nya, yê\n/iə/', 'ie'], ['ua, uô\n/uə/', 'UO'], ['ưa, ươ\n/ɯə/', 'IE'],
+				],
+			},
+			{
+				title: 'Tones',
+				sourceLabel: 'Tone',
+				items: [
+					['á\n(sắc)', '1', true], ['à\n(huyền)', '4', true],
+					['ả\n(hỏi)', '2', true], ['ã\n(ngã)', '23', true],
+					['ạ\n(nặng)', '3', true],
+				],
+			},
+		],
+		sample: 'tE1t kAA2 mo3y xIE4y SiN rAA de4w dIE3k tI3 zo vAA4 bi4N dA2x ve4 NEn fE2m vAA4 kwie4n . mo3y kon xIE4y de4w dIE3k tAA3w hwAA1 bAAn co li1 Ti1 vAA4 lIEx tEm vAA4 kE4n fAA2y dO1y sI2 vEE1y NAw Tox ti4N bA4x hI23w .',
+		original: 'Tất cả mọi người sinh ra đều được tự do và bình đẳng về nhân phẩm và quyền. Mọi con người đều được tạo hóa ban cho lý trí và lương tâm và cần phải đối xử với nhau trong tình bằng hữu.',
 	},
 	{
 		code: 'cy',

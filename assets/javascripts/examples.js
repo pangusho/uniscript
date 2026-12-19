@@ -32,10 +32,23 @@ document.addEventListener('DOMContentLoaded', function () {
 	function buildGlyphSpan(key, isDiac) {
 		if (isDiac) {
 			const wrap = el('span', 'uniscript ex-glyph chart-diac-sample');
+			wrap.setAttribute('aria-label', key);
 			const base = el('span', 'chart-diac-base', 'm');
 			base.setAttribute('aria-hidden', 'true');
 			wrap.appendChild(base);
-			wrap.appendChild(el('span', 'chart-diac-mark', key));
+			const top = key.match(/[12]/);
+			if (top) {
+				const topEl = el('span', 'chart-diac-mark chart-diac-top', 'm' + top[0]);
+				topEl.setAttribute('aria-hidden', 'true');
+				wrap.appendChild(topEl);
+			}
+			const bot = key.match(/[34]/);
+			if (bot) {
+				const botEl = el('span', 'chart-diac-mark chart-diac-bot');
+				botEl.setAttribute('aria-hidden', 'true');
+				botEl.appendChild(el('span', 'chart-diac-bot-text', 'm' + bot[0]));
+				wrap.appendChild(botEl);
+			}
 			return wrap;
 		}
 		const hasRightHook = /[Gh][1234]*$/.test(key);
