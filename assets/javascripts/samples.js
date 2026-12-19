@@ -575,6 +575,39 @@ const SAMPLE_LANGUAGES = [
 		original: 'Wszyscy ludzie rodzą się wolni i równi w swojej godności i prawach. Są obdarzeni rozumem i sumieniem i powinni postępować wobec siebie w duchu braterstwa.',
 	},
 	{
+		code: 'pt',
+		name: 'Portuguese',
+		notes: [
+			'This mapping stays close to Portuguese orthography so it works for both Brazilian and European Portuguese (keeping <code>t</code>, <code>d</code>, <code>l</code>, and coda <code>s</code> phonemic). Silent <code>h</code> is omitted, and <code>ch</code> and <code>x</code> (/ʃ/) are kept distinct as <uni>c</uni> and <uni>S</uni> (while <code>x</code> for /ks/ is written as <uni>ks</uni>). Word-initial <code>r</code> is written as a single <uni>r</uni>, reserving <uni>rr</uni> for intervocalic <code>rr</code>, and <uni>y</uni> is reserved for <code>lh</code> (/ʎ/).',
+			'Vowels follow spelling rather than unstressed reduction, so final <code>o</code> and <code>e</code> stay <uni>O</uni> and <uni>e</uni>, <code>ão</code> is written as <uni>A4O</uni> (e.g., <code>são</code> → <uni>sA4O</uni>), and <code>em</code> is written as <uni>e4</uni> (e.g., <code>devem</code> → <uni>de3ve4</uni>). On polysyllabic words, stress is marked with <uni>1</uni> for high/closed oral vowels (<code>â, ê, ô, í, ú</code>; e.g., <code>todos</code> → <uni>tO1dOs</uni>, <code>humanos</code> → <uni>UmA1nOs</uni>, <code>avô</code> → <uni>AvO1</uni>) and <uni>3</uni> for low/open oral vowels (<code>á, é, ó</code>; e.g., <code>avó</code> → <uni>AvO3</uni>, <code>dotados</code> → <uni>dOtA3dOs</uni>), even when unaccented in Portuguese. Stressed nasal vowels are written with <uni>1</uni> in addition to <uni>4</uni> (e.g., <code>razão</code> → <uni>rAzA14O</uni>, <code>consciência</code> → <uni>kO4sie14siA</uni>). Monosyllables are marked with <uni>1</uni> or <uni>3</uni> only when written with an acute or circumflex accent in Portuguese (e.g., <code>é</code> → <uni>e3</uni>, <code>nós</code> → <uni>nO3s</uni>, <code>pôs</code> → <uni>pO1s</uni>, <code>têm</code> → <uni>te14</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Portuguese / IPA',
+				items: [
+					['b\n/b/', 'b'], ['c, qu\n/k/', 'k'], ['c, ç, s, ss,\nsc, x\n/s/', 's'], ['ch\n/ʃ/', 'c'],
+					['d\n/d/', 'd'], ['f\n/f/', 'f'], ['g, gu\n/ɡ/', 'g'], ['g, j\n/ʒ/', 'Z'],
+					['l\n/l/', 'l'], ['lh\n/ʎ/', 'y'], ['m\n/m/', 'm'], ['n\n/n/', 'n'],
+					['nh\n/ɲ/', 'N'], ['p\n/p/', 'p'], ['r\n/ɾ, ʁ/', 'r'], ['rr\n/ʁ/', 'rr'],
+					['s, z, x\n/z/', 'z'], ['t\n/t/', 't'], ['v\n/v/', 'v'], ['x\n/ʃ/', 'S'],
+				],
+			},
+			{
+				title: 'Vowels (oral & nasal) & stress',
+				sourceLabel: 'Portuguese',
+				items: [
+					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'], ['u', 'U'],
+					['ã, am, an', 'A4'], ['em, en', 'e4'], ['im, in', 'i4'], ['õ, om, on', 'O4'], ['um, un', 'U4'],
+					['stress (high)\nâ, ê, ô, í, ú', '1', true],
+					['stress (low)\ná, é, ó', '3', true],
+				],
+			},
+		],
+		sample: 'tO1dOs Os se1res UmA1nOs nA3se4 li1vres e igUA3is e4 dignidA3de e dire1itOs . sA4O dOtA3dOs de rAzA14O e kO4sie14siA e de3ve4 AZi1r e4 relAsA14O U4s AOs O1UtrOs kO4 espi1ritO de frAternidA3de .',
+		original: 'Todos os seres humanos nascem livres e iguais em dignidade e direitos. São dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade.',
+	},
+	{
 		code: 'ru',
 		name: 'Russian',
 		notes: [
