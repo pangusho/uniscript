@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', function () {
 		const cls = baseClass || 'ex-glyph';
 		if (isDiac) {
 			const wrap = el('span', 'uniscript ' + cls + ' chart-diac-sample');
-			wrap.setAttribute('aria-label', key);
+			wrap.setAttribute('aria-label', key || 'unmarked');
 			const base = el('span', 'chart-diac-base', 'm');
 			base.setAttribute('aria-hidden', 'true');
 			wrap.appendChild(base);
@@ -84,7 +84,7 @@ document.addEventListener('DOMContentLoaded', function () {
 			tdUni.appendChild(buildGlyphSpan(key, isDiac));
 			rowUni.appendChild(tdUni);
 
-			rowKey.appendChild(el('td', 'ex-map-key', key));
+			rowKey.appendChild(el('td', 'ex-map-key', key || '—'));
 		});
 
 		table.appendChild(rowSrc);
