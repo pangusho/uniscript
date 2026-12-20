@@ -11,13 +11,15 @@ document.addEventListener('DOMContentLoaded', function () {
 	}
 
 	function appendNoteText(parent, note) {
-		const parts = note.split(/(<code>.*?<\/code>|<uni>.*?<\/uni>)/g);
+		const parts = note.split(/(<code>.*?<\/code>|<uni>.*?<\/uni>|<strong>.*?<\/strong>)/g);
 		parts.forEach(function (part) {
 			if (part.startsWith('<code>') && part.endsWith('</code>')) {
 				parent.appendChild(el('code', 'example-code', part.slice(6, -7)));
 			} else if (part.startsWith('<uni>') && part.endsWith('</uni>')) {
 				const text = part.slice(5, -6);
 				parent.appendChild(buildGlyphSpan(text, /^[1234]+$/.test(text), 'example-uni'));
+			} else if (part.startsWith('<strong>') && part.endsWith('</strong>')) {
+				parent.appendChild(el('strong', null, part.slice(8, -9)));
 			} else if (part) {
 				parent.appendChild(document.createTextNode(part));
 			}
