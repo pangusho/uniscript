@@ -74,9 +74,9 @@ const SAMPLE_LANGUAGES = [
 	},
 	{
 		code: 'yue',
-		name: 'Chinese (Cantonese)',
+		name: 'Cantonese',
 		notes: [
-			'This phonemic mapping follows Standard Hong Kong Cantonese (shown in Jyutping), keeping initial <code>n</code> distinct from <code>l</code> and preserving initial <code>ng</code> as <uni>x</uni>. Bare vowel-initial syllables begin with a glottal stop <uni>q</uni> (e.g., <code>愛</code> → <uni>qOy</uni>). Final stops <code>-p</code>, <code>-t</code>, and <code>-k</code> are written as <uni>p</uni>, <uni>t</uni>, and <uni>k</uni>, final <code>-ng</code> as <uni>x</uni>, and final glides <code>-i</code> and <code>-u</code> as <uni>y</uni> and <uni>w</uni> (e.g., <code>自由</code> → <uni>Di3yE4w</uni>).',
+			'This phonemic mapping (shown in Jyutping) keeps initial <code>n</code> distinct from <code>l</code> and preserves initial <code>ng</code> as <uni>x</uni>. Bare vowel-initial syllables begin with a glottal stop <uni>q</uni> (e.g., <code>愛</code> → <uni>qOy</uni>). Final stops <code>-p</code>, <code>-t</code>, and <code>-k</code> are written as <uni>p</uni>, <uni>t</uni>, and <uni>k</uni>, final <code>-ng</code> as <uni>x</uni>, and final glides <code>-i</code> and <code>-u</code> as <uni>y</uni> and <uni>w</uni> (e.g., <code>自由</code> → <uni>Di3yE4w</uni>).',
 			'The complementary vowels <code>oe</code> and <code>eo</code> merge as <uni>o</uni> (<code>eo</code> occurs only before <code>-i</code>, <code>-n</code>, and <code>-t</code>), while long <code>aa</code> and short <code>a</code> are written as <uni>A</uni> and <uni>E</uni> (e.g., <code>三</code> → <uni>sA1m</uni>, <code>心</code> → <uni>sE1m</uni>). Tone marks sit on the vowel, with the mid-level tone (3) left unmarked; checked syllables ending in <code>-p</code>, <code>-t</code>, or <code>-k</code> reuse tones 1, 3, and 6 (e.g., <code>一</code> → <uni>yE1t</uni>, <code>八</code> → <uni>bAt</uni>, <code>六</code> → <uni>lU3k</uni>), and syllabic nasals carry the tone mark directly (e.g., <code>唔</code> → <uni>m4</uni>, <code>五</code> → <uni>x23</uni>).',
 		],
 		tables: [
@@ -117,51 +117,10 @@ const SAMPLE_LANGUAGES = [
 		original: '人人生出嚟就係自由嘅，喺尊嚴同權利上一律平等。佢哋具有理性同良心，而且應該用兄弟間嘅關係嚟互相對待。',
 	},
 	{
-		code: 'zh',
-		name: 'Chinese (Mandarin)',
-		notes: [
-			'Every vowel-initial syllable begins with a glottal stop <uni>q</uni>, including syllables spelled in Pinyin with <code>y-</code>, <code>w-</code>, or a bare vowel—for example, <code>而</code> (<code>ér</code>) → <uni>qE2Z</uni>.',
-			'The palatals <code>j</code>, <code>q</code>, and <code>x</code> preserve the historical jiānyīn/tuányīn (尖/团) distinction: jiānyīn (尖) words merge with <code>z</code>, <code>c</code>, and <code>s</code> as <uni>D</uni>, <uni>T</uni>, and <uni>s</uni> (e.g., <code>心</code> → <uni>si1n</uni>), while tuányīn (团) words merge with <code>g</code>, <code>k</code>, and <code>h</code> as <uni>g</uni>, <uni>k</uni>, and <uni>K</uni> (e.g., <code>权</code> → <uni>kua2n</uni>, <code>兄</code> → <uni>KiU1x</uni>, <code>系</code> → <uni>Ki4</uni>).',
-			'The syllabic <code>-i</code>* after <code>z</code>, <code>c</code>, <code>s</code>, <code>zh</code>, <code>ch</code>, <code>sh</code>, and <code>r</code> is written as <uni>I</uni>. The four full tones are marked with <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni>, while the neutral tone is left unmarked (e.g., <code>们</code> → <uni>mEn</uni>, <code>的</code> → <uni>dE</uni>).',
-		],
-		tables: [
-			{
-				title: 'Consonants',
-				sourceLabel: 'Pinyin',
-				items: [
-					['b', 'b'], ['p', 'p'], ['m', 'm'], ['f', 'f'],
-					['d', 'd'], ['t', 't'], ['n', 'n'], ['l', 'l'],
-					['g\nj (团)', 'g'], ['k\nq (团)', 'k'], ['h\nx (团)', 'K'],
-					['zh', 'j'], ['ch', 'c'], ['sh', 'S'], ['r', 'Z'],
-					['z\nj (尖)', 'D'], ['c\nq (尖)', 'T'], ['s\nx (尖)', 's'],
-					['∅\n(vowel-init.)', 'q'], ['-ng', 'x'],
-				],
-			},
-			{
-				title: 'Vowels',
-				sourceLabel: 'Pinyin',
-				items: [
-					['a', 'a'], ['o', 'O'], ['e', 'E'], ['i', 'i'], ['u', 'U'], ['ü', 'u'],
-					['-i*', 'I'],
-				],
-			},
-			{
-				title: 'Tones',
-				sourceLabel: 'Tone',
-				items: [
-					['ā', '1', true], ['á', '2', true], ['ǎ', '3', true], ['à', '4', true],
-					['a\n(neutral)', '', true],
-				],
-			},
-		],
-		sample: 'ZE2nZE2n SE1x qE2Z DI4qiU2 , Da4i DU1nqia2n KE2 kua2nli4 Sa4x qi2lu4 pi2xdE3x . ta1mEn fU4qiU3 li3si4x KE2 lia2xsi1n , bi4x qi1x qi3 KiU1xdi4 gUa1nKi4 dE Di1xSE2n KU4sia1x dUi4da4i .',
-		original: '人人生而自由，在尊严和权利上一律平等。他们赋有理性和良心，并应以兄弟关系的精神互相对待。',
-	},
-	{
 		code: 'en',
 		name: 'English',
 		notes: [
-			'This is a General American phonemic transcription, shown in IPA because English spelling does not correspond closely to pronunciation. Tense vowels and diphthongs are written with a following <uni>y</uni> or <uni>w</uni> glide (e.g., /iː/ → <uni>iy</uni>, /uː/ → <uni>Uw</uni>, /eɪ/ → <uni>ey</uni>, /aɪ/ → <uni>ay</uni>, /aʊ/ → <uni>aw</uni>), and function words use their strong forms (e.g., <code>a</code> → <uni>ey</uni>, <code>and</code> → <uni>and</uni>, <code>are</code> → <uni>Ar</uni>, <code>of</code> → <uni>Ev</uni>).',
+			'This is a phonemic transcription, shown in IPA because English spelling does not correspond closely to pronunciation. Tense vowels and diphthongs are written with a following <uni>y</uni> or <uni>w</uni> glide (e.g., /iː/ → <uni>iy</uni>, /uː/ → <uni>Uw</uni>, /eɪ/ → <uni>ey</uni>, /aɪ/ → <uni>ay</uni>, /aʊ/ → <uni>aw</uni>), and function words use their strong forms (e.g., <code>a</code> → <uni>ey</uni>, <code>and</code> → <uni>and</uni>, <code>are</code> → <uni>Ar</uni>, <code>of</code> → <uni>Ev</uni>).',
 		],
 		tables: [
 			{
@@ -481,6 +440,47 @@ const SAMPLE_LANGUAGES = [
 		original: '모든 인간은 태어날 때부터 자유로우며 그 존엄과 권리에 있어 동등하다. 인간은 천부적으로 이성과 양심을 부여받았으며 서로 형제애의 정신으로 행동하여야 한다.',
 	},
 	{
+		code: 'zh',
+		name: 'Mandarin',
+		notes: [
+			'Every vowel-initial syllable begins with a glottal stop <uni>q</uni>, including syllables spelled in Pinyin with <code>y-</code>, <code>w-</code>, or a bare vowel—for example, <code>而</code> (<code>ér</code>) → <uni>qE2Z</uni>.',
+			'The palatals <code>j</code>, <code>q</code>, and <code>x</code> preserve the historical jiānyīn/tuányīn (尖/团) distinction: jiānyīn (尖) words merge with <code>z</code>, <code>c</code>, and <code>s</code> as <uni>D</uni>, <uni>T</uni>, and <uni>s</uni> (e.g., <code>心</code> → <uni>si1n</uni>), while tuányīn (团) words merge with <code>g</code>, <code>k</code>, and <code>h</code> as <uni>g</uni>, <uni>k</uni>, and <uni>K</uni> (e.g., <code>权</code> → <uni>kua2n</uni>, <code>兄</code> → <uni>KiU1x</uni>, <code>系</code> → <uni>Ki4</uni>).',
+			'The syllabic <code>-i</code>* after <code>z</code>, <code>c</code>, <code>s</code>, <code>zh</code>, <code>ch</code>, <code>sh</code>, and <code>r</code> is written as <uni>I</uni>. The four full tones are marked with <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni>, while the neutral tone is left unmarked (e.g., <code>们</code> → <uni>mEn</uni>, <code>的</code> → <uni>dE</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Pinyin',
+				items: [
+					['b', 'b'], ['p', 'p'], ['m', 'm'], ['f', 'f'],
+					['d', 'd'], ['t', 't'], ['n', 'n'], ['l', 'l'],
+					['g\nj (团)', 'g'], ['k\nq (团)', 'k'], ['h\nx (团)', 'K'],
+					['zh', 'j'], ['ch', 'c'], ['sh', 'S'], ['r', 'Z'],
+					['z\nj (尖)', 'D'], ['c\nq (尖)', 'T'], ['s\nx (尖)', 's'],
+					['∅\n(vowel-init.)', 'q'], ['-ng', 'x'],
+				],
+			},
+			{
+				title: 'Vowels',
+				sourceLabel: 'Pinyin',
+				items: [
+					['a', 'a'], ['o', 'O'], ['e', 'E'], ['i', 'i'], ['u', 'U'], ['ü', 'u'],
+					['-i*', 'I'],
+				],
+			},
+			{
+				title: 'Tones',
+				sourceLabel: 'Tone',
+				items: [
+					['ā', '1', true], ['á', '2', true], ['ǎ', '3', true], ['à', '4', true],
+					['a\n(neutral)', '', true],
+				],
+			},
+		],
+		sample: 'ZE2nZE2n SE1x qE2Z DI4qiU2 , Da4i DU1nqia2n KE2 kua2nli4 Sa4x qi2lu4 pi2xdE3x . ta1mEn fU4qiU3 li3si4x KE2 lia2xsi1n , bi4x qi1x qi3 KiU1xdi4 gUa1nKi4 dE Di1xSE2n KU4sia1x dUi4da4i .',
+		original: '人人生而自由，在尊严和权利上一律平等。他们赋有理性和良心，并应以兄弟关系的精神互相对待。',
+	},
+	{
 		code: 'nv',
 		name: 'Navajo',
 		notes: [
@@ -517,7 +517,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Persian',
 		dir: 'rtl',
 		notes: [
-			'This phonemic transcription is based on Iranian Persian (grouping all 32 letters by sound), with short vowels and the ezāfe (<code>-e</code> / <code>-ye</code>) written out.',
+			'This phonemic transcription groups all 32 letters by sound, with short vowels and the ezāfe (<code>-e</code> / <code>-ye</code>) written out.',
 			'Word-initial vowels are written without <uni>q</uni> whether spelled with <code>ا</code> or <code>ع</code> (e.g., <code>افراد</code> → <uni>afrAd</uni>, <code>عقل</code> → <uni>aGl</uni>), and silent <code>ع</code> and <code>ء</code> are omitted.',
 		],
 		tables: [
@@ -547,19 +547,19 @@ const SAMPLE_LANGUAGES = [
 		code: 'pl',
 		name: 'Polish',
 		notes: [
-			'This mapping is based on Polish spelling. Acute palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>), <code>rz</code> is written as <uni>r1</uni>, <code>ó</code> is written as <uni>O2</uni>, and nasal vowels are marked with <uni>4</uni>. A softening <code>i</code> is kept as <uni>i</uni> (e.g., <code>siebie</code> → <uni>siebie</uni>, <code>wolni</code> → <uni>vOlni</uni>).',
+			'Acute palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>), <code>rz</code> is written as <uni>r1</uni>, <code>ó</code> is written as <uni>O2</uni>, and nasal vowels are marked with <uni>4</uni>. A softening <code>i</code> is kept as <uni>i</uni> (e.g., <code>siebie</code> → <uni>siebie</uni>, <code>wolni</code> → <uni>vOlni</uni>).',
 		],
 		tables: [
 			{
 				title: 'Consonants',
 				sourceLabel: 'Polish',
 				items: [
-					['b', 'b'], ['c', 'T'], ['ch, h', 'K'], ['cz', 'c'], ['ć', 'T1'],
+					['b', 'b'], ['c', 'T'], ['ch', 'K'], ['cz', 'c'], ['ć', 'T1'],
 					['d', 'd'], ['dz', 'D'], ['dż', 'j'], ['dź', 'D3'], ['f', 'f'],
-					['g', 'g'], ['j', 'y'], ['k', 'k'], ['l', 'l'], ['ł', 'w'],
-					['m', 'm'], ['n', 'n'], ['ń', 'N'], ['p', 'p'], ['r', 'r'],
-					['rz', 'r1'], ['s', 's'], ['sz', 'S'], ['ś', 's1'], ['t', 't'],
-					['w', 'v'], ['z', 'z'], ['ż', 'Z'], ['ź', 'z3'],
+					['g', 'g'], ['h', 'h'], ['j', 'y'], ['k', 'k'], ['l', 'l'],
+					['ł', 'w'], ['m', 'm'], ['n', 'n'], ['ń', 'N'], ['p', 'p'],
+					['r', 'r'], ['rz', 'r1'], ['s', 's'], ['sz', 'S'], ['ś', 's1'],
+					['t', 't'], ['w', 'v'], ['z', 'z'], ['ż', 'Z'], ['ź', 'z3'],
 				],
 			},
 			{
@@ -611,7 +611,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'ru',
 		name: 'Russian',
 		notes: [
-			'Front vowels represent the soft (palatalizing) vowels, and back vowels represent the hard vowels. The soft sign <code>ь</code> is written as <uni>y</uni>, and the hard sign <code>ъ</code> is written as <uni>w</uni>.',
+			'Front vowels represent the soft (palatalizing) vowels, and back vowels represent the hard vowels. An unstressed <code>е</code> that is underlyingly <code>ё</code> is still written as <uni>o</uni> (e.g., <code>сестра</code> → <uni>sostrA1</uni>, cf. <code>сёстры</code>; <code>наделены</code> → <uni>nAdelonI1</uni>, cf. <code>наделён</code>). After a paired hard consonant, <code>е</code> is written as <uni>E</uni> if it does not soften it (e.g., in loanwords like <code>тест</code> → <uni>tEst</uni>, <code>кафе</code> → <uni>kAfE1</uni>), whereas it stays <uni>e</uni> after the unpaired hard consonants <code>ж</code>, <code>ш</code>, and <code>ц</code> (e.g., <code>отношении</code> → <uni>OtnOSe1nii</uni>).',
+			'The soft sign <code>ь</code> is written as <uni>y</uni>, and the hard sign <code>ъ</code> is written as <uni>w</uni>. Stress is marked with <uni>1</uni> on all polysyllabic words (e.g., <code>своём</code> → <uni>svOo1m</uni>).',
 		],
 		tables: [
 			{
@@ -626,22 +627,23 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 			{
-				title: 'Vowels (hard / soft)',
+				title: 'Vowels (hard / soft) & stress',
 				sourceLabel: 'Cyrillic',
 				items: [
 					['а', 'A'], ['я', 'a'], ['о', 'O'], ['ё', 'o'], ['у', 'U'],
 					['ю', 'u'], ['ы', 'I'], ['и', 'i'], ['э', 'E'], ['е', 'e'],
+					['stress', '1', true],
 				],
 			},
 		],
-		sample: 'vse ludi rOZdAutsa svObOdnImi i rAvnImi v svOom dOstOinstve i prAvAK . Oni nAdelenI rAzUmOm i sOvestyu i dOlZnI pOstUpAty v OtnOSenii drUg drUgA v dUKe brAtstvA .',
+		sample: 'vse lu1di rOZdA1utsa svObO1dnImi i rA1vnImi v svOo1m dOstO1instve i prAvA1K . Oni1 nAdelonI1 rA1zUmOm i sO1vestyu i dOlZnI1 pOstUpA1ty v OtnOSe1nii drUg drU1gA v dU1Ke brA1tstvA .',
 		original: 'Все люди рождаются свободными и равными в своём достоинстве и правах. Они наделены разумом и совестью и должны поступать в отношении друг друга в духе братства.',
 	},
 	{
 		code: 'es',
 		name: 'Spanish',
 		notes: [
-			'This mapping is based on Castilian pronunciation, where <code>z</code> and soft <code>c</code> (/θ/) are written as <uni>T</uni>. Silent <code>h</code> is omitted, and <code>y</code> is always written as <uni>i</uni>—both as a vowel and as a consonant (e.g., <code>yo</code> → <uni>iO</uni>, <code>mayo</code> → <uni>mA1iO</uni>)—reserving <uni>y</uni> for <code>ll</code> (e.g., <code>calle</code> → <uni>kA1ye</uni>). Stress is marked with <uni>1</uni> on all polysyllabic words (even when not accented in Spanish spelling).',
+			'The letters <code>z</code> and soft <code>c</code> are kept distinct from <code>s</code> and written as <uni>T</uni>. Silent <code>h</code> is omitted, and <code>y</code> is always written as <uni>i</uni>—both as a vowel and as a consonant (e.g., <code>yo</code> → <uni>iO</uni>, <code>mayo</code> → <uni>mA1iO</uni>)—reserving <uni>y</uni> for <code>ll</code> (e.g., <code>calle</code> → <uni>kA1ye</uni>). Stress is marked with <uni>1</uni> on all polysyllabic words (even when not accented in Spanish spelling).',
 		],
 		tables: [
 			{
@@ -699,7 +701,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'sv',
 		name: 'Swedish',
 		notes: [
-			'This phonemic mapping represents Central Standard Swedish. The sje-sound (/ɧ/, spelled <code>sj</code>, <code>skj</code>, <code>stj</code>, and soft <code>sk</code>) is written as <uni>S</uni> (e.g., <code>sju</code> → <uni>SI</uni>, <code>människor</code> → <uni>manniSUr</uni>), while the tje-sound (/ɕ/, spelled <code>tj</code>, <code>kj</code>, and soft <code>k</code>) is written as <uni>c</uni> (e.g., <code>kjol</code> → <uni>cUl</uni>, <code>köpa</code> → <uni>copA</uni>). To preserve an older and dialectal distinction, <code>dj</code>, <code>gj</code>, and soft <code>g</code> are written as <uni>j</uni> (e.g., <code>djur</code> → <uni>jIr</uni>, <code>gentemot</code> → <uni>jentemUt</uni>), whereas <code>j</code>, <code>hj</code>, and <code>lj</code> are written as <uni>y</uni> (e.g., <code>hjälp</code> → <uni>yalp</uni>, <code>ljus</code> → <uni>yIs</uni>). The letter <code>x</code> is written as <uni>ks</uni>, <code>ck</code> as <uni>kk</uni>, and <code>gn</code> as <uni>xn</uni> when pronounced /ŋn/, while retroflex clusters (<code>rd</code>, <code>rl</code>, <code>rn</code>, <code>rs</code>, <code>rt</code>) are kept as <uni>r</uni> plus the following consonant.',
+			'The sje-sound (/ɧ/, spelled <code>sj</code>, <code>skj</code>, <code>stj</code>, and soft <code>sk</code>) is written as <uni>S</uni> (e.g., <code>sju</code> → <uni>SI</uni>, <code>människor</code> → <uni>manniSUr</uni>), while the tje-sound (/ɕ/, spelled <code>tj</code>, <code>kj</code>, and soft <code>k</code>) is written as <uni>c</uni> (e.g., <code>kjol</code> → <uni>cUl</uni>, <code>köpa</code> → <uni>copA</uni>). To preserve an older and dialectal distinction, <code>dj</code>, <code>gj</code>, and soft <code>g</code> are written as <uni>j</uni> (e.g., <code>djur</code> → <uni>jIr</uni>, <code>gentemot</code> → <uni>jentemUt</uni>), whereas <code>j</code>, <code>hj</code>, and <code>lj</code> are written as <uni>y</uni> (e.g., <code>hjälp</code> → <uni>yalp</uni>, <code>ljus</code> → <uni>yIs</uni>). The letter <code>x</code> is written as <uni>ks</uni>, <code>ck</code> as <uni>kk</uni>, and <code>gn</code> as <uni>xn</uni> when pronounced /ŋn/, while retroflex clusters (<code>rd</code>, <code>rl</code>, <code>rn</code>, <code>rs</code>, <code>rt</code>) are kept as <uni>r</uni> plus the following consonant.',
 			'Because stressed-syllable vowel and consonant length are complementary in Swedish, vowel length is left unmarked and geminated consonants are doubled instead—even where standard Swedish does not double them, such as final <code>m</code>, final <code>n</code>, and <code>och</code> (e.g., <code>hem</code> → <uni>hemm</uni>, <code>men</code> → <uni>menn</uni>, <code>och</code> → <uni>Okk</uni>, <code>de</code> → <uni>dOmm</uni>). Pitch accent is left unmarked. Because closed <code>o</code> (/uː, ʊ/) is written as <uni>U</uni> and <code>y</code> (/yː, ʏ/) as <uni>u</uni>, central rounded <code>u</code> (/ʉː, ɵ/) is written as <uni>I</uni> (e.g., <code>utrustade</code> → <uni>ItrIstAde</uni>).',
 		],
 		tables: [
@@ -814,6 +816,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Turkish',
 		notes: [
 			'Turkish’s eight vowels map neatly onto Uniscript’s four front/back vowel pairs, so <code>e</code> is written as <uni>a</uni> (the front counterpart of <uni>A</uni>).',
+			'Long <code>a</code>, <code>i</code>, and <code>u</code> may optionally be marked with <uni>2</uni> (e.g., <code>tarih</code> → <uni>tA2rih</uni>, <code>resmî</code> → <uni>rasmi2</uni>, <code>suret</code> → <uni>sU2rat</uni>). When <code>g</code>, <code>k</code>, or <code>l</code> is palatalized in a back-vowel environment, it is marked with a dot diacritic; for example, <code>rüzgâr</code> → <uni>ruzg3Ar</uni>, <code>kâr</code> → <uni>k1Ar</uni>, and <code>rol</code> → <uni>rOl3</uni>.',
 		],
 		tables: [
 			{
