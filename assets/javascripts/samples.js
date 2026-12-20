@@ -845,8 +845,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'vi',
 		name: 'Vietnamese',
 		notes: [
-			'This mapping preserves standard Quốc ngữ distinctions (<code>tr/ch</code>, <code>s/x</code>, <code>r/d/gi</code>), merging <code>c, k, q</code> → <uni>k</uni>, <code>g, gh</code> → <uni>G</uni>, and <code>ng, ngh</code> → <uni>x</uni>. Both medial and final <code>o</code> and <code>u</code> (/w/) are written as <uni>w</uni>, and final <code>i</code> and <code>y</code> (/j/) are written as <uni>y</uni> (e.g., <code>qu</code> → <uni>kw</uni>, <code>hóa</code> → <uni>hwAA1</uni>).',
-			'Short <code>ă</code> and <code>â</code> are written as <uni>A</uni> and <uni>E</uni>, and long <code>a</code> and <code>ơ</code> are doubled (<uni>AA</uni> and <uni>EE</uni>), keeping all diacritics free for the six tones (so <code>au</code>/<code>ao</code> → <uni>Aw</uni>/<uni>AAw</uni> and <code>ay</code>/<code>ai</code> → <uni>Ay</uni>/<uni>AAy</uni>). Before <code>nh</code> and <code>ch</code>, <code>a</code> is written as <uni>a</uni> rather than <uni>AA</uni> (<code>anh</code> → <uni>aN</uni>, <code>ach</code> → <uni>ac</uni>, not <uni>AAN</uni> or <uni>AAc</uni>). The level ngang tone is left unmarked, and the other tones are placed on the main (or second) vowel.',
+			'This mapping preserves standard Quốc ngữ distinctions (<code>tr/ch</code>, <code>s/x</code>, <code>r/d/gi</code>), merging <code>c, k, q</code> → <uni>k</uni>, <code>g, gh</code> → <uni>G</uni>, and <code>ng, ngh</code> → <uni>x</uni>. Both medial and final <code>o</code> and <code>u</code> (/w/) are written as <uni>w</uni>, and final <code>i</code> and <code>y</code> (/j/) are written as <uni>y</uni> (e.g., <code>qu</code> → <uni>kw</uni>, <code>hóa</code> → <uni>hwA1</uni>).',
+			'Short <code>ă</code> and <code>â</code> are written as <uni>A</uni> and <uni>E</uni>, and occur only in closed syllables (including those ending in a glide <uni>w</uni> or <uni>y</uni>). To distinguish them while keeping diacritics free for the six tones, long <code>a</code> and <code>ơ</code> are doubled (<uni>AA</uni> and <uni>EE</uni>) in closed syllables (e.g., <code>ban</code> → <uni>bAAn</uni>, <code>với</code> → <uni>vEE1y</uni>; <code>au</code>/<code>ao</code> → <uni>Aw</uni>/<uni>AAw</uni>, <code>ay</code>/<code>ai</code> → <uni>Ay</uni>/<uni>AAy</uni>), and stay single (<uni>A</uni> and <uni>E</uni>) in open syllables (e.g., <code>ra</code> → <uni>rA</uni>, <code>mơ</code> → <uni>mE</uni>). Before <code>nh</code> and <code>ch</code>, <code>a</code> is written as <uni>a</uni> rather than <uni>AA</uni> (<code>anh</code> → <uni>aN</uni>, <code>ach</code> → <uni>ac</uni>, not <uni>AAN</uni> or <uni>AAc</uni>). The level ngang tone is left unmarked, and the other tones are placed on the main (or second) vowel.',
 		],
 		tables: [
 			{
@@ -866,9 +866,9 @@ const SAMPLE_LANGUAGES = [
 				title: 'Vowels & diphthongs',
 				sourceLabel: 'Vietnamese / IPA',
 				items: [
-					['a\n/aː/', 'AA'], ['ă\n/a/', 'A'], ['â\n/ə/', 'E'], ['e\n/ɛ/', 'a'],
+					['a (closed)\n/aː/', 'AA'], ['a (open) /aː/,\nă /a/', 'A'], ['â /ə/,\nơ (open) /əː/', 'E'], ['e\n/ɛ/', 'a'],
 					['ê\n/e/', 'e'], ['i, y\n/i/', 'i'], ['o\n/ɔ/', 'o'], ['ô\n/o/', 'O'],
-					['ơ\n/əː/', 'EE'], ['u\n/u/', 'U'], ['ư\n/ɯ/', 'I'],
+					['ơ (closed)\n/əː/', 'EE'], ['u\n/u/', 'U'], ['ư\n/ɯ/', 'I'],
 					['ia, iê,\nya, yê\n/iə/', 'ie'], ['ua, uô\n/uə/', 'UO'], ['ưa, ươ\n/ɯə/', 'IE'],
 				],
 			},
@@ -881,7 +881,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tE1t kAA2 mo3y xIE4y SiN rAA de4w dIE3k tI3 zo vAA4 bi4N dA2x ve4 NEn fE2m vAA4 kwie4n . mo3y kon xIE4y de4w dIE3k tAA3w hwAA1 bAAn co li1 Ti1 vAA4 lIEx tEm vAA4 kE4n fAA2y dO1y sI2 vEE1y NAw Tox ti4N bA4x hI23w .',
+		sample: 'tE1t kA2 mo3y xIE4y SiN rA de4w dIE3k tI3 zo vA4 bi4N dA2x ve4 NEn fE2m vA4 kwie4n . mo3y kon xIE4y de4w dIE3k tAA3w hwA1 bAAn co li1 Ti1 vA4 lIEx tEm vA4 kE4n fAA2y dO1y sI2 vEE1y NAw Tox ti4N bA4x hI23w .',
 		original: 'Tất cả mọi người sinh ra đều được tự do và bình đẳng về nhân phẩm và quyền. Mọi con người đều được tạo hóa ban cho lý trí và lương tâm và cần phải đối xử với nhau trong tình bằng hữu.',
 	},
 	{
