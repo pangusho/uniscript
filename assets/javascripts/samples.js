@@ -696,6 +696,38 @@ const SAMPLE_LANGUAGES = [
 		original: 'Watu wote wamezaliwa huru, hadhi na haki zao ni sawa. Wote wamejaliwa akili na dhamiri, hivyo yapasa watendeane kindugu.',
 	},
 	{
+		code: 'sv',
+		name: 'Swedish',
+		notes: [
+			'This phonemic mapping represents Central Standard Swedish. The sje-sound (/ɧ/, spelled <code>sj</code>, <code>skj</code>, <code>stj</code>, and soft <code>sk</code>) is written as <uni>S</uni> (e.g., <code>sju</code> → <uni>SI</uni>, <code>människor</code> → <uni>manniSUr</uni>), while the tje-sound (/ɕ/, spelled <code>tj</code>, <code>kj</code>, and soft <code>k</code>) is written as <uni>c</uni> (e.g., <code>kjol</code> → <uni>cUl</uni>, <code>köpa</code> → <uni>copA</uni>). To preserve an older and dialectal distinction, <code>dj</code>, <code>gj</code>, and soft <code>g</code> are written as <uni>j</uni> (e.g., <code>djur</code> → <uni>jIr</uni>, <code>gentemot</code> → <uni>jentemUt</uni>), whereas <code>j</code>, <code>hj</code>, and <code>lj</code> are written as <uni>y</uni> (e.g., <code>hjälp</code> → <uni>yalp</uni>, <code>ljus</code> → <uni>yIs</uni>). The letter <code>x</code> is written as <uni>ks</uni>, <code>ck</code> as <uni>kk</uni>, and <code>gn</code> as <uni>xn</uni> when pronounced /ŋn/, while retroflex clusters (<code>rd</code>, <code>rl</code>, <code>rn</code>, <code>rs</code>, <code>rt</code>) are kept as <uni>r</uni> plus the following consonant.',
+			'Because stressed-syllable vowel and consonant length are complementary in Swedish, vowel length is left unmarked and geminated consonants are doubled instead—even where standard Swedish does not double them, such as final <code>m</code>, final <code>n</code>, and <code>och</code> (e.g., <code>hem</code> → <uni>hemm</uni>, <code>men</code> → <uni>menn</uni>, <code>och</code> → <uni>Okk</uni>, <code>de</code> → <uni>dOmm</uni>). Pitch accent is left unmarked. Because closed <code>o</code> (/uː, ʊ/) is written as <uni>U</uni> and <code>y</code> (/yː, ʏ/) as <uni>u</uni>, central rounded <code>u</code> (/ʉː, ɵ/) is written as <uni>I</uni> (e.g., <code>utrustade</code> → <uni>ItrIstAde</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Swedish / IPA',
+				items: [
+					['b\n/b/', 'b'], ['d\n/d/', 'd'], ['dj, gj,\nsoft g\n/j/', 'j'], ['f\n/f/', 'f'],
+					['g (hard)\n/ɡ/', 'g'], ['h\n/h/', 'h'], ['j, hj, lj\n/j/', 'y'], ['k (hard),\nc, ck\n/k/', 'k'],
+					['l\n/l/', 'l'], ['m\n/m/', 'm'], ['n\n/n/', 'n'], ['ng, n\n(before k)\n/ŋ/', 'x'],
+					['p\n/p/', 'p'], ['r\n/r/', 'r'], ['s, soft c, z\n/s/', 's'], ['sj, skj, stj,\nsoft sk\n/ɧ/', 'S'],
+					['t\n/t/', 't'], ['tj, kj,\nsoft k\n/ɕ/', 'c'], ['v, w\n/v/', 'v'],
+				],
+			},
+			{
+				title: 'Vowels',
+				sourceLabel: 'Swedish / IPA',
+				items: [
+					['a\n/ɑː, a/', 'A'], ['e\n/eː, ɛ/', 'e'], ['i\n/iː, ɪ/', 'i'],
+					['o\n/uː, ʊ/', 'U'], ['u\n/ʉː, ɵ/', 'I'], ['y\n/yː, ʏ/', 'u'],
+					['å, o\n/oː, ɔ/', 'O'], ['ä\n/ɛː, ɛ/', 'a'], ['ö\n/øː, œ/', 'o'],
+				],
+			},
+		],
+		sample: 'AllA manniSUr ar foddA friA Okk likA i varde Okk rattigheter . dOmm ar ItrIstAde med fornIft Okk sAmvete Okk bor hAndlA jentemUt vArAndrA i en AndA Av brUderskAp .',
+		original: 'Alla människor är födda fria och lika i värde och rättigheter. De är utrustade med förnuft och samvete och bör handla gentemot varandra i en anda av broderskap.',
+	},
+	{
 		code: 'ta',
 		name: 'Tamil',
 		notes: [
