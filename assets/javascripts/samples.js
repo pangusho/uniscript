@@ -276,7 +276,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Greek',
 		notes: [
 			'This mapping follows Modern Greek pronunciation, while keeping historical <code>υ</code>, <code>οι</code>, and <code>υι</code> distinct as <uni>u</uni> rather than <uni>i</uni>. The digraphs <code>αυ</code>, <code>ευ</code>, and <code>ηυ</code> are written as <uni>aw</uni>, <uni>ew</uni>, and <uni>iw</uni> regardless of voicing (e.g., <code>ελεύθεροι</code> → <uni>ele1wTeru</uni>, <code>πνεύμα</code> → <uni>pne1wma</uni>).',
-			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>a1xKOs</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are simplified to a single letter (e.g., <code>νν</code> → <uni>n</uni>).',
+			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>a1xKOs</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
 		],
 		tables: [
 			{
@@ -299,7 +299,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'O1lu u a1nTrOpu GeniU1nte ele1wTeru ke i1su stin aksiOpre1pia ke ta DikeO1mata . i1ne prukisme1nu me lOGiki1 ke suni1Disi , ke Ofi1lUn na sumperife1rOnte metaksu1 tUs me pne1wma aDelfOsu1nis .',
+		sample: 'O1lu u a1nTrOpu GenniU1nte ele1wTeru ke i1su stin aksiOpre1pia ke ta DikeO1mata . i1ne prukisme1nu me lOGiki1 ke suni1Disi , ke Ofi1lUn na sumperife1rOnte metaksu1 tUs me pne1wma aDelfOsu1nis .',
 		original: 'Όλοι οι άνθρωποι γεννιούνται ελεύθεροι και ίσοι στην αξιοπρέπεια και τα δικαιώματα. Είναι προικισμένοι με λογική και συνείδηση, και οφείλουν να συμπεριφέρονται μεταξύ τους με πνεύμα αδελφοσύνης.',
 	},
 	{
@@ -571,7 +571,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'pl',
 		name: 'Polish',
 		notes: [
-			'Acute palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>), <code>rz</code> is written as <uni>r1</uni>, <code>ó</code> is written as <uni>O2</uni>, and nasal vowels are marked with <uni>4</uni>. A softening <code>i</code> is kept as <uni>i</uni> (e.g., <code>siebie</code> → <uni>siebie</uni>, <code>wolni</code> → <uni>vOlni</uni>).',
+			'Acute palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>, <code>ń</code> → <uni>n3</uni>), <code>rz</code> is written as <uni>N</uni>, <code>ó</code> is written as <uni>O2</uni>, and nasal vowels are marked with <uni>4</uni>. A softening <code>i</code> is kept as <uni>i</uni> (e.g., <code>siebie</code> → <uni>siebie</uni>, <code>wolni</code> → <uni>vOlni</uni>).',
 		],
 		tables: [
 			{
@@ -581,8 +581,8 @@ const SAMPLE_LANGUAGES = [
 					['b', 'b'], ['c', 'T'], ['ch', 'K'], ['cz', 'c'], ['ć', 'T1'],
 					['d', 'd'], ['dz', 'D'], ['dż', 'j'], ['dź', 'D3'], ['f', 'f'],
 					['g', 'g'], ['h', 'h'], ['j', 'y'], ['k', 'k'], ['l', 'l'],
-					['ł', 'w'], ['m', 'm'], ['n', 'n'], ['ń', 'N'], ['p', 'p'],
-					['r', 'r'], ['rz', 'r1'], ['s', 's'], ['sz', 'S'], ['ś', 's1'],
+					['ł', 'w'], ['m', 'm'], ['n', 'n'], ['ń', 'n3'], ['p', 'p'],
+					['r', 'r'], ['rz', 'N'], ['s', 's'], ['sz', 'S'], ['ś', 's1'],
 					['t', 't'], ['w', 'v'], ['z', 'z'], ['ż', 'Z'], ['ź', 'z3'],
 				],
 			},
@@ -595,7 +595,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'vSIsTI lUDie rODA4 sie4 vOlni i rO2vni v svOyey gOdnOs1Ti i prAvAK . sA4 ObdAr1eni rOzUmem i sUmieniem i pOvinni pOste4pOvAT1 vObeT siebie v dUKU brAterstvA .',
+		sample: 'vSIsTI lUDie rODA4 sie4 vOlni i rO2vni v svOyey gOdnOs1Ti i prAvAK . sA4 ObdANeni rOzUmem i sUmieniem i pOvinni pOste4pOvAT1 vObeT siebie v dUKU brAterstvA .',
 		original: 'Wszyscy ludzie rodzą się wolni i równi w swojej godności i prawach. Są obdarzeni rozumem i sumieniem i powinni postępować wobec siebie w duchu braterstwa.',
 	},
 	{
@@ -890,7 +890,7 @@ const SAMPLE_LANGUAGES = [
 				title: 'Vowels & diphthongs',
 				sourceLabel: 'Vietnamese / IPA',
 				items: [
-					['a (closed)\n/aː/', 'AA'], ['a (open) /aː/,\nă /a/', 'A'], ['â /ə/,\nơ (open) /əː/', 'E'], ['e\n/ɛ/', 'a'],
+					['a (closed)\n/aː/', 'AA'], ['a (open) /aː/,\nă /a/', 'A'], ['â /ə/,\nơ (open) /əː/', 'E'], ['e /ɛ/,\na (-anh, -ach)', 'a'],
 					['ê\n/e/', 'e'], ['i, y\n/i/', 'i'], ['o\n/ɔ/', 'o'], ['ô\n/o/', 'O'],
 					['ơ (closed)\n/əː/', 'EE'], ['u\n/u/', 'U'], ['ư\n/ɯ/', 'I'],
 					['ia, iê,\nya, yê\n/iə/', 'ie'], ['ua, uô\n/uə/', 'UO'], ['ưa, ươ\n/ɯə/', 'IE'],
@@ -912,8 +912,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'cy',
 		name: 'Welsh',
 		notes: [
-			'The letters <code>r</code> and <code>rh</code> are written as <uni>Z</uni> and <uni>S</uni> (forming a voiced/unvoiced pair), leaving <uni>r</uni> for <code>ll</code>. The letter <code>y</code> is written as <uni>I</uni> (the same as <code>u</code>) when pronounced /ɨ/—including in <code>wy</code> (e.g., <code>rhydd</code> → <uni>SI2D</uni>, <code>gilydd</code> → <uni>gilID</uni>)—and as <uni>E</uni> when pronounced /ə/ (e.g., <code>yn</code> → <uni>En</uni>).',
-			'Long vowels are marked with <uni>2</uni> even when written without a circumflex in Welsh spelling, and apostrophes are written as <uni>q</uni>.',
+			'The letters <code>r</code> and <code>rh</code> are written as <uni>Z</uni> and <uni>S</uni> (forming a voiced/unvoiced pair), leaving <uni>r</uni> for <code>ll</code>. The letter <code>y</code> is always written as <uni>E</uni> whether pronounced /ɨ/ or /ə/ (e.g., <code>rhydd</code> → <uni>SED</uni>, <code>gilydd</code> → <uni>gilED</uni>, <code>yn</code> → <uni>En</uni>).',
+			'Long vowels are marked with <uni>2</uni> only when written with a circumflex in Welsh spelling (e.g., <code>â</code> → <uni>A2</uni>), and apostrophes are written as <uni>q</uni>.',
 		],
 		tables: [
 			{
@@ -931,11 +931,11 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Welsh',
 				items: [
 					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'],
-					['u, y /ɨ/', 'I'], ['w', 'U'], ['y /ə/', 'E'], ['long', '2', true],
+					['u', 'I'], ['w', 'U'], ['y', 'E'], ['circumflex\n(long)', '2', true],
 				],
 			},
 		],
-		sample: 'geniZ pAUb En SI2D Ak En gEdZAD A2qi gilID meUn IZDAs A hAUliAI . veqI kEnEsgAeDiZ A2 SesUm A KEdUIbOd , A dElAi pAUb EmDUIn E nAir At E rAr meUn EsbZId kEmOdlOn .',
+		sample: 'geniZ pAUb En SED Ak En gEdZAD A2qi gilED meUn IZDAs A hAUliAI . veqI kEnEsgAeDiZ A2 SesUm A KEdUEbOd , A dElAi pAUb EmDUEn E nAir At E rAr meUn EsbZEd kEmOdlOn .',
 		original: "Genir pawb yn rhydd ac yn gydradd â'i gilydd mewn urddas a hawliau. Fe'u cynysgaeddir â rheswm a chydwybod, a dylai pawb ymddwyn y naill at y llall mewn ysbryd cymodlon.",
 	},
 ];
