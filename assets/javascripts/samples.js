@@ -177,8 +177,9 @@ const SAMPLE_LANGUAGES = [
 		code: 'fr',
 		name: 'French',
 		notes: [
-			'This phonemic transcription uses no separate semivowel letters: /j/, /ɥ/, and /w/ are written as <uni>i</uni>, <uni>u</uni>, and <uni>U</uni> (e.g., <code>droits</code> → <uni>drUa</uni>, <code>doivent</code> → <uni>dUavt</uni>, <code>conscience</code> → <uni>kO4siA4s</uni>). Silent final letters are omitted except in liaison (e.g., <code>les</code> → <uni>lez</uni>, <code>doivent</code> → <uni>dUavt</uni>, <code>dans</code> → <uni>dA4z</uni>, <code>un</code> → <uni>o4n</uni>).',
-			'Lowered (open-mid) vowels are marked with <uni>3</uni> (e.g., /ɛ/ → <uni>e3</uni>), and nasal vowels are marked with <uni>4</uni> alone (without <uni>3</uni>).',
+			'This transcription uses no separate semivowel letters: /j/, /ɥ/, and /w/ are written as <uni>i</uni>, <uni>u</uni>, and <uni>U</uni> (e.g., <code>conscience</code> → <uni>kO4siE4s</uni>, <code>oui</code> → <uni>Ui</uni>, <code>fouet</code> → <uni>fUe3</uni>). The digraphs <code>oi</code> (/wa/) and <code>oin</code> (/wɛ̃/) are written <uni>Oi</uni> and <uni>Oi4</uni> to keep oral/nasal stems aligned (e.g., <code>loin</code> → <uni>lOi4</uni> / <code>éloigner</code> → <uni>elOiNe</uni>; <code>droits</code> → <uni>drOi</uni>), and stay <uni>Oi</uni> directly before a vowel for <code>oy</code> (e.g., <code>voyage</code> → <uni>vOiaZ</uni>, <code>moyen</code> → <uni>mOie4</uni>).',
+			'Lowered (open-mid) vowels are marked with <uni>3</uni> (e.g., /ɛ/ → <uni>e3</uni>), and silent final letters are omitted except in liaison (e.g., <code>les livres</code> → <uni>le livr</uni> vs. <code>les êtres</code> → <uni>lez e3tr</uni>).',
+			'Nasal vowels take <uni>4</uni> alone (without <uni>3</uni>) on their underlying base vowel so stems stay consistent across oral and nasal forms (e.g., <code>plan</code> → <uni>pla4</uni> / <code>plane</code> → <uni>plan</uni>, <code>prendre</code> → <uni>prE4dr</uni> / <code>prenons</code> → <uni>prEnO4</uni>, <code>humain</code> → <uni>ume4</uni> / <code>humaine</code> → <uni>ume3n</uni>, <code>fin</code> → <uni>fi4</uni> / <code>fine</code> → <uni>fin</uni>, <code>bon</code> → <uni>bO4</uni> / <code>bonne</code> → <uni>bO3n</uni>, <code>à jeun</code> → <uni>a Zo4</uni> / <code>jeûne</code> → <uni>Zon</uni>, <code>un</code> → <uni>u4</uni> / <code>une</code> → <uni>un</uni>).',
 		],
 		tables: [
 			{
@@ -192,16 +193,21 @@ const SAMPLE_LANGUAGES = [
 			},
 			{
 				title: 'Vowels (oral & nasal)',
-				sourceLabel: 'IPA',
+				sourceLabel: 'Spelling / IPA',
 				items: [
-					['/a/', 'a'], ['/ɑ/', 'A'], ['/e/', 'e'], ['/ɛ/', 'e3'],
-					['/ə/', 'E'], ['/i, j/', 'i'], ['/o/', 'O'], ['/ɔ/', 'O3'],
-					['/ø/', 'o'], ['/œ/', 'o3'], ['/u, w/', 'U'], ['/y, ɥ/', 'u'],
-					['/ɑ̃/', 'A4'], ['/ɛ̃/', 'e4'], ['/ɔ̃/', 'O4'], ['/œ̃/', 'o4'],
+					['a, à\n/a/', 'a'], ['an, am\n/ɑ̃/', 'a4'], ['â, a\n/ɑ/', 'A'],
+					['é, er,\nez\n/e/', 'e'], ['è, ê, e,\nai, ei\n/ɛ/', 'e3'], ['en, ain,\nein\n/ɛ̃/', 'e4'],
+					['e\n/ə/', 'E'], ['en, em\n/ɑ̃/', 'E4'],
+					['i, î, y\n/i, j/', 'i'], ['in, im,\nyn, ym\n/ɛ̃/', 'i4'],
+					['o, ô,\nau, eau\n/o/', 'O'], ['o\n/ɔ/', 'O3'], ['on, om\n/ɔ̃/', 'O4'],
+					['eu, œu\n/ø/', 'o'], ['eu, œu\n/œ/', 'o3'], ['eun\n/œ̃/', 'o4'],
+					['ou, oû\n/u, w/', 'U'],
+					['u, û\n/y, ɥ/', 'u'], ['un, um\n/œ̃/', 'u4'],
+					['oi\n/wa/', 'Oi'], ['oin\n/wɛ̃/', 'Oi4'],
 				],
 			},
 		],
-		sample: 'tU lez e3tr ume4 ne3s libr e egO A4 diNite e A4 drUa . il sO4 dUe dE re3zO4 e dE kO4siA4s e dUavt aZir lez o4 A4ve3r lez Otr dA4z o4n e3spri dE frate3rnite .',
+		sample: 'tU lez e3tr ume4 ne3s libr e egO E4 diNite e E4 drOi . il sO4 dUe dE re3zO4 e dE kO4siE4s e dOivt aZir lez u4 E4ve3r lez Otr da4z u4n e3spri dE frate3rnite .',
 		original: 'Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité.',
 	},
 	{
@@ -541,8 +547,8 @@ const SAMPLE_LANGUAGES = [
 		name: 'Persian',
 		dir: 'rtl',
 		notes: [
-			'This phonemic transcription groups all 32 letters by sound, with short vowels and the ezāfe (<code>-e</code> / <code>-ye</code>) written out.',
-			'Word-initial vowels are written without <uni>q</uni> whether spelled with <code>ا</code> or <code>ع</code> (e.g., <code>افراد</code> → <uni>afrAd</uni>, <code>عقل</code> → <uni>aGl</uni>), and silent <code>ع</code> and <code>ء</code> are omitted.',
+			'This transcription covers Iranian Persian, Dari, and Tajik with all 32 letters grouped by sound, keeping <code>غ</code> (<uni>G</uni>) distinct from <code>ق</code> (<uni>G3</uni>; e.g., <code>غذا</code> → <uni>GazA</uni>, <code>قضا</code> → <uni>G3azA</uni>). Short vowels and the ezāfe (<code>-e</code> / <code>-ye</code>) are written out, following conservative vowel forms where varieties differ (e.g., <code>به</code> → <uni>ba</uni>, <code>همه</code> → <uni>hama</uni>, <code>یک</code> → <uni>yak</uni>, <code>حیثیت</code> → <uni>haysiyat</uni>).',
+			'The eight-vowel table preserves long <code>ē</code> (<uni>e2</uni>; e.g., <code>شیر</code> “lion” → <uni>Se2r</uni>) and <code>ō</code> (<uni>O2</uni>; e.g., <code>روز</code> → <uni>rO2z</uni>). Iranian Persian merges <uni>e2</uni> with <uni>i</uni> and <uni>O2</uni> with <uni>U</uni>; Tajik merges <uni>e</uni> with <uni>i</uni> (<code>и</code>) and <uni>O</uni> with <uni>U</uni> (<code>у</code>), keeping <uni>e2</uni> (<code>е/э</code>) and <uni>O2</uni> (<code>ӯ</code>).',
 		],
 		tables: [
 			{
@@ -551,20 +557,21 @@ const SAMPLE_LANGUAGES = [
 				items: [
 					['ء، ع', 'q'], ['ب', 'b'], ['پ', 'p'], ['ت، ط', 't'], ['ث، س، ص', 's'],
 					['ج', 'j'], ['چ', 'c'], ['ح، ه', 'h'], ['خ', 'K'], ['د', 'd'],
-					['ذ، ز، ض، ظ', 'z'], ['ر', 'r'], ['ژ', 'Z'], ['ش', 'S'], ['غ، ق', 'G'],
-					['ف', 'f'], ['ک', 'k'], ['گ', 'g'], ['ل', 'l'], ['م', 'm'],
-					['ن', 'n'], ['و', 'v'], ['ی', 'y'],
+					['ذ، ز، ض، ظ', 'z'], ['ر', 'r'], ['ژ', 'Z'], ['ش', 'S'], ['غ', 'G'],
+					['ف', 'f'], ['ق', 'G3'], ['ک', 'k'], ['گ', 'g'], ['ل', 'l'],
+					['م', 'm'], ['ن', 'n'], ['و', 'v'], ['ی', 'y'],
 				],
 			},
 			{
 				title: 'Vowels',
 				sourceLabel: 'Vowel',
 				items: [
-					['a /æ/', 'a'], ['ā /ɒː/', 'A'], ['e /e/', 'e'], ['i /iː/', 'i'], ['o /o/', 'O'], ['u /uː/', 'U'],
+					['a\n/a, æ/', 'a'], ['ā\n/ɑː, ɒː, ɔ/', 'A'], ['e\n/e, ɪ, i/', 'e'], ['ē\n/eː/', 'e2'],
+					['ī\n/iː/', 'i'], ['o\n/o, ʊ, u/', 'O'], ['ō\n/oː, ɵ/', 'O2'], ['ū\n/uː/', 'U'],
 				],
 			},
 		],
-		sample: 'tamAme afrAde baSar AzAd be dOnyA miAyand va az lehAze heysiyat va hOGUG bA ham barAbarand . hame dArAye aGl va vejdAn mibASand va bAyad nesbat be yekdigar bA rUhe barAdari raftAr kOnand .',
+		sample: 'tamAme qafrAde baSar qAzAd ba dOnyA me2qAyand va qaz lehAze haysiyat va hOG3UG3 bA ham barAbarand . hama dArAye qaG3l va vejdAn me2bASand va bAyad nesbat ba yakdigar bA rUhe barAdari raftAr kOnand .',
 		original: 'تمام افراد بشر آزاد به دنیا می‌آیند و از لحاظ حیثیت و حقوق با هم برابرند. همه دارای عقل و وجدان می‌باشند و باید نسبت به یکدیگر با روح برادری رفتار کنند.',
 	},
 	{
