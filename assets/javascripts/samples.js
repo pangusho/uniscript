@@ -245,8 +245,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'de',
 		name: 'German',
 		notes: [
-			'Long vowels are marked with <uni>2</uni> regardless of how length is spelled in German (e.g., <code>ie</code>, silent <code>h</code>, or a doubled letter). Unstressed schwa /ə/, including in <code>ver-</code> and <code>-er</code>, is written as <uni>E</uni>.',
-			'Both pronunciations of <code>ch</code> (/ç/ and /x/) are written as <uni>K</uni>, and syllable-initial <code>sp-</code> and <code>st-</code> are written as <uni>Sp</uni> and <uni>St</uni>. Final voiced stops follow German spelling rather than final devoicing (e.g., <code>Hund</code> → <uni>hUnd</uni>, <code>Tag</code> → <uni>tA2g</uni>).',
+			'Long vowels are marked with <uni>2</uni> regardless of how length is spelled in German (e.g., <code>ie</code>, silent <code>h</code>, or a doubled letter). Unstressed schwa /ə/, including in <code>ver-</code> and <code>-er</code>, is written as <uni>E</uni>. Umlauted vowels use the 180°-rotated (front) counterpart of each base vowel (<uni>A</uni>/<uni>a</uni>, <uni>O</uni>/<uni>o</uni>, <uni>U</uni>/<uni>u</uni>), so <code>eu</code> and <code>äu</code> are written <uni>au</uni> to mirror <code>au</code> → <uni>AU</uni> (e.g., <code>Haus</code> → <uni>hAUz</uni>, <code>Häuser</code> → <uni>hauzEr</uni>, <code>neu</code> → <uni>nau</uni>).',
+			'Both pronunciations of <code>ch</code> (/ç/ and /x/) are written as <uni>K</uni>, and syllable-initial <code>sp-</code> and <code>st-</code> are written as <uni>Sp</uni> and <uni>St</uni>. Syllable-final obstruents keep their underlying voiced letter rather than reflecting final devoicing—preserving <code>b</code>, <code>d</code>, <code>g</code> (including <code>-ig</code>), alternating loanword <code>v</code>, and alternating <code>s</code> as <uni>z</uni> (e.g., <code>Hund</code> → <uni>hUnd</uni>, <code>Tag</code> → <uni>tA2g</uni>, <code>König</code> → <uni>ko2nig</uni>, <code>aktiv</code> → <uni>Akti2v</uni>, <code>Haus</code> → <uni>hAUz</uni>), while non-alternating <code>s</code>, <code>ss</code>, and <code>ß</code> remain <uni>s</uni> (e.g., <code>Bus</code> → <uni>bUs</uni>, <code>Fuß</code> → <uni>fU2s</uni>).',
 		],
 		tables: [
 			{
@@ -258,7 +258,7 @@ const SAMPLE_LANGUAGES = [
 					['l\n/l/', 'l'], ['m\n/m/', 'm'], ['n\n/n/', 'n'], ['ng\n/ŋ/', 'x'],
 					['p\n/p/', 'p'], ['pf\n/pf/', 'p1'], ['r\n/ʁ/', 'r'], ['s, ss, ß\n/s/', 's'],
 					['s\n/z/', 'z'], ['sch\n/ʃ/', 'S'], ['t\n/t/', 't'], ['tsch\n/tʃ/', 'c'],
-					['w\n/v/', 'v'], ['z\n/ts/', 'T'],
+					['w, v\n/v/', 'v'], ['z\n/ts/', 'T'],
 				],
 			},
 			{
@@ -270,7 +270,7 @@ const SAMPLE_LANGUAGES = [
 					['i\n/ɪ/', 'i'], ['i, ie\n/iː/', 'i2'], ['o\n/ɔ/', 'O'], ['o\n/oː/', 'O2'],
 					['ö\n/œ/', 'o'], ['ö\n/øː/', 'o2'], ['u\n/ʊ/', 'U'], ['u\n/uː/', 'U2'],
 					['ü\n/ʏ/', 'u'], ['ü\n/yː/', 'u2'],
-					['ei, ai\n/aɪ/', 'Ai'], ['au\n/aʊ/', 'AU'], ['eu, äu\n/ɔʏ/', 'Ou'],
+					['ei, ai\n/aɪ/', 'Ai'], ['au\n/aʊ/', 'AU'], ['eu, äu\n/ɔʏ/', 'au'],
 				],
 			},
 		],
@@ -352,7 +352,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'hu',
 		name: 'Hungarian',
 		notes: [
-			'Long vowels are marked with <uni>2</uni>.',
+			'Long vowels are marked with <uni>2</uni>. To keep <code>j</code> and historical palatal <code>ly</code> distinct, <code>j</code> is written as <uni>y</uni>, <code>ly</code> as <uni>l</uni>, and <code>l</code> as <uni>w</uni> (e.g., <code>jó</code> → <uni>yO2</uni>, <code>folyó</code> → <uni>fOlO2</uni>, <code>ló</code> → <uni>wO2</uni>).',
 		],
 		tables: [
 			{
@@ -361,7 +361,7 @@ const SAMPLE_LANGUAGES = [
 				items: [
 					['b', 'b'], ['c', 'T'], ['cs', 'c'], ['d', 'd'], ['dz', 'D'],
 					['dzs', 'j'], ['f', 'f'], ['g', 'g'], ['gy', 'G'], ['h', 'h'],
-					['j, ly', 'y'], ['k', 'k'], ['l', 'l'], ['m', 'm'],
+					['j', 'y'], ['k', 'k'], ['l', 'w'], ['ly', 'l'], ['m', 'm'],
 					['n', 'n'], ['ny', 'N'], ['p', 'p'], ['r', 'r'], ['s', 'S'],
 					['sz', 's'], ['t', 't'], ['ty', 'K'], ['v', 'v'], ['z', 'z'], ['zs', 'Z'],
 				],
@@ -376,7 +376,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'minden emberi le2N sAbAdOn suletik e2S eGenlo2 me2ltO2SA2gA e2S yOgA vAn . Az emberek , e2ssel e2S lelkiiSmerettel bi2rvA2n , eGmA2SSAl semben teStve2ri sellemben kell hOG viSelteSSenek .',
+		sample: 'minden emberi we2N sAbAdOn suwetik e2S eGenwo2 me2wtO2SA2gA e2S yOgA vAn . Az emberek , e2ssew e2S wewkiiSmerettew bi2rvA2n , eGmA2SSAw semben teStve2ri sewwemben keww hOG viSewteSSenek .',
 		original: 'Minden emberi lény szabadon születik és egyenlő méltósága és joga van. Az emberek, ésszel és lelkiismerettel bírván, egymással szemben testvéri szellemben kell hogy viseltessenek.',
 	},
 	{
@@ -803,19 +803,21 @@ const SAMPLE_LANGUAGES = [
 		code: 'th',
 		name: 'Thai',
 		notes: [
-			'Thai’s three-way stop series is represented using voiced/unvoiced pairs and fricatives: aspirated /pʰ, tʰ, kʰ/ are written as <uni>p</uni>, <uni>T</uni>, and <uni>k</uni>; tenuis /p, t, k/ as <uni>b</uni>, <uni>D</uni>, and <uni>g</uni>; and voiced /b, d/ as <uni>v</uni> and <uni>z</uni>. Syllable-final stops neutralize to <uni>b</uni> (/p/), <uni>D</uni> (/t/), and <uni>g</uni> (/k/), and final nasals to <uni>m</uni>, <uni>n</uni>, and <uni>x</uni>.',
+			'Thai’s three-way stop series is represented using voiced/unvoiced pairs and fricatives: aspirated /pʰ, tʰ, kʰ/ are written as <uni>p</uni>, <uni>T</uni>, and <uni>k</uni>; tenuis /p, t, k/ as <uni>b</uni>, <uni>D</uni>, and <uni>g</uni>; and voiced /b, d/ as <uni>v</uni> and <uni>z</uni>. The letter <code>ญ</code> is written as <uni>N</uni> rather than merging with <code>ย</code> (<uni>y</uni>), preserving its regional /ɲ/ and keeping coda <code>ญ</code> (/n/) distinct from coda <code>ย</code> (/j/). Every vowel-initial syllable begins with <uni>q</uni> (<code>อ</code>).',
+			'Syllable-final consonants keep their original Thai letter rather than the neutralized sound, and are pronounced /k/ (<uni>g</uni>, <uni>k</uni>), /t/ (<uni>j</uni>, <uni>c</uni>, <uni>s</uni>, <uni>z</uni>, <uni>D</uni>, <uni>T</uni>), /p/ (<uni>v</uni>, <uni>b</uni>, <uni>p</uni>, <uni>f</uni>), or /n/ (<uni>n</uni>, <uni>N</uni>, <uni>r</uni>, <uni>l</uni>), alongside <uni>m</uni>, <uni>x</uni>, <uni>y</uni>, and <uni>w</uni>—for example, <code>เลข</code> → <uni>lee4k</uni>, <code>รถ</code> → <uni>rO1T</uni>, <code>สิบ</code> → <uni>si3v</uni>, <code>เชิญ</code> → <uni>cEEN</uni> (vs. <code>เชย</code> → <uni>cEEy</uni>), and <code>อาหาร</code> → <uni>qAAhAA2r</uni>. Only the pronounced final consonant is written, omitting karan (<code>อ์</code>), silent trailing <code>อิ</code>/<code>อุ</code>, and silent <code>ร</code> (e.g., <code>สัตว์</code> → <uni>sA3D</uni>, <code>ชาติ</code> → <uni>cAA4D</uni>, <code>บัตร</code> → <uni>vA3D</uni>). A single consonant that serves as both coda and following onset is doubled (e.g., <code>วิทยุ</code> → <uni>wi1TTA1yU1</uni>), and bare <code>รร</code> pronounced /an/ ends with <uni>r</uni> (e.g., <code>บรรทัด</code> → <uni>vArTA1z</uni>; contrast <code>กรรม</code> → <uni>gAm</uni>).',
 			'Long vowels are doubled, with the tone mark placed on the second vowel. The mid tone is left unmarked, while <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni> mark the high, rising, low, and falling tones. In the table, Thai vowels are shown with <code>อ</code> as a placeholder consonant, and Thai’s unwritten short /o/ is always spelled out as <uni>O</uni> (e.g., <code>คน</code> → <uni>kOn</uni>).',
 		],
 		tables: [
 			{
-				title: 'Consonants (initial phonemes)',
+				title: 'Consonants',
 				sourceLabel: 'Thai / IPA',
 				items: [
 					['ก\n/k/', 'g'], ['ข, ค, ฆ\n/kʰ/', 'k'], ['ง\n/ŋ/', 'x'], ['จ\n/tɕ/', 'j'],
-					['ฉ, ช, ฌ\n/tɕʰ/', 'c'], ['ซ, ศ, ษ, ส\n/s/', 's'], ['ญ, ย\n/j/', 'y'], ['ฎ, ด\n/d/', 'z'],
+					['ฉ, ช, ฌ\n/tɕʰ/', 'c'], ['ซ, ศ, ษ, ส\n/s/', 's'], ['ญ\n/j-/, /-n/', 'N'], ['ฎ, ด\n/d/', 'z'],
 					['ฏ, ต\n/t/', 'D'], ['ถ, ท, ธ\nฐ, ฑ, ฒ\n/tʰ/', 'T'], ['ณ, น\n/n/', 'n'], ['บ\n/b/', 'v'],
 					['ป\n/p/', 'b'], ['ผ, พ, ภ\n/pʰ/', 'p'], ['ฝ, ฟ\n/f/', 'f'], ['ม\n/m/', 'm'],
-					['ร\n/r/', 'r'], ['ล, ฬ\n/l/', 'l'], ['ว\n/w/', 'w'], ['ห, ฮ\n/h/', 'h'], ['อ\n/ʔ/', 'q'],
+					['ย\n/j/', 'y'], ['ร\n/r/', 'r'], ['ล, ฬ\n/l/', 'l'], ['ว\n/w/', 'w'],
+					['ห, ฮ\n/h/', 'h'], ['อ\n/ʔ/', 'q'],
 				],
 			},
 			{
@@ -840,7 +842,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'mA1nU1D TA1xlAA2y gEE3D mAA mii qi3DsA3rA3 la1 sA3mEE2pAA4g gAn nAy gii3ADDi3sA3g la1 si3DTi1 . DAA3x mii hee3DpO2n la1 mA1nOOTAm , la1 kUUAn bA3Di3vA3D Doo3 gAn zUU4Ay jee3DDA3nAArOm haa3x pA1rAAzoonpAA4b .',
+		sample: 'mA1nU1s TA1xlAA2y gEE3z mAA mii qi3ssA3rA3 la1 sA3mEE2pAA4k gAn nAy gii3ADDi3sA3g la1 si3TTi1 . DAA3x mii hee3DpO2l la1 mA1nOOTAm , la1 kUUAr bA3Di3vA3D Doo3 gAn zUU4Ay jee3DDA3nAArOm haa3x pA1rAAzoorpAA4p .',
 		original: 'มนุษย์ทั้งหลายเกิดมามีอิสระและเสมอภาคกันในเกียรติศักดิ์และสิทธิ ต่างมีเหตุผลและมโนธรรม และควรปฏิบัติต่อกันด้วยเจตนารมณ์แห่งภราดรภาพ',
 	},
 	{
