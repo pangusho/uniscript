@@ -76,7 +76,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'my',
 		name: 'Burmese',
 		notes: [
-			'This mapping follows Myanmar spelling across dialects, keeping underlying consonants (no voicing sandhi; e.g., <code>လူကြီး</code> → <uni>lU-gri1</uni>), both <code>ယ</code> (<uni>y</uni>) and <code>ရ</code> (<uni>r</uni>) including as medials, and full underlying vowels and tones on reduced syllables (e.g., <code>တစ်ခု</code> → <uni>DijkU2</uni>, <code>ငါးပိ</code> → <uni>xA1bi2</uni>). Vowel-initial syllables begin with <uni>q</uni> (<code>အ</code>). Inside a word, insert a hyphen before a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>မကြာ</code> → <uni>mA-grA</uni>, <code>အကြွေး</code> → <uni>qA-grwe1</uni>; contrast <code>လက်ရေး</code> → <uni>lAgre1</uni>).',
+			'This mapping follows Myanmar spelling across dialects, keeping underlying consonants (no voicing sandhi; e.g., <code>လူကြီး</code> → <uni>lU,gri1</uni>), both <code>ယ</code> (<uni>y</uni>) and <code>ရ</code> (<uni>r</uni>) including as medials, and full underlying vowels and tones on reduced syllables (e.g., <code>တစ်ခု</code> → <uni>DijkU2</uni>, <code>ငါးပိ</code> → <uni>xA1bi2</uni>). Vowel-initial syllables begin with <uni>q</uni> (<code>အ</code>). Inside a word, insert an unspaced <uni>,</uni> before a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>မကြာ</code> → <uni>mA,grA</uni>, <code>အကြွေး</code> → <uni>qA,grwe1</uni>; contrast <code>လက်ရေး</code> → <uni>lAgre1</uni>).',
 			'In native words, <code>ကစ်</code> and <code>ကဉ်</code> use <uni>ij</uni> and <uni>iN</uni>, while oral <code>ကည်</code> omits <uni>N</uni> and writes the pronounced vowel (e.g., <code>ပြည်</code> → <uni>bri</uni>, <code>ရည်</code> → <uni>re</uni>). Pali loans keep their Myanmar spelling with tone marks (e.g., <code>မေတ္တာ</code> → <uni>meDDA</uni>, <code>သစ္စာ</code> → <uni>sAjjA</uni>, <code>သတ္တိ</code> → <uni>sADDi2</uni>), omitting silent codas (e.g., <code>ဗိုလ်</code> → <uni>vO</uni>, <code>ကိုယ်</code> → <uni>gO</uni>). The low tone, checked syllables, and toneless bound prefixes (e.g., <code>အ-</code> → <uni>qA</uni>, <code>မ-</code> → <uni>mA</uni>) are left unmarked; <uni>1</uni> marks the high tone and <uni>2</uni> marks the creaky tone.',
 		],
 		tables: [
@@ -129,7 +129,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'lUDa1x si DUNi lwADlAb so1 GUnsigkA prA2x la1go1x , DUNi lwADlAb so1 qA-kwA2xqAre1 myA1 prA2x la1go1x , mwe1-pwA1 lA sU myA1 prij si . TO sU DO2 n3ag ba1xkrA1 wepAn DAD so1 NAn n3A2x gyA2xwAD si2 DAD so1 jiD DO2 r3i2 grA2 rwe2 TO sU DO2 si qA-kyA1xkyA1x meDDA TA1 rwe2 cAgcAm gyA2xsU1m sA2x qi2 .',
+		sample: 'lUDa1x si DUNi lwADlAb so1 GUnsigkA prA2x la1go1x , DUNi lwADlAb so1 qA,kwA2xqAre1 myA1 prA2x la1go1x , mwe1,pwA1 lA sU myA1 prij si . TO sU DO2 n3ag ba1xkrA1 wepAn DAD so1 NAn n3A2x gyA2xwAD si2 DAD so1 jiD DO2 r3i2 grA2 rwe2 TO sU DO2 si qA,kyA1xkyA1x meDDA TA1 rwe2 cAgcAm gyA2xsU1m sA2x qi2 .',
 		original: 'လူတိုင်းသည် တူညီ လွတ်လပ်သော ဂုဏ်သိက္ခာဖြင့် လည်းကောင်း၊ တူညီလွတ်လပ်သော အခွင့်အရေးများဖြင့် လည်းကောင်း၊ မွေးဖွားလာသူများ ဖြစ်သည်။ ထိုသူတို့၌ ပိုင်းခြား ဝေဖန်တတ်သော ဉာဏ်နှင့် ကျင့်ဝတ် သိတတ်သော စိတ်တို့ရှိကြ၍ ထိုသူတို့သည် အချင်းချင်း မေတ္တာထား၍ ဆက်ဆံကျင့်သုံးသင့်၏။',
 	},
 	{
@@ -474,7 +474,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'ja',
 		name: 'Japanese',
 		notes: [
-			'This mapping follows Kunrei-shiki/Nihon-shiki romanization, so <code>し</code>, <code>じ</code>, <code>ち</code>, <code>つ</code>, and <code>ふ</code> are written as <uni>si</uni>, <uni>zi</uni>, <uni>ti</uni>, <uni>tI</uni>, and <uni>hI</uni>.',
+			'This mapping follows Kunrei-shiki/Nihon-shiki romanization, using <uni>f</uni> for /h/, so <code>し</code>, <code>じ</code>, <code>ち</code>, <code>つ</code>, and <code>ふ</code> are written as <uni>si</uni>, <uni>zi</uni>, <uni>ti</uni>, <uni>tI</uni>, and <uni>fI</uni>.',
 			'Long vowels follow kana spelling (e.g., <code>おう</code> → <uni>OI</uni>, <code>うう</code> → <uni>II</uni>, <code>えい</code> → <uni>ei</uni>), the geminate <code>っ</code> is written by doubling the following consonant (e.g., <code>きって</code> → <uni>kitte</uni>), and the moraic nasal <code>ん</code> is written as <uni>x</uni>. The particles <code>は</code>, <code>を</code>, and <code>へ</code> are written as <uni>wa</uni>, <uni>O</uni>, and <uni>e</uni>.',
 		],
 		tables: [
@@ -483,7 +483,7 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Kana row',
 				items: [
 					['か k', 'k'], ['が g', 'g'], ['さ s', 's'], ['ざ z', 'z'], ['た t', 't'],
-					['だ d', 'd'], ['な n', 'n'], ['は h', 'h'], ['ば b', 'b'], ['ぱ p', 'p'],
+					['だ d', 'd'], ['な n', 'n'], ['は h', 'f'], ['ば b', 'b'], ['ぱ p', 'p'],
 					['ま m', 'm'], ['や y', 'y'], ['ら r', 'r'], ['わ w', 'w'], ['ん n', 'x'],
 				],
 			},
@@ -495,7 +495,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'sIbete nO nixgex wa , Imarenagara ni site ziyII de ari , katI , sOxgex tO kexri tO ni tIite byOIdOI de arI . nixgex wa , risei tO ryOIsix tO O sazIkerarete Ori , tagai ni dOIhOI nO seisix O mOtte kOIdOI sinakereba naranai .',
+		sample: 'sIbete nO nixgex wa , Imarenagara ni site ziyII de ari , katI , sOxgex tO kexri tO ni tIite byOIdOI de arI . nixgex wa , risei tO ryOIsix tO O sazIkerarete Ori , tagai ni dOIfOI nO seisix O mOtte kOIdOI sinakereba naranai .',
 		original: 'すべての人間は、生まれながらにして自由であり、かつ、尊厳と権利とについて平等である。人間は、理性と良心とを授けられており、互いに同胞の精神をもって行動しなければならない。',
 	},
 	{
@@ -639,7 +639,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'pl',
 		name: 'Polish',
 		notes: [
-			'Acute palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>, <code>ń</code> → <uni>n3</uni>), <code>rz</code> is written as <uni>N</uni>, <code>ó</code> is written as <uni>O2</uni>, and nasal vowels are marked with <uni>4</uni>. A softening <code>i</code> is kept as <uni>i</uni> (e.g., <code>siebie</code> → <uni>siebie</uni>, <code>wolni</code> → <uni>vOlni</uni>).',
+			'Acute palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>, <code>ń</code> → <uni>n3</uni>), <code>rz</code> is written as <uni>r2</uni>, <code>ó</code> is written as <uni>O2</uni>, and nasal vowels are marked with <uni>4</uni>. A softening <code>i</code> is kept as <uni>i</uni> (e.g., <code>siebie</code> → <uni>siebie</uni>, <code>wolni</code> → <uni>vOlni</uni>).',
 		],
 		tables: [
 			{
@@ -650,7 +650,7 @@ const SAMPLE_LANGUAGES = [
 					['d', 'd'], ['dz', 'D'], ['dż', 'j'], ['dź', 'D3'], ['f', 'f'],
 					['g', 'g'], ['h', 'h'], ['j', 'y'], ['k', 'k'], ['l', 'l'],
 					['ł', 'w'], ['m', 'm'], ['n', 'n'], ['ń', 'n3'], ['p', 'p'],
-					['r', 'r'], ['rz', 'N'], ['s', 's'], ['sz', 'S'], ['ś', 's1'],
+					['r', 'r'], ['rz', 'r2'], ['s', 's'], ['sz', 'S'], ['ś', 's1'],
 					['t', 't'], ['w', 'v'], ['z', 'z'], ['ż', 'Z'], ['ź', 'z3'],
 				],
 			},
@@ -663,7 +663,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'vSIsTI lUDie rODA4 sie4 vOlni i rO2vni v svOyey gOdnOs1Ti i prAvAK . sA4 ObdANeni rOzUmem i sUmieniem i pOvinni pOste4pOvAT1 vObeT siebie v dUKU brAterstvA .',
+		sample: 'vSIsTI lUDie rODA4 sie4 vOlni i rO2vni v svOyey gOdnOs1Ti i prAvAK . sA4 ObdAr2eni rOzUmem i sUmieniem i pOvinni pOste4pOvAT1 vObeT siebie v dUKU brAterstvA .',
 		original: 'Wszyscy ludzie rodzą się wolni i równi w swojej godności i prawach. Są obdarzeni rozumem i sumieniem i powinni postępować wobec siebie w duchu braterstwa.',
 	},
 	{
@@ -864,7 +864,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Thai',
 		notes: [
 			'Thai’s three-way stop series is represented using voiced/unvoiced pairs and fricatives: aspirated /pʰ, tʰ, kʰ/ are written as <uni>p</uni>, <uni>T</uni>, and <uni>k</uni>; tenuis /p, t, k/ as <uni>b</uni>, <uni>D</uni>, and <uni>g</uni>; and voiced /b, d/ as <uni>v</uni> and <uni>z</uni>. The letter <code>ญ</code> is written as <uni>N</uni> rather than merging with <code>ย</code> (<uni>y</uni>), preserving its regional /ɲ/ and keeping coda <code>ญ</code> (/n/) distinct from coda <code>ย</code> (/j/). Every vowel-initial syllable begins with <uni>q</uni> (<code>อ</code>).',
-			'Syllable-final consonants keep their original Thai letter rather than the neutralized sound, and are pronounced /k/ (<uni>g</uni>, <uni>k</uni>), /t/ (<uni>j</uni>, <uni>c</uni>, <uni>s</uni>, <uni>z</uni>, <uni>D</uni>, <uni>T</uni>), /p/ (<uni>v</uni>, <uni>b</uni>, <uni>p</uni>, <uni>f</uni>), or /n/ (<uni>n</uni>, <uni>N</uni>, <uni>r</uni>, <uni>l</uni>), alongside <uni>m</uni>, <uni>x</uni>, <uni>y</uni>, and <uni>w</uni>—for example, <code>เลข</code> → <uni>lee4k</uni>, <code>รถ</code> → <uni>rO1T</uni>, <code>สิบ</code> → <uni>si3v</uni>, <code>เชิญ</code> → <uni>cEEN</uni> (vs. <code>เชย</code> → <uni>cEEy</uni>), and <code>อาหาร</code> → <uni>qAAhAA2r</uni>. Only the pronounced final consonant is written, omitting karan (<code>อ์</code>), silent trailing <code>อิ</code>/<code>อุ</code>, and silent <code>ร</code> (e.g., <code>สัตว์</code> → <uni>sA3D</uni>, <code>ชาติ</code> → <uni>cAA4D</uni>, <code>บัตร</code> → <uni>vA3D</uni>). A single consonant that serves as both coda and following onset is doubled (e.g., <code>วิทยุ</code> → <uni>wi1TTA1yU1</uni>), and bare <code>รร</code> pronounced /an/ ends with <uni>r</uni> (e.g., <code>บรรทัด</code> → <uni>vArTA1z</uni>; contrast <code>กรรม</code> → <uni>gAm</uni>). Inside a word, insert a hyphen before a syllable beginning with a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>วิเคราะห์</code> → <uni>wi1-kro1</uni>, vs. <code>ภาครัฐ</code> → <uni>pAA4krA1T</uni>).',
+			'Syllable-final consonants keep their original Thai letter rather than the neutralized sound, and are pronounced /k/ (<uni>g</uni>, <uni>k</uni>), /t/ (<uni>j</uni>, <uni>c</uni>, <uni>s</uni>, <uni>z</uni>, <uni>D</uni>, <uni>T</uni>), /p/ (<uni>v</uni>, <uni>b</uni>, <uni>p</uni>, <uni>f</uni>), or /n/ (<uni>n</uni>, <uni>N</uni>, <uni>r</uni>, <uni>l</uni>), alongside <uni>m</uni>, <uni>x</uni>, <uni>y</uni>, and <uni>w</uni>—for example, <code>เลข</code> → <uni>lee4k</uni>, <code>รถ</code> → <uni>rO1T</uni>, <code>สิบ</code> → <uni>si3v</uni>, <code>เชิญ</code> → <uni>cEEN</uni> (vs. <code>เชย</code> → <uni>cEEy</uni>), and <code>อาหาร</code> → <uni>qAAhAA2r</uni>. Only the pronounced final consonant is written, omitting karan (<code>อ์</code>), silent trailing <code>อิ</code>/<code>อุ</code>, and silent <code>ร</code> (e.g., <code>สัตว์</code> → <uni>sA3D</uni>, <code>ชาติ</code> → <uni>cAA4D</uni>, <code>บัตร</code> → <uni>vA3D</uni>). A single consonant that serves as both coda and following onset is doubled (e.g., <code>วิทยุ</code> → <uni>wi1TTA1yU1</uni>), and bare <code>รร</code> pronounced /an/ ends with <uni>r</uni> (e.g., <code>บรรทัด</code> → <uni>vArTA1z</uni>; contrast <code>กรรม</code> → <uni>gAm</uni>). Inside a word, insert an unspaced <uni>,</uni> before a syllable beginning with a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>วิเคราะห์</code> → <uni>wi1,kro1</uni>, vs. <code>ภาครัฐ</code> → <uni>pAA4krA1T</uni>).',
 			'Long vowels are doubled, with the tone mark placed on the second vowel. The mid tone is left unmarked, while <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni> mark the high, rising, low, and falling tones. In the table, Thai vowels are shown with <code>อ</code> as a placeholder consonant, and Thai’s unwritten short /o/ is always spelled out as <uni>O</uni> (e.g., <code>คน</code> → <uni>kOn</uni>).',
 		],
 		tables: [
@@ -983,7 +983,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Welsh',
 		notes: [
 			'The letters <code>r</code> and <code>rh</code> are written as <uni>Z</uni> and <uni>S</uni> (forming a voiced/unvoiced pair), leaving <uni>r</uni> for <code>ll</code>. The letter <code>y</code> is always written as <uni>E</uni> whether pronounced /ɨ/ or /ə/ (e.g., <code>byd</code> → <uni>bEd</uni>, <code>mynydd</code> → <uni>mEnED</uni>, <code>yn</code> → <uni>En</uni>).',
-			'Long vowels are marked with <uni>2</uni> only when written with a circumflex in Welsh spelling (e.g., <code>â</code> → <uni>A2</uni>), and apostrophes are written as <uni>q</uni>.',
+			'Long vowels are marked with <uni>2</uni> only when written with a circumflex in Welsh spelling (e.g., <code>â</code> → <uni>A2</uni>), and apostrophes are written as an unspaced <uni>,</uni> (e.g., <code>â\'i</code> → <uni>A2,i</uni>).',
 		],
 		tables: [
 			{
@@ -1005,7 +1005,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'geniZ pAUb En SED Ak En gEdZAD A2qi gilED meUn IZDAs A hAUliAI . veqI kEnEsgAeDiZ A2 SesUm A KEdUEbOd , A dElAi pAUb EmDUEn E nAir At E rAr meUn EsbZEd kEmOdlOn .',
+		sample: 'geniZ pAUb En SED Ak En gEdZAD A2,i gilED meUn IZDAs A hAUliAI . ve,I kEnEsgAeDiZ A2 SesUm A KEdUEbOd , A dElAi pAUb EmDUEn E nAir At E rAr meUn EsbZEd kEmOdlOn .',
 		original: "Genir pawb yn rhydd ac yn gydradd â'i gilydd mewn urddas a hawliau. Fe'u cynysgaeddir â rheswm a chydwybod, a dylai pawb ymddwyn y naill at y llall mewn ysbryd cymodlon.",
 	},
 ];
