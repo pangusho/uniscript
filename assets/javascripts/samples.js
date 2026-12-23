@@ -537,7 +537,7 @@ const SAMPLE_LANGUAGES = [
 			'Every vowel-initial syllable begins with a glottal stop <uni>q</uni>, including syllables spelled in Pinyin with <code>y-</code>, <code>w-</code>, or a bare vowel (e.g., <code>爱</code> → <uni>qa4i</uni>, <code>一</code> → <uni>qi1</uni>, <code>我</code> → <uni>qUO3</uni>).',
 			'The palatals <code>j</code>, <code>q</code>, and <code>x</code> preserve the historical jiānyīn/tuányīn (尖/团) distinction: jiānyīn (尖) words merge with <code>z</code>, <code>c</code>, and <code>s</code> as <uni>D</uni>, <uni>T</uni>, and <uni>s</uni> (e.g., <code>酒</code> → <uni>DiU3</uni>, <code>清</code> → <uni>Ti1x</uni>, <code>西</code> → <uni>si1</uni>), while tuányīn (团) words merge with <code>g</code>, <code>k</code>, and <code>h</code> as <uni>g</uni>, <uni>k</uni>, and <uni>K</uni> (e.g., <code>九</code> → <uni>giU3</uni>, <code>轻</code> → <uni>ki1x</uni>, <code>希</code> → <uni>Ki1</uni>).',
 			'Several vowel and final spellings also differ from Pinyin: <code>u</code> after <code>j</code>, <code>q</code>, <code>x</code>, and <code>y</code> is always written <uni>u</uni> (for <code>ü</code>, not <uni>U</uni>; e.g., <code>鱼</code> → <uni>qu2</uni>, <code>云</code> → <uni>qu2n</uni>); the <code>e</code> in <code>ei</code>, <code>ie</code>, and <code>üe</code> is written <uni>e</uni> rather than <uni>E</uni> (e.g., <code>美</code> → <uni>me3i</uni>, <code>也</code> → <uni>qie3</uni>, <code>月</code> → <uni>que4</uni>); <code>ao</code> and <code>iao</code> are written <uni>aU</uni> and <uni>iaU</uni> (e.g., <code>高</code> → <uni>ga1U</uni>, <code>鸟</code> → <uni>nia3U</uni>); <code>-ong</code>, <code>-iong</code>, and <code>weng</code> are written <uni>Ux</uni>, <uni>iUx</uni>, and <uni>qUx</uni> (e.g., <code>东</code> → <uni>dU1x</uni>, <code>用</code> → <uni>qiU4x</uni>, <code>翁</code> → <uni>qU1x</uni>); and zero-initial <code>you</code>, <code>wei</code>, and <code>wen</code> keep the shortened <uni>iU</uni>, <uni>Ui</uni>, and <uni>Un</uni> forms (e.g., <code>有</code> → <uni>qiU3</uni>, <code>位</code> → <uni>qUi4</uni>, <code>文</code> → <uni>qU2n</uni>).',
-			'The syllabic <code>-i</code>* after <code>z</code>, <code>c</code>, <code>s</code>, <code>zh</code>, <code>ch</code>, <code>sh</code>, and <code>r</code> is written as <uni>I</uni>. For erhua (儿化), append <uni>r</uni> as in Pinyin without dropping final <code>-i</code>, <code>-n</code>, or <code>-ng</code> (e.g., <code>花儿</code> → <uni>KUa1r</uni>, <code>门儿</code> → <uni>mE2nr</uni>). The four full tones are marked with <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni>, while the neutral tone is left unmarked (e.g., <code>们</code> → <uni>mEn</uni>, <code>的</code> → <uni>dE</uni>).',
+			'The syllabic <code>-i</code>* after <code>z</code>, <code>c</code>, <code>s</code>, <code>zh</code>, <code>ch</code>, <code>sh</code>, and <code>r</code> is written as <uni>I</uni>. For erhua (儿化), append <uni>Z</uni> (for Pinyin <code>-r</code>) without dropping final <code>-i</code>, <code>-n</code>, or <code>-ng</code> (e.g., <code>花儿</code> → <uni>KUa1Z</uni>, <code>门儿</code> → <uni>mE2nZ</uni>). The four full tones are marked with <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni>, while the neutral tone is left unmarked (e.g., <code>们</code> → <uni>mEn</uni>, <code>的</code> → <uni>dE</uni>).',
 		],
 		tables: [
 			{
@@ -547,7 +547,7 @@ const SAMPLE_LANGUAGES = [
 					['b', 'b'], ['p', 'p'], ['m', 'm'], ['f', 'f'],
 					['d', 'd'], ['t', 't'], ['n', 'n'], ['l', 'l'],
 					['g\nj (团)', 'g'], ['k\nq (团)', 'k'], ['h\nx (团)', 'K'],
-					['zh', 'j'], ['ch', 'c'], ['sh', 'S'], ['r', 'r'],
+					['zh', 'j'], ['ch', 'c'], ['sh', 'S'], ['r', 'Z'],
 					['z\nj (尖)', 'D'], ['c\nq (尖)', 'T'], ['s\nx (尖)', 's'],
 					['∅\n(vowel-init.)', 'q'], ['-ng', 'x'],
 				],
@@ -569,7 +569,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'rE2nrE2n SE1x qE2r DI4qiU2 , Da4i DU1nqia2n KE2 kua2nli4 Sa4x qi2lu4 pi2xdE3x . ta1mEn fU4qiU3 li3si4x KE2 lia2xsi1n , bi4x qi1x qi3 KiU1xdi4 gUa1nKi4 dE Di1xSE2n KU4sia1x dUi4da4i .',
+		sample: 'ZE2nZE2n SE1x qE2Z DI4qiU2 , Da4i DU1nqia2n KE2 kua2nli4 Sa4x qi2lu4 pi2xdE3x . ta1mEn fU4qiU3 li3si4x KE2 lia2xsi1n , bi4x qi1x qi3 KiU1xdi4 gUa1nKi4 dE Di1xSE2n KU4sia1x dUi4da4i .',
 		original: '人人生而自由，在尊严和权利上一律平等。他们赋有理性和良心，并应以兄弟关系的精神互相对待。',
 	},
 	{
