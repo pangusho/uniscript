@@ -341,8 +341,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'el',
 		name: 'Greek',
 		notes: [
-			'This mapping follows Modern Greek pronunciation, while keeping historical <code>υ</code>, <code>οι</code>, and <code>υι</code> distinct as <uni>u</uni> rather than <uni>i</uni>. The digraphs <code>αυ</code>, <code>ευ</code>, and <code>ηυ</code> are written as <uni>aw</uni>, <uni>ew</uni>, and <uni>iw</uni> regardless of voicing (e.g., <code>αυτό</code> → <uni>awtO1</uni>, <code>αύριο</code> → <uni>a1wriO</uni>, <code>φεύγω</code> → <uni>fe1wGO</uni>).',
-			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>a1xKOs</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
+			'This mapping follows Modern Greek pronunciation, while keeping historical <code>υ</code>, <code>οι</code>, and <code>υι</code> distinct as <uni>u</uni> rather than <uni>i</uni>. The digraphs <code>αυ</code>, <code>ευ</code>, and <code>ηυ</code> are written as <uni>Aw</uni>, <uni>ew</uni>, and <uni>iw</uni> regardless of voicing (e.g., <code>αυτό</code> → <uni>AwtO1</uni>, <code>αύριο</code> → <uni>A1wriO</uni>, <code>φεύγω</code> → <uni>fe1wGO</uni>).',
+			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>A1xKOs</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
 		],
 		tables: [
 			{
@@ -359,13 +359,13 @@ const SAMPLE_LANGUAGES = [
 				title: 'Vowels & stress',
 				sourceLabel: 'Greek',
 				items: [
-					['α', 'a'], ['ε, αι', 'e'], ['η, ι, ει', 'i'], ['ο, ω', 'O'],
-					['υ, οι, υι', 'u'], ['ου', 'U'], ['αυ', 'aw'], ['ευ', 'ew'],
+					['α', 'A'], ['ε, αι', 'e'], ['η, ι, ει', 'i'], ['ο, ω', 'O'],
+					['υ, οι, υι', 'u'], ['ου', 'U'], ['αυ', 'Aw'], ['ευ', 'ew'],
 					['ηυ', 'iw'], ['stress', '1', true],
 				],
 			},
 		],
-		sample: 'O1lu u a1nTrOpu GenniU1nte ele1wTeru ke i1su stin aksiOpre1pia ke ta DikeO1mata . i1ne prukisme1nu me lOGiki1 ke suni1Disi , ke Ofi1lUn na sumperife1rOnte metaksu1 tUs me pne1wma aDelfOsu1nis .',
+		sample: 'O1lu u A1nTrOpu GenniU1nte ele1wTeru ke i1su stin AksiOpre1piA ke tA DikeO1mAtA . i1ne prukisme1nu me lOGiki1 ke suni1Disi , ke Ofi1lUn nA sumperife1rOnte metAksu1 tUs me pne1wmA ADelfOsu1nis .',
 		original: 'Όλοι οι άνθρωποι γεννιούνται ελεύθεροι και ίσοι στην αξιοπρέπεια και τα δικαιώματα. Είναι προικισμένοι με λογική και συνείδηση, και οφείλουν να συμπεριφέρονται μεταξύ τους με πνεύμα αδελφοσύνης.',
 	},
 	{
@@ -443,8 +443,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'id',
 		name: 'Indonesian',
 		notes: [
-			'The glottal stop /ʔ/ is written as <uni>q</uni> at the start of vowel-initial words (e.g., <code>orang</code> → <uni>qOrax</uni>, <code>ibu</code> → <uni>qibU</uni>), kept after prefixes such as <code>di-</code> so the preceding vowel does not glide into the next (e.g., <code>diambil</code> → <uni>diqambil</uni>), and written between two different vowels that do not glide together (e.g., <code>soal</code> → <uni>sOqal</uni>, <code>daerah</code> → <uni>daqerah</uni>). Suffixes such as <code>-an</code> and <code>-i</code> are consistently written without <uni>q</uni>, since they glide after a different vowel (e.g., <code>cobaan</code> → <uni>cObaan</uni>, <code>temui</code> → <uni>tEmUi</uni>).',
-			'Syllable-final <code>k</code> remains <uni>k</uni> only when pronounced /k/ (e.g., <code>hak</code> → <uni>hak</uni>); when pronounced as a glottal stop /ʔ/—as in <code>bapak</code> → <uni>bapaq</uni>, as well as Arabic loanwords from ayin or hamza such as <code>rakyat</code> → <uni>raqyat</uni>—it is written as <uni>q</uni>. Diphthongs are distinguished from two-syllable vowel sequences: diphthongs use <uni>y</uni> or <uni>w</uni> (e.g., <code>pantai</code> → <uni>pantay</uni>, <code>pulau</code> → <uni>pUlaw</uni>), whereas two-syllable sequences are written with two separate vowels (e.g., <code>baik</code> → <uni>baik</uni>, <code>laut</code> → <uni>laUt</uni>).',
+			'The glottal stop /ʔ/ is written as <uni>q</uni> at the start of vowel-initial words (e.g., <code>orang</code> → <uni>qOrAx</uni>, <code>ibu</code> → <uni>qibU</uni>), kept after prefixes such as <code>di-</code> so the preceding vowel does not glide into the next (e.g., <code>diambil</code> → <uni>diqAmbil</uni>), and written between two different vowels that do not glide together (e.g., <code>soal</code> → <uni>sOqAl</uni>, <code>daerah</code> → <uni>dAqerAh</uni>). Suffixes such as <code>-an</code> and <code>-i</code> are consistently written without <uni>q</uni>, since they glide after a different vowel (e.g., <code>cobaan</code> → <uni>cObAAn</uni>, <code>temui</code> → <uni>tEmUi</uni>).',
+			'Syllable-final <code>k</code> remains <uni>k</uni> only when pronounced /k/ (e.g., <code>hak</code> → <uni>hAk</uni>); when pronounced as a glottal stop /ʔ/—as in <code>bapak</code> → <uni>bApAq</uni>, as well as Arabic loanwords from ayin or hamza such as <code>rakyat</code> → <uni>rAqyAt</uni>—it is written as <uni>q</uni>. Diphthongs are distinguished from two-syllable vowel sequences: diphthongs use <uni>y</uni> or <uni>w</uni> (e.g., <code>pantai</code> → <uni>pAntAy</uni>, <code>pulau</code> → <uni>pUlAw</uni>), whereas two-syllable sequences are written with two separate vowels (e.g., <code>baik</code> → <uni>bAik</uni>, <code>laut</code> → <uni>lAUt</uni>).',
 		],
 		tables: [
 			{
@@ -462,12 +462,12 @@ const SAMPLE_LANGUAGES = [
 				title: 'Vowels & diphthongs',
 				sourceLabel: 'Indonesian',
 				items: [
-					['a', 'a'], ['e /e, ɛ/', 'e'], ['e /ə/', 'E'], ['i', 'i'],
-					['o', 'O'], ['u', 'U'], ['ai', 'ay'], ['au', 'aw'], ['oi', 'Oy'],
+					['a', 'A'], ['e /e, ɛ/', 'e'], ['e /ə/', 'E'], ['i', 'i'],
+					['o', 'O'], ['u', 'U'], ['ai', 'Ay'], ['au', 'Aw'], ['oi', 'Oy'],
 				],
 			},
 		],
-		sample: 'sEmUa qOrax dilahirkan mErdeka dan mEmpUNai martabat dan hak-hak yax sama . mEreka dikarUniai qakal dan hati nUrani dan hEndakNa bErgaUl satU sama lain dalam sEmaxat pErsawdaraan .',
+		sample: 'sEmUA qOrAx dilAhirkAn mErdekA dAn mEmpUNAi mArtAbAt dAn hAk-hAk yAx sAmA . mErekA dikArUniAi qAkAl dAn hAti nUrAni dAn hEndAkNA bErgAUl sAtU sAmA lAin dAlAm sEmAxAt pErsAwdArAAn .',
 		original: 'Semua orang dilahirkan merdeka dan mempunyai martabat dan hak-hak yang sama. Mereka dikaruniai akal dan hati nurani dan hendaknya bergaul satu sama lain dalam semangat persaudaraan.',
 	},
 	{
@@ -475,7 +475,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Japanese',
 		notes: [
 			'This mapping follows Kunrei-shiki/Nihon-shiki romanization, using <uni>f</uni> for /h/, so <code>し</code>, <code>じ</code>, <code>ち</code>, <code>つ</code>, and <code>ふ</code> are written as <uni>si</uni>, <uni>zi</uni>, <uni>ti</uni>, <uni>tI</uni>, and <uni>fI</uni>.',
-			'Long vowels follow kana spelling (e.g., <code>おう</code> → <uni>OI</uni>, <code>うう</code> → <uni>II</uni>, <code>えい</code> → <uni>ei</uni>), the geminate <code>っ</code> is written by doubling the following consonant (e.g., <code>きって</code> → <uni>kitte</uni>), and the moraic nasal <code>ん</code> is written as <uni>x</uni>. The particles <code>は</code>, <code>を</code>, and <code>へ</code> are written as <uni>wa</uni>, <uni>O</uni>, and <uni>e</uni>.',
+			'Long vowels follow kana spelling (e.g., <code>おう</code> → <uni>OI</uni>, <code>うう</code> → <uni>II</uni>, <code>えい</code> → <uni>ei</uni>), and the katakana long-vowel mark <code>ー</code> doubles the preceding vowel (e.g., <code>カレー</code> → <uni>kAree</uni>, <code>ラーメン</code> → <uni>rA1Amex</uni>). The geminate <code>っ</code> is written by doubling the following consonant (e.g., <code>きって</code> → <uni>kitte</uni>), and the moraic nasal <code>ん</code> is written as <uni>x</uni>. Pitch-accent downstep is marked with <uni>1</uni> on the accented vowel, while unaccented (heiban) words are left unmarked (e.g., <code>箸</code> → <uni>fA1si</uni>, <code>橋</code> → <uni>fAsi1</uni>, <code>端</code> → <uni>fAsi</uni>). The particles <code>は</code>, <code>を</code>, and <code>へ</code> are written as <uni>wA</uni>, <uni>O</uni>, and <uni>e</uni>.',
 		],
 		tables: [
 			{
@@ -488,14 +488,15 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 			{
-				title: 'Vowels',
+				title: 'Vowels & pitch accent',
 				sourceLabel: 'Kana',
 				items: [
-					['あ a', 'a'], ['い i', 'i'], ['う u', 'I'], ['え e', 'e'], ['お o', 'O'],
+					['あ a', 'A'], ['い i', 'i'], ['う u', 'I'], ['え e', 'e'], ['お o', 'O'],
+					['pitch accent', '1', true],
 				],
 			},
 		],
-		sample: 'sIbete nO nixgex wa , Imarenagara ni site ziyII de ari , katI , sOxgex tO kexri tO ni tIite byOIdOI de arI . nixgex wa , risei tO ryOIsix tO O sazIkerarete Ori , tagai ni dOIfOI nO seisix O mOtte kOIdOI sinakereba naranai .',
+		sample: 'sI1bete nO nixgex wA , ImArenA1gArA ni site ziyI1I de A1ri , kA1tI , sOxgex tO ke1xri tO ni tI1ite byOIdOI de A1rI . nixgex wA , ri1sei tO ryO1Isix tO O sAzIkerA1rete O1ri , tAgAi ni dOIfOI nO se1isix O mO1tte kOIdOI sinA1kerebA nArA1nAi .',
 		original: 'すべての人間は、生まれながらにして自由であり、かつ、尊厳と権利とについて平等である。人間は、理性と良心とを授けられており、互いに同胞の精神をもって行動しなければならない。',
 	},
 	{
