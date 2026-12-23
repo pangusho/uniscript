@@ -73,6 +73,66 @@ const SAMPLE_LANGUAGES = [
 		original: 'يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا عقلاً وضميرًا وعليهم أن يعامل بعضهم بعضًا بروح الإخاء.',
 	},
 	{
+		code: 'my',
+		name: 'Burmese',
+		notes: [
+			'This mapping follows Myanmar spelling across dialects, keeping underlying consonants (no voicing sandhi; e.g., <code>လူကြီး</code> → <uni>lU-gri1</uni>), both <code>ယ</code> (<uni>y</uni>) and <code>ရ</code> (<uni>r</uni>) including as medials, and full underlying vowels and tones on reduced syllables (e.g., <code>တစ်ခု</code> → <uni>DijkU2</uni>, <code>ငါးပိ</code> → <uni>xA1bi2</uni>). Vowel-initial syllables begin with <uni>q</uni> (<code>အ</code>). Inside a word, insert a hyphen before a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>မကြာ</code> → <uni>mA-grA</uni>, <code>အကြွေး</code> → <uni>qA-grwe1</uni>; contrast <code>လက်ရေး</code> → <uni>lAgre1</uni>).',
+			'In native words, <code>ကစ်</code> and <code>ကဉ်</code> use <uni>ij</uni> and <uni>iN</uni>, while oral <code>ကည်</code> omits <uni>N</uni> and writes the pronounced vowel (e.g., <code>ပြည်</code> → <uni>bri</uni>, <code>ရည်</code> → <uni>re</uni>). Pali loans keep their Myanmar spelling with tone marks (e.g., <code>မေတ္တာ</code> → <uni>meDDA</uni>, <code>သစ္စာ</code> → <uni>sAjjA</uni>, <code>သတ္တိ</code> → <uni>sADDi2</uni>), omitting silent codas (e.g., <code>ဗိုလ်</code> → <uni>vO</uni>, <code>ကိုယ်</code> → <uni>gO</uni>). The low tone, checked syllables, and toneless bound prefixes (e.g., <code>အ-</code> → <uni>qA</uni>, <code>မ-</code> → <uni>mA</uni>) are left unmarked; <uni>1</uni> marks the high tone and <uni>2</uni> marks the creaky tone.',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Myanmar / IPA',
+				items: [
+					['က\n/k/', 'g'], ['ခ\n/kʰ/', 'k'], ['ဂ, ဃ\n/ɡ/', 'G'], ['င\n/ŋ/', 'x'], ['ငှ\n/ŋ̊/', 'x3'],
+					['စ\n/s/', 'j'], ['ဆ\n/sʰ/', 'c'], ['ဇ, ဈ\n/z/', 'Z'], ['ဉ, ည\n/ɲ/', 'N'], ['ညှ\n/ɲ̊/', 'N3'],
+					['ဋ, တ\n/t/', 'D'], ['ဌ, ထ\n/tʰ/', 'T'], ['ဍ, ဎ,\nဒ, ဓ\n/d/', 'z'], ['ဏ, န\n/n/', 'n'], ['နှ\n/n̥/', 'n3'],
+					['ပ\n/p/', 'b'], ['ဖ\n/pʰ/', 'p'], ['ဗ, ဘ\n/b/', 'v'], ['မ\n/m/', 'm'], ['မှ\n/m̥/', 'm3'],
+					['ယ\n/j/', 'y'], ['ယှ\n/ʃ/', 'y3'], ['ရ\n/j, r/', 'r'], ['ရှ\n/ʃ/', 'r3'],
+					['လ, ဠ\n/l/', 'l'], ['လှ\n/l̥/', 'l3'], ['ဝ\n/w/', 'w'], ['ဝှ\n/ʍ/', 'w3'],
+					['သ\n/θ/', 's'], ['ဟ\n/h/', 'h'], ['အ\n/ʔ/', 'q'],
+				],
+			},
+			{
+				title: 'Vowels (shown on က)',
+				sourceLabel: 'Myanmar / IPA',
+				items: [
+					['ကာ\n/a/', 'A'], ['ကီ\n/i/', 'i'], ['ကူ\n/u/', 'U'],
+					['ကေ\n/e/', 'e'], ['ကယ်\n/ɛ/', 'a'], ['ကော်\n/ɔ/', 'o'], ['ကို\n/o/', 'O'],
+				],
+			},
+			{
+				title: 'Closed rhymes (shown on က)',
+				sourceLabel: 'Myanmar / IPA',
+				items: [
+					['ကက်\n/ɛʔ/', 'Ag'], ['ကင်\n/ɪɴ/', 'Ax'],
+					['ကတ်\n/aʔ/', 'AD'], ['ကန်, ကဏ်\n/aɴ/', 'An'],
+					['ကပ်\n/aʔ/', 'Ab'], ['ကမ်, ကံ\n/aɴ/', 'Am'],
+					['ကစ်\n/ɪʔ/', 'ij'], ['ကဉ်\n/ɪɴ/', 'iN'],
+					['ကိတ်\n/eɪʔ/', 'iD'], ['ကိန်\n/eɪɴ/', 'in'],
+					['ကိပ်\n/eɪʔ/', 'ib'], ['ကိမ်\n/eɪɴ/', 'im'],
+					['ကုတ်\n/oʊʔ/', 'UD'], ['ကုန်, ကုဏ်\n/oʊɴ/', 'Un'],
+					['ကုပ်\n/oʊʔ/', 'Ub'], ['ကုမ်, ကုံ\n/oʊɴ/', 'Um'],
+					['ကိုက်\n/aɪʔ/', 'ag'], ['ကိုင်\n/aɪɴ/', 'ax'],
+					['ကောက်\n/aʊʔ/', 'og'], ['ကောင်\n/aʊɴ/', 'ox'],
+					['ကွတ်\n/ʊʔ/', 'wAD'], ['ကွန်\n/ʊɴ/', 'wAn'],
+					['ကွပ်\n/ʊʔ/', 'wAb'], ['ကွမ်, ကွံ\n/ʊɴ/', 'wAm'],
+				],
+			},
+			{
+				title: 'Tones',
+				sourceLabel: 'Tone',
+				items: [
+					['ကာ /kà/\nlow', '', true],
+					['ကား /ká/\nhigh', '1', true],
+					['က /ka̰/\ncreaky', '2', true],
+				],
+			},
+		],
+		sample: 'lUDa1x si DUNi lwADlAb so1 GUnsigkA prA2x la1go1x , DUNi lwADlAb so1 qA-kwA2xqAre1 myA1 prA2x la1go1x , mwe1-pwA1 lA sU myA1 prij si . TO sU DO2 n3ag ba1xkrA1 wepAn DAD so1 NAn n3A2x gyA2xwAD si2 DAD so1 jiD DO2 r3i2 grA2 rwe2 TO sU DO2 si qA-kyA1xkyA1x meDDA TA1 rwe2 cAgcAm gyA2xsU1m sA2x qi2 .',
+		original: 'လူတိုင်းသည် တူညီ လွတ်လပ်သော ဂုဏ်သိက္ခာဖြင့် လည်းကောင်း၊ တူညီလွတ်လပ်သော အခွင့်အရေးများဖြင့် လည်းကောင်း၊ မွေးဖွားလာသူများ ဖြစ်သည်။ ထိုသူတို့၌ ပိုင်းခြား ဝေဖန်တတ်သော ဉာဏ်နှင့် ကျင့်ဝတ် သိတတ်သော စိတ်တို့ရှိကြ၍ ထိုသူတို့သည် အချင်းချင်း မေတ္တာထား၍ ဆက်ဆံကျင့်သုံးသင့်၏။',
+	},
+	{
 		code: 'yue',
 		name: 'Cantonese',
 		notes: [
@@ -804,7 +864,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Thai',
 		notes: [
 			'Thai’s three-way stop series is represented using voiced/unvoiced pairs and fricatives: aspirated /pʰ, tʰ, kʰ/ are written as <uni>p</uni>, <uni>T</uni>, and <uni>k</uni>; tenuis /p, t, k/ as <uni>b</uni>, <uni>D</uni>, and <uni>g</uni>; and voiced /b, d/ as <uni>v</uni> and <uni>z</uni>. The letter <code>ญ</code> is written as <uni>N</uni> rather than merging with <code>ย</code> (<uni>y</uni>), preserving its regional /ɲ/ and keeping coda <code>ญ</code> (/n/) distinct from coda <code>ย</code> (/j/). Every vowel-initial syllable begins with <uni>q</uni> (<code>อ</code>).',
-			'Syllable-final consonants keep their original Thai letter rather than the neutralized sound, and are pronounced /k/ (<uni>g</uni>, <uni>k</uni>), /t/ (<uni>j</uni>, <uni>c</uni>, <uni>s</uni>, <uni>z</uni>, <uni>D</uni>, <uni>T</uni>), /p/ (<uni>v</uni>, <uni>b</uni>, <uni>p</uni>, <uni>f</uni>), or /n/ (<uni>n</uni>, <uni>N</uni>, <uni>r</uni>, <uni>l</uni>), alongside <uni>m</uni>, <uni>x</uni>, <uni>y</uni>, and <uni>w</uni>—for example, <code>เลข</code> → <uni>lee4k</uni>, <code>รถ</code> → <uni>rO1T</uni>, <code>สิบ</code> → <uni>si3v</uni>, <code>เชิญ</code> → <uni>cEEN</uni> (vs. <code>เชย</code> → <uni>cEEy</uni>), and <code>อาหาร</code> → <uni>qAAhAA2r</uni>. Only the pronounced final consonant is written, omitting karan (<code>อ์</code>), silent trailing <code>อิ</code>/<code>อุ</code>, and silent <code>ร</code> (e.g., <code>สัตว์</code> → <uni>sA3D</uni>, <code>ชาติ</code> → <uni>cAA4D</uni>, <code>บัตร</code> → <uni>vA3D</uni>). A single consonant that serves as both coda and following onset is doubled (e.g., <code>วิทยุ</code> → <uni>wi1TTA1yU1</uni>), and bare <code>รร</code> pronounced /an/ ends with <uni>r</uni> (e.g., <code>บรรทัด</code> → <uni>vArTA1z</uni>; contrast <code>กรรม</code> → <uni>gAm</uni>).',
+			'Syllable-final consonants keep their original Thai letter rather than the neutralized sound, and are pronounced /k/ (<uni>g</uni>, <uni>k</uni>), /t/ (<uni>j</uni>, <uni>c</uni>, <uni>s</uni>, <uni>z</uni>, <uni>D</uni>, <uni>T</uni>), /p/ (<uni>v</uni>, <uni>b</uni>, <uni>p</uni>, <uni>f</uni>), or /n/ (<uni>n</uni>, <uni>N</uni>, <uni>r</uni>, <uni>l</uni>), alongside <uni>m</uni>, <uni>x</uni>, <uni>y</uni>, and <uni>w</uni>—for example, <code>เลข</code> → <uni>lee4k</uni>, <code>รถ</code> → <uni>rO1T</uni>, <code>สิบ</code> → <uni>si3v</uni>, <code>เชิญ</code> → <uni>cEEN</uni> (vs. <code>เชย</code> → <uni>cEEy</uni>), and <code>อาหาร</code> → <uni>qAAhAA2r</uni>. Only the pronounced final consonant is written, omitting karan (<code>อ์</code>), silent trailing <code>อิ</code>/<code>อุ</code>, and silent <code>ร</code> (e.g., <code>สัตว์</code> → <uni>sA3D</uni>, <code>ชาติ</code> → <uni>cAA4D</uni>, <code>บัตร</code> → <uni>vA3D</uni>). A single consonant that serves as both coda and following onset is doubled (e.g., <code>วิทยุ</code> → <uni>wi1TTA1yU1</uni>), and bare <code>รร</code> pronounced /an/ ends with <uni>r</uni> (e.g., <code>บรรทัด</code> → <uni>vArTA1z</uni>; contrast <code>กรรม</code> → <uni>gAm</uni>). Inside a word, insert a hyphen before a syllable beginning with a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>วิเคราะห์</code> → <uni>wi1-kro1</uni>, vs. <code>ภาครัฐ</code> → <uni>pAA4krA1T</uni>).',
 			'Long vowels are doubled, with the tone mark placed on the second vowel. The mid tone is left unmarked, while <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni> mark the high, rising, low, and falling tones. In the table, Thai vowels are shown with <code>อ</code> as a placeholder consonant, and Thai’s unwritten short /o/ is always spelled out as <uni>O</uni> (e.g., <code>คน</code> → <uni>kOn</uni>).',
 		],
 		tables: [
