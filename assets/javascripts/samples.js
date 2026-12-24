@@ -11,7 +11,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'sq',
 		name: 'Albanian',
 		notes: [
-			'<code>ë</code> is kept wherever written in spelling, even when dropped in speech (e.g., <code>lirë</code> → <uni>lirE</uni>). Stress is left unmarked.',
+			'<code>ë</code> is kept wherever written in spelling, even when dropped in speech (e.g., <code>lirë</code> → <uni>lirE</uni>). Contraction apostrophes are written as an unspaced <uni>,</uni> (e.g., <code>s\'kam</code> → <uni>s,kAm</uni>, <code>s\'është</code> → <uni>s,EStE</uni>, <code>t\'i</code> → <uni>t,i</uni>). Stress is left unmarked.',
 		],
 		tables: [
 			{
@@ -215,7 +215,7 @@ const SAMPLE_LANGUAGES = [
 			'<strong>Long vowels vs. digraphs:</strong> Macron vowels mark historical long vowels, keeping them distinct from <uni>y</uni>/<uni>w</uni> digraphs (<code>pane</code> → <uni>pa2n</uni> vs. <code>pain</code> → <uni>peyn</uni>; <code>toe</code> → <uni>tO2</uni> vs. <code>tow</code> → <uni>tOw</uni>). Long <uni>u2</uni> stays <uni>u2</uni> even when /j/ drops or the syllable is unstressed (<code>manual</code> → <uni>ma1nu2al</uni>, <code>assume</code> → <uni>asu2m</uni> / <code>assumption</code> → <uni>asu1mpSOn</uni>).',
 			'<strong>Stress:</strong> In polysyllables, mark primary stress with <uni>1</uni> unless it falls on a macron vowel (on digraphs, place <uni>1</uni> on the vowel: <code>about</code> → <uni>aba1wt</uni>). Words with two or more macrons and no <uni>1</uni> leave stress unmarked (<code>profile</code> → <uni>prO2fi2l</uni>).',
 			'<strong>Reduced vowels:</strong> There is no separate schwa letter; write the underlying vowel, or omit it before a syllabic consonant where English spelling does (<code>bottle</code> → <uni>bO1tl</uni>). For reduced digraphs, follow a stressed cognate when one exists (<code>curious</code> → <uni>ku2riOs</uni>, cf. <code>curiosity</code>); otherwise use <uni>i</uni> for weak /ɪ/ (<code>biscuit</code> → <uni>bi1skit</uni>) and the spelling’s main vowel for /ə/.',
-			'<strong>Other rules:</strong> Before a vowel, short vowels plus <uni>r</uni> stay short (<code>marry</code> → <uni>ma1ri</uni>, <code>merry</code> → <uni>me1ri</uni>, <code>sorry</code> → <uni>sO1ri</uni>). BATH uses <uni>a</uni> or <uni>A</uni> depending on dialect, CLOTH uses <uni>O</uni>, and function words use strong forms (<code>a</code> → <uni>a2</uni>, <code>are</code> → <uni>Ar</uni>, <code>of</code> → <uni>Ov</uni>).',
+			'<strong>Other rules:</strong> Before a vowel, short vowels plus <uni>r</uni> stay short (<code>marry</code> → <uni>ma1ri</uni>, <code>merry</code> → <uni>me1ri</uni>, <code>sorry</code> → <uni>sO1ri</uni>). BATH uses <uni>a</uni> or <uni>A</uni> depending on dialect, CLOTH uses <uni>O</uni>, and function words use strong forms (<code>a</code> → <uni>a2</uni>, <code>are</code> → <uni>Ar</uni>, <code>of</code> → <uni>Ov</uni>). Apostrophes follow standard English usage and are written as an unspaced <uni>,</uni> (e.g., <code>it\'s</code> → <uni>it,s</uni>, <code>don\'t</code> → <uni>dO2n,t</uni>, <code>cat\'s</code> → <uni>kat,s</uni>, <code>cats\'</code> → <uni>kats,</uni>).',
 		],
 		tables: [
 			{
@@ -269,7 +269,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'French',
 		notes: [
 			'This transcription uses no separate semivowel letters: /j/, /ɥ/, and /w/ are written as <uni>i</uni>, <uni>u</uni>, and <uni>U</uni> (e.g., <code>conscience</code> → <uni>kO4siE4s</uni>, <code>oui</code> → <uni>Ui</uni>, <code>fouet</code> → <uni>fUe3</uni>). The digraphs <code>oi</code> (/wa/) and <code>oin</code> (/wɛ̃/) are written <uni>Oi</uni> and <uni>Oi4</uni> to keep oral/nasal stems aligned (e.g., <code>loin</code> → <uni>lOi4</uni> / <code>éloigner</code> → <uni>elOiNe</uni>; <code>droits</code> → <uni>drOi</uni>), and stay <uni>Oi</uni> directly before a vowel for <code>oy</code> (e.g., <code>voyage</code> → <uni>vOiaZ</uni>, <code>moyen</code> → <uni>mOie4</uni>).',
-			'Lowered (open-mid) vowels are marked with <uni>3</uni> (e.g., /ɛ/ → <uni>e3</uni>), and silent final letters are omitted except in liaison (e.g., <code>les livres</code> → <uni>le livr</uni> vs. <code>les êtres</code> → <uni>lez e3tr</uni>).',
+			'Lowered (open-mid) vowels are marked with <uni>3</uni> (e.g., /ɛ/ → <uni>e3</uni>), and silent final letters are omitted except in liaison (e.g., <code>les livres</code> → <uni>le livr</uni> vs. <code>les êtres</code> → <uni>lez e3tr</uni>). Elision apostrophes are written as an unspaced <uni>,</uni> (e.g., <code>l\'homme</code> → <uni>l,O3m</uni>, <code>c\'est</code> → <uni>s,e3</uni>, <code>d\'un</code> → <uni>d,u4</uni>).',
 			'Nasal vowels take <uni>4</uni> alone (without <uni>3</uni>) on their underlying base vowel so stems stay consistent across oral and nasal forms (e.g., <code>plan</code> → <uni>pla4</uni> / <code>plane</code> → <uni>plan</uni>, <code>prendre</code> → <uni>prE4dr</uni> / <code>prenons</code> → <uni>prEnO4</uni>, <code>humain</code> → <uni>ume4</uni> / <code>humaine</code> → <uni>ume3n</uni>, <code>fin</code> → <uni>fi4</uni> / <code>fine</code> → <uni>fin</uni>, <code>bon</code> → <uni>bO4</uni> / <code>bonne</code> → <uni>bO3n</uni>, <code>à jeun</code> → <uni>a Zo4</uni> / <code>jeûne</code> → <uni>Zon</uni>, <code>un</code> → <uni>u4</uni> / <code>une</code> → <uni>un</uni>).',
 		],
 		tables: [
@@ -537,7 +537,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Italian',
 		notes: [
 			'Silent <code>h</code> and purely orthographic <code>i</code> after <code>c</code>, <code>g</code>, <code>sc</code>, and <code>gl</code> before another vowel are omitted (e.g., <code>giorno</code> → <uni>jO1rnO</uni>, <code>figlio</code> → <uni>fi1yO</uni>). The five intrinsically long consonants (<code>gn</code>, <code>gl(i)</code>, <code>sc(e, i)</code>, and <code>z</code>/<code>zz</code>) are always written single (e.g., <code>pazzo</code> → <uni>pA3TO</uni>, <code>mezzo</code> → <uni>me3DO</uni>); other geminates are doubled, and syntactic doubling across word boundaries is not written. Semivowels remain <uni>i</uni> and <uni>U</uni> (e.g., <code>quanto</code> → <uni>kUA3ntO</uni>).',
-			'Polysyllabic words mark primary stress with <uni>1</uni> or <uni>3</uni> even when unaccented in Italian spelling (e.g., <code>pesca</code> “fishing” → <uni>pe1skA</uni> vs. “peach” → <uni>pe3skA</uni>). Monosyllables are marked when written with an accent (e.g., <code>è</code> → <uni>e3</uni>, <code>più</code> → <uni>piU1</uni>), when starting with silent <code>h</code> (<code>ha</code> → <uni>A3</uni>, <code>hai</code> → <uni>A3i</uni>, <code>ho</code> → <uni>O3</uni>), and for <code>qui</code> (<uni>kUi1</uni>) and <code>qua</code> (<uni>kUA3</uni>) to avoid homographs.',
+			'Polysyllabic words mark primary stress with <uni>1</uni> or <uni>3</uni> even when unaccented in Italian spelling (e.g., <code>pesca</code> “fishing” → <uni>pe1skA</uni> vs. “peach” → <uni>pe3skA</uni>). Monosyllables are marked when written with an accent (e.g., <code>è</code> → <uni>e3</uni>, <code>più</code> → <uni>piU1</uni>), when starting with silent <code>h</code> (<code>ha</code> → <uni>A3</uni>, <code>hai</code> → <uni>A3i</uni>, <code>ho</code> → <uni>O3</uni>), and for <code>qui</code> (<uni>kUi1</uni>) and <code>qua</code> (<uni>kUA3</uni>) to avoid homographs. Apostrophes marking contractions or elisions are written as an unspaced <uni>,</uni> (e.g., <code>l\'uomo</code> → <uni>l,UO3mO</uni>, <code>un\'altra</code> → <uni>Un,A3ltrA</uni>, <code>c\'è</code> → <uni>c,e3</uni>).',
 		],
 		tables: [
 			{
@@ -557,8 +557,8 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Italian',
 				items: [
 					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'], ['u', 'U'],
-					['stress (high)\né, ó, í, ú', '1', true],
-					['stress (low)\ná, è, ò', '3', true],
+					['stress (high)\né, ó, ì, ù', '1', true],
+					['stress (low)\nà, è, ò', '3', true],
 				],
 			},
 		],
@@ -733,7 +733,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Navajo',
 		notes: [
 			'Ejective consonants are written by adding <uni>q</uni>, and vowel-initial words also begin with <uni>q</uni>. Labialized velars are written by adding <uni>w</uni> (e.g., <code>hw</code> → <uni>Kw</uni>). Both <code>h</code> and <code>x</code> are written as <uni>K</uni> throughout, since they represent a single phoneme (/x/).',
-			'Lateral affricates are written as single letters by adding a bar (<uni>2</uni> or <uni>4</uni>) to <uni>t</uni> or <uni>d</uni>. The high-tone and nasalization marks can be combined on the same vowel (e.g., <code>į́</code> → <uni>i14</uni>), and long vowels are doubled (e.g., <code>aa</code> → <uni>AA</uni>, <code>į́į́</code> → <uni>i14i14</uni>).',
+			'The high-tone and nasalization marks can be combined on the same vowel (e.g., <code>į́</code> → <uni>i24</uni>), and long vowels are doubled (e.g., <code>aa</code> → <uni>AA</uni>, <code>į́į́</code> → <uni>i24i24</uni>).',
 		],
 		tables: [
 			{
@@ -741,10 +741,10 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Navajo',
 				items: [
 					['ʼ', 'q'], ['b', 'b'], ['ch', 'c'], ['chʼ', 'cq'], ['d', 'd'],
-					['dl', 'd4'], ['dz', 'D'], ['g', 'g'], ['gh', 'G'], ['h, x', 'K'],
+					['dl', 'D3'], ['dz', 'D'], ['g', 'g'], ['gh', 'G'], ['h, x', 'K'],
 					['j', 'j'], ['k', 'k'], ['kʼ', 'kq'], ['l', 'l'],
 					['ł', 'r'], ['m', 'm'], ['n', 'n'], ['s', 's'], ['sh', 'S'],
-					['t', 't'], ['tʼ', 'tq'], ['tł', 't2'], ['tłʼ', 't2q'], ['ts', 'T'],
+					['t', 't'], ['tʼ', 'tq'], ['tł', 'T1'], ['tłʼ', 'T1q'], ['ts', 'T'],
 					['tsʼ', 'Tq'], ['w', 'w'], ['y', 'y'], ['z', 'z'], ['zh', 'Z'],
 				],
 			},
@@ -753,11 +753,11 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Navajo',
 				items: [
 					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'],
-					['high\ná, é, í, ó', '1', true], ['nasal\ną, ę, į, ǫ', '4', true],
+					['high\ná, é, í, ó', '2', true], ['nasal\ną, ę, į, ǫ', '4', true],
 				],
 			},
 		],
-		sample: 'bi1lAqASd4Aqii tqA1A1 qArTOK yini1kqeKgO bidiZci4K dO1O1 qAKeertqeegO qi1li14i14gO bee bAAKO1ci4q . qei1i1 KA1ni1q dO1O1 KA1ni1TKAkees KwiiKdAAsyAq qei1i1 binAKji14q qAKidini1rnA1KgO qA1li1leekqeKgO kqe1 bee qAKir niid4i14 .',
+		sample: 'bi2lAqASD3Aqii tqA2A2 qArTOK yini2kqeKgO bidiZci4K dO2O2 qAKeertqeegO qi2li24i24gO bee bAAKO2ci4q . qei2i2 KA2ni2q dO2O2 KA2ni2TKAkees KwiiKdAAsyAq qei2i2 binAKji24q qAKidini2rnA2KgO qA2li2leekqeKgO kqe2 bee qAKir niiD3i24 .',
 		original: 'Bílaʼashdlaʼii tʼáá ałtsoh yiníkʼehgo bidizhchįh dóó aheełtʼeego ílį́į́go bee baahóchįʼ. Eíí háníʼ dóó hánítshakees hwiihdaasyaʼ eíí binahjį́ʼ ahidiníłnáhgo álíleekʼehgo kʼé bee ahił niidlį́.',
 	},
 	{
@@ -827,8 +827,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'pt',
 		name: 'Portuguese',
 		notes: [
-			'This mapping stays close to Portuguese orthography so it works for both Brazilian and European Portuguese (keeping <code>t</code>, <code>d</code>, <code>l</code>, and coda <code>s</code> phonemic). Silent <code>h</code> is omitted, and <code>ch</code> and <code>x</code> (/ʃ/) are kept distinct as <uni>c</uni> and <uni>S</uni> (while <code>x</code> for /ks/ is written as <uni>ks</uni>). Word-initial <code>r</code> is written as a single <uni>r</uni>, reserving <uni>rr</uni> for intervocalic <code>rr</code>, and <uni>y</uni> is reserved for <code>lh</code> (/ʎ/).',
-			'Vowels follow spelling rather than unstressed reduction, so final <code>o</code> and <code>e</code> stay <uni>O</uni> and <uni>e</uni>, <code>ão</code> is written as <uni>A4O</uni> (e.g., <code>são</code> → <uni>sA4O</uni>), and <code>em</code> is written as <uni>e4</uni> (e.g., <code>devem</code> → <uni>de3ve4</uni>). On polysyllabic words, stress is marked with <uni>1</uni> for high/closed oral vowels (<code>â, ê, ô, í, ú</code>; e.g., <code>todos</code> → <uni>tO1dOs</uni>, <code>humanos</code> → <uni>UmA1nOs</uni>, <code>avô</code> → <uni>AvO1</uni>) and <uni>3</uni> for low/open oral vowels (<code>á, é, ó</code>; e.g., <code>avó</code> → <uni>AvO3</uni>, <code>casa</code> → <uni>kA3zA</uni>), even when unaccented in Portuguese. Stressed nasal vowels are written with <uni>1</uni> in addition to <uni>4</uni> (e.g., <code>razão</code> → <uni>rAzA14O</uni>, <code>tempo</code> → <uni>te14pO</uni>). Monosyllables are marked with <uni>1</uni> or <uni>3</uni> only when written with an acute or circumflex accent in Portuguese (e.g., <code>é</code> → <uni>e3</uni>, <code>nós</code> → <uni>nO3s</uni>, <code>pôs</code> → <uni>pO1s</uni>, <code>têm</code> → <uni>te14</uni>).',
+			'This mapping stays close to Portuguese orthography so it works for both Brazilian and European Portuguese (keeping <code>t</code>, <code>d</code>, <code>l</code>, and coda <code>r</code> and <code>s</code> phonemic). Silent <code>h</code> is omitted, and <code>ch</code> and <code>x</code> (/ʃ/) are kept distinct as <uni>c</uni> and <uni>S</uni> (while <code>x</code> for /ks/ is written as <uni>ks</uni>). The strong (velar/uvular) /ʁ/—word-initial <code>r</code>, intervocalic <code>rr</code>, and <code>r</code> after <code>l</code>, <code>n</code>, or <code>s</code>—is written as <uni>G</uni> (e.g., <code>razão</code> → <uni>GAzA14O</uni>, <code>carro</code> → <uni>kA3GO</uni>, <code>honra</code> → <uni>O14GA</uni>), while <uni>r</uni> is used elsewhere (including syllable-final <code>r</code>, which varies between /ɾ/ and /ʁ/ across dialects), and <uni>y</uni> is reserved for <code>lh</code> (/ʎ/).',
+			'Vowels follow spelling rather than unstressed reduction, so final <code>o</code> and <code>e</code> stay <uni>O</uni> and <uni>e</uni>, <code>ão</code> is written as <uni>A4O</uni> (e.g., <code>são</code> → <uni>sA4O</uni>), and <code>em</code> is written as <uni>e4</uni> (e.g., <code>devem</code> → <uni>de3ve4</uni>). On polysyllabic words, stress is marked with <uni>1</uni> for high/closed oral vowels (<code>â, ê, ô, í, ú</code>; e.g., <code>todos</code> → <uni>tO1dOs</uni>, <code>humanos</code> → <uni>UmA1nOs</uni>, <code>avô</code> → <uni>AvO1</uni>) and <uni>3</uni> for low/open oral vowels (<code>á, é, ó</code>; e.g., <code>avó</code> → <uni>AvO3</uni>, <code>casa</code> → <uni>kA3zA</uni>), even when unaccented in Portuguese. Stressed nasal vowels are written with <uni>1</uni> in addition to <uni>4</uni> (e.g., <code>razão</code> → <uni>GAzA14O</uni>, <code>tempo</code> → <uni>te14pO</uni>). Monosyllables are marked with <uni>1</uni> or <uni>3</uni> only when written with an acute or circumflex accent in Portuguese (e.g., <code>é</code> → <uni>e3</uni>, <code>nós</code> → <uni>nO3s</uni>, <code>pôs</code> → <uni>pO1s</uni>, <code>têm</code> → <uni>te14</uni>).',
 		],
 		tables: [
 			{
@@ -838,7 +838,7 @@ const SAMPLE_LANGUAGES = [
 					['b\n/b/', 'b'], ['c, qu\n/k/', 'k'], ['c, ç, s, ss,\nsc, x\n/s/', 's'], ['ch\n/ʃ/', 'c'],
 					['d\n/d/', 'd'], ['f\n/f/', 'f'], ['g, gu\n/ɡ/', 'g'], ['g, j\n/ʒ/', 'Z'],
 					['l\n/l/', 'l'], ['lh\n/ʎ/', 'y'], ['m\n/m/', 'm'], ['n\n/n/', 'n'],
-					['nh\n/ɲ/', 'N'], ['p\n/p/', 'p'], ['r\n/ɾ, ʁ/', 'r'], ['rr\n/ʁ/', 'rr'],
+					['nh\n/ɲ/', 'N'], ['p\n/p/', 'p'], ['r\n/ɾ/', 'r'], ['r, rr\n/ʁ/', 'G'],
 					['s, z, x\n/z/', 'z'], ['t\n/t/', 't'], ['v\n/v/', 'v'], ['x\n/ʃ/', 'S'],
 				],
 			},
@@ -853,7 +853,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tO1dOs Os se1res UmA1nOs nA3se4 li1vres e igUA3is e4 dignidA3de e dire1itOs . sA4O dOtA3dOs de rAzA14O e kO4sie14siA e de3ve4 AZi1r e4 relAsA14O U4s AOs O1UtrOs kO4 espi1ritO de frAternidA3de .',
+		sample: 'tO1dOs Os se1res UmA1nOs nA3se4 li1vres e igUA3is e4 dignidA3de e dire1itOs . sA4O dOtA3dOs de GAzA14O e kO4sie14siA e de3ve4 AZi1r e4 GelAsA14O U4s AOs O1UtrOs kO4 espi1ritO de frAternidA3de .',
 		original: 'Todos os seres humanos nascem livres e iguais em dignidade e direitos. São dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade.',
 	},
 	{
