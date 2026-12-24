@@ -8,6 +8,37 @@
 // <uni>...</uni> renders inline Uniscript (standalone 1–4 digits use the placeholder circle).
 const SAMPLE_LANGUAGES = [
 	{
+		code: 'sq',
+		name: 'Albanian',
+		notes: [
+			'<code>ë</code> is kept wherever written in spelling, even when dropped in speech (e.g., <code>lirë</code> → <uni>lirE</uni>). Stress is left unmarked.',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Albanian',
+				items: [
+					['b', 'b'], ['c', 'T2'], ['ç', 'c2'], ['d', 'd'], ['dh', 'D'],
+					['f', 'f'], ['g', 'g'], ['gj', 'j'], ['h', 'h'], ['j', 'y'],
+					['k', 'k'], ['l', 'l'], ['ll', 'w'], ['m', 'm'], ['n', 'n'],
+					['nj', 'N'], ['p', 'p'], ['q', 'c'], ['r', 'r'], ['rr', 'r2'],
+					['s', 's'], ['sh', 'S'], ['t', 't'], ['th', 'T'], ['v', 'v'],
+					['x', 'D4'], ['xh', 'j4'], ['z', 'z'], ['zh', 'Z'],
+				],
+			},
+			{
+				title: 'Vowels',
+				sourceLabel: 'Albanian',
+				items: [
+					['a', 'A'], ['e', 'e'], ['ë', 'E'], ['i', 'i'],
+					['o', 'O'], ['u', 'U'], ['y', 'u'],
+				],
+			},
+		],
+		sample: 'tE jiTE NerEzit lindin tE lirE De tE bArAbArtE nE diNitet De nE tE dreytA . AtA kAnE Arsue De ndErjeje De dUhet tE siwen ndAy NEri tyetrit me frumE vEwAzErimi .',
+		original: 'Të gjithë njerëzit lindin të lirë dhe të barabartë në dinjitet dhe në të drejta. Ata kanë arsye dhe ndërgjegje dhe duhet të sillen ndaj njëri tjetrit me frymë vëllazërimi.',
+	},
+	{
 		code: 'am',
 		name: 'Amharic',
 		notes: [
@@ -369,6 +400,37 @@ const SAMPLE_LANGUAGES = [
 		original: 'Όλοι οι άνθρωποι γεννιούνται ελεύθεροι και ίσοι στην αξιοπρέπεια και τα δικαιώματα. Είναι προικισμένοι με λογική και συνείδηση, και οφείλουν να συμπεριφέρονται μεταξύ τους με πνεύμα αδελφοσύνης.',
 	},
 	{
+		code: 'gn',
+		name: 'Guarani',
+		notes: [
+			'<uni>1</uni> and <uni>4</uni> are marked only where written in Guarani spelling (e.g., <code>iporãva</code> → <uni>ipOrA4vA</uni>, <code>iñapytĩʼỹre</code> → <uni>iNApIti4qI4re</uni>). Unadapted Spanish loanwords also use standalone <code>b</code>, <code>d</code>, and <code>f</code> (<uni>b</uni>, <uni>d</uni>, <uni>f</uni>) and <code>ll</code> (<uni>y</uni>; e.g., <code>dignidad</code> → <uni>dignidAd</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Guarani',
+				items: [
+					['ch', 'S'], ['g', 'g'], ['g̃', 'x'], ['h', 'h'], ['j', 'j'],
+					['k', 'k'], ['l', 'l'], ['m', 'm'], ['mb', 'mb'], ['n', 'n'],
+					['nd', 'nd'], ['ng', 'xg'], ['nt', 'nt'], ['ñ', 'N'], ['p', 'p'],
+					['r', 'r'], ['rr', 'Z'], ['s', 's'], ['t', 't'], ['v', 'v'],
+					['ʼ', 'q'],
+				],
+			},
+			{
+				title: 'Vowels & diacritics',
+				sourceLabel: 'Guarani',
+				items: [
+					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'], ['u', 'U'], ['y', 'I'],
+					['stress\ná, é, í, ó, ú, ý', '1', true],
+					['nasal\nã, ẽ, ĩ, õ, ũ, ỹ', '4', true],
+				],
+			},
+		],
+		sample: 'mAImA IvIpO1rA OU kO IvI A1ri iNApIti4qI4re hA petei4SA dignidAd hA dereSO jegUerekO1pe , hA ikAtU rUpi OikUAA ANete1vA hA ANeteqI4vA , ipOrA4vA hA ivAi1vA , tekOteve4 pehexgUe1iSA OikO ONOndivekUe1rA .',
+		original: 'Mayma yvypóra ou ko yvy ári iñapytĩʼỹre ha peteĩcha dignidad ha derecho jeguerekópe; ha ikatu rupi oikuaa añetéva ha añeteʼỹva, iporãva ha ivaíva, tekotevẽ pehenguéicha oiko oñondivekuéra.',
+	},
+	{
 		code: 'hi',
 		name: 'Hindi',
 		notes: [
@@ -471,6 +533,39 @@ const SAMPLE_LANGUAGES = [
 		original: 'Semua orang dilahirkan merdeka dan mempunyai martabat dan hak-hak yang sama. Mereka dikaruniai akal dan hati nurani dan hendaknya bergaul satu sama lain dalam semangat persaudaraan.',
 	},
 	{
+		code: 'it',
+		name: 'Italian',
+		notes: [
+			'Silent <code>h</code> and purely orthographic <code>i</code> after <code>c</code>, <code>g</code>, <code>sc</code>, and <code>gl</code> before another vowel are omitted (e.g., <code>giorno</code> → <uni>jO1rnO</uni>, <code>figlio</code> → <uni>fi1yO</uni>). The five intrinsically long consonants (<code>gn</code>, <code>gl(i)</code>, <code>sc(e, i)</code>, and <code>z</code>/<code>zz</code>) are always written single (e.g., <code>pazzo</code> → <uni>pA3TO</uni>, <code>mezzo</code> → <uni>me3DO</uni>); other geminates are doubled, and syntactic doubling across word boundaries is not written. Semivowels remain <uni>i</uni> and <uni>U</uni> (e.g., <code>quanto</code> → <uni>kUA3ntO</uni>).',
+			'Polysyllabic words mark primary stress with <uni>1</uni> or <uni>3</uni> even when unaccented in Italian spelling (e.g., <code>pesca</code> “fishing” → <uni>pe1skA</uni> vs. “peach” → <uni>pe3skA</uni>). Monosyllables are marked when written with an accent (e.g., <code>è</code> → <uni>e3</uni>, <code>più</code> → <uni>piU1</uni>), when starting with silent <code>h</code> (<code>ha</code> → <uni>A3</uni>, <code>hai</code> → <uni>A3i</uni>, <code>ho</code> → <uni>O3</uni>), and for <code>qui</code> (<uni>kUi1</uni>) and <code>qua</code> (<uni>kUA3</uni>) to avoid homographs.',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Italian / IPA',
+				items: [
+					['b\n/b/', 'b'], ['c, ch, k, q\n/k/', 'k'], ['c (e, i)\n/tʃ/', 'c'], ['d\n/d/', 'd'],
+					['f\n/f/', 'f'], ['g, gh\n/ɡ/', 'g'], ['g (e, i)\n/dʒ/', 'j'], ['gl (i)\n/ʎ/', 'y'],
+					['gn\n/ɲ/', 'N'], ['l\n/l/', 'l'], ['m\n/m/', 'm'], ['n\n/n/', 'n'],
+					['p\n/p/', 'p'], ['r\n/r/', 'r'], ['s, ss\n/s/', 's'], ['s\n/z/', 'z'],
+					['sc (e, i)\n/ʃ/', 'S'], ['t\n/t/', 't'], ['v\n/v/', 'v'],
+					['z, zz\n/ts/', 'T'], ['z, zz\n/dz/', 'D'],
+				],
+			},
+			{
+				title: 'Vowels & stress',
+				sourceLabel: 'Italian',
+				items: [
+					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'], ['u', 'U'],
+					['stress (high)\né, ó, í, ú', '1', true],
+					['stress (low)\ná, è, ò', '3', true],
+				],
+			},
+		],
+		sample: 'tU1tti yi e3sseri UmA3ni nA3skOnO li1beri ed egUA3li in diNitA3 e diri1tti . e1ssi sO1nO dOtA3ti di rAjO1ne e di kOSe3nTA e de3vOnO Aji1re yi U1ni ve3rsO yi A3ltri in spi1ritO di frAtellA3nTA .',
+		original: 'Tutti gli esseri umani nascono liberi ed eguali in dignità e diritti. Essi sono dotati di ragione e di coscienza e devono agire gli uni verso gli altri in spirito di fratellanza.',
+	},
+	{
 		code: 'ja',
 		name: 'Japanese',
 		notes: [
@@ -571,6 +666,67 @@ const SAMPLE_LANGUAGES = [
 		],
 		sample: 'ZE2nZE2n SE1x qE2Z DI4qiU2 , Da4i DU1nqia2n KE2 kua2nli4 Sa4x qi2lu4 pi2xdE3x . ta1mEn fU4qiU3 li3si4x KE2 lia2xsi1n , bi4x qi1x qi3 KiU1xdi4 gUa1nKi4 dE Di1xSE2n KU4sia1x dUi4da4i .',
 		original: '人人生而自由，在尊严和权利上一律平等。他们赋有理性和良心，并应以兄弟关系的精神互相对待。',
+	},
+	{
+		code: 'mn',
+		name: 'Mongolian',
+		notes: [
+			'This mapping adapts Cyrillic to Mongolian’s vowel harmony and stem structure rather than Russian-derived conventions, removing <code>ъ</code>, <code>ь</code>, and the iotated letters. Iotated letters split into <uni>y</uni> + vowel by harmony (<code>я</code> → <uni>yA</uni>, <code>ё</code> → <uni>yO</uni>, <code>е</code> → <uni>ya</uni>/<uni>yo</uni>, <code>ю</code> → <uni>yU</uni>/<uni>yu</uni>; e.g., <code>бие</code> → <uni>biya</uni>, <code>ес</code> → <uni>yos</uni>, <code>оюун</code> → <uni>OyUUn</uni>, <code>юүлэх</code> → <uni>yuulaK</uni>), omitting dummy <code>ъ</code> and separator <code>ь</code> (<code>авъя</code> → <uni>AvyA</uni>, <code>хэлье</code> → <uni>Kalya</uni>). Palatalizing <code>ь</code> merges into <uni>i</uni> so stems stay invariant (<code>морь</code>/<code>морин</code> → <uni>mOri</uni>/<uni>mOrin</uni>, <code>харь</code>/<code>харья</code> → <uni>KAri</uni>/<uni>KAriyA</uni> vs. <code>хар</code>/<code>харъя</code> → <uni>KAr</uni>/<uni>KAryA</uni>; <uni>i</uni> + <uni>iin</uni> contracts to <uni>iin</uni>).',
+			'Diphthongs end in <uni>i</uni> (<uni>Ai</uni>, <uni>ai</uni>, <uni>Oi</uni>, <uni>Ui</uni>, <uni>ui</uni>; e.g., <code>байя</code> → <uni>bAiyA</uni>), and <uni>II</uni> marks non-palatalizing back-vowel long /iː/ (<code>ханын</code> → <uni>KAnIIn</uni> vs. <code>ханийн</code> → <uni>KAniin</uni>; <code>багын</code> → <uni>bAgIIn</uni> vs. <code>багийн</code> → <uni>bAgiin</uni>). Silent final vowels are kept so <uni>n</uni> and <uni>g</uni> do not split (<code>хана</code> → <uni>KAnA</uni> vs. <code>хан</code> → <uni>KAn</uni>), and stem-internal short vowels are retained before vowel-initial suffixes rather than dropped (<code>ажил</code>/<code>ажлын</code> → <uni>Ajil</uni>/<uni>AjilIIn</uni>, <code>мэндэлсэн</code>/<code>мэндлэхдээ</code> → <uni>mandalsan</uni>/<uni>mandalaKdaa</uni>); only stem-final short vowels drop. <code>п, ф, к</code> occur only in loanwords.',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Cyrillic / IPA',
+				items: [
+					['б', 'b'], ['в', 'v'], ['г', 'g'], ['д', 'd'], ['ж', 'j'],
+					['з', 'D'], ['к', 'k'], ['л', 'l'], ['м', 'm'], ['н', 'n'],
+					['п', 'p'], ['р', 'r'], ['с', 's'], ['т', 't'], ['ф', 'f'],
+					['х', 'K'], ['ц', 'T'], ['ч', 'c'], ['ш, щ', 'S'], ['/j/\n(я, е, ё, ю)', 'y'],
+				],
+			},
+			{
+				title: 'Vowels (short & long)',
+				sourceLabel: 'Cyrillic',
+				items: [
+					['а', 'A'], ['э', 'a'], ['о', 'O'], ['ө', 'o'],
+					['у', 'U'], ['ү', 'u'], ['и, й, ь', 'i'],
+					['аа', 'AA'], ['ээ', 'aa'], ['оо', 'OO'], ['өө', 'oo'],
+					['уу', 'UU'], ['үү', 'uu'], ['ы', 'II'], ['ий', 'ii'],
+				],
+			},
+		],
+		sample: 'Kun bur torj mandalaKdaa arK colootai , AdilKAn nar tortai , ijil arKtai bAidAg . OyUUn UKAAn nAndin cAnAr DAyAAsAn Kun gagc oor KOOrOndOO AKAn duugiin uDal sAnAAgAAr KAriTAK UcirtAi .',
+		original: 'Хүн бүр төрж мэндлэхдээ эрх чөлөөтэй, адилхан нэр төртэй, ижил эрхтэй байдаг. Оюун ухаан нандин чанар заяасан хүн гэгч өөр хоорондоо ахан дүүгийн үзэл санаагаар харьцах учиртай.',
+	},
+	{
+		code: 'nah',
+		name: 'Nahuatl',
+		notes: [
+			'Geminate <code>ll</code> is doubled where distinct (e.g., <code>cualli</code> → <uni>kwAlli</uni> vs. <code>kuali</code> → <uni>kwAli</uni>). Long vowels take <uni>2</uni> even when omitted in practical spelling (e.g., <code>cē</code> → <uni>se2</uni>, <code>tlācatl</code> → <uni>T1A2kAT1</uni>), staying unmarked where shortened before a saltillo (e.g., <code>-lojkej</code> → <uni>-lOqkeq</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Nahuatl / IPA',
+				items: [
+					['c, k, qu\n/k/', 'k'], ['c, s, z\n/s/', 's'], ['ch\n/tʃ/', 'c'], ['cu, ku, kw\n/kʷ/', 'kw'],
+					['h, j\n/ʔ, h/', 'q'], ['hu, u, w\n/w/', 'w'], ['l\n/l/', 'l'], ['m\n/m/', 'm'],
+					['n\n/n/', 'n'], ['p\n/p/', 'p'], ['t\n/t/', 't'], ['tl\n/tɬ/', 'T1'],
+					['ts, tz\n/ts/', 'T'], ['x\n/ʃ/', 'S'], ['y\n/j/', 'y'],
+				],
+			},
+			{
+				title: 'Vowels',
+				sourceLabel: 'Nahuatl',
+				items: [
+					['a', 'A'], ['ā', 'A2'], ['e', 'e'], ['ē', 'e2'],
+					['i', 'i'], ['ī', 'i2'], ['o', 'O'], ['ō', 'O2'],
+				],
+			},
+		],
+		sample: 'nOci T1A2kAmeq wA2n siwA2meq kipiAq mA2nOq kwAli T1A2kAtiseq , nOci sAn se2 tOT1AtecpO2wiltilis wA2n tiT1AtepAnitAlOqkeq , yekA mOneki kwAli mA2 timOwi2kAkAq , mA2 timOikne2likAq , mA2 timOT1AsOqT1AkAq wA2n mA2 timOT1epAnitAkAq .',
+		original: 'Nochi tlakamej uan siuamej kipiaj manoj kuali tlakatisej, nochi san se totlatechpouiltilis uan titlatepanitalojkej, yeka moneki kuali ma timouikakaj, ma timoiknelikaj, ma timotlasojtlakaj uan ma timotlepanitakaj.',
 	},
 	{
 		code: 'nv',
@@ -705,7 +861,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Russian',
 		notes: [
 			'Front vowels represent the soft (palatalizing) vowels, and back vowels represent the hard vowels. An unstressed <code>е</code> that is underlyingly <code>ё</code> is still written as <uni>o</uni> (e.g., <code>сестра</code> → <uni>sostrA1</uni>, cf. <code>сёстры</code>; <code>звезда</code> → <uni>zvozdA1</uni>, cf. <code>звёзды</code>). After a paired hard consonant, <code>е</code> is written as <uni>E</uni> if it does not soften it (e.g., in loanwords like <code>тест</code> → <uni>tEst</uni>, <code>кафе</code> → <uni>kAfE1</uni>), whereas it stays <uni>e</uni> after the unpaired hard consonants <code>ж</code>, <code>ш</code>, and <code>ц</code> (e.g., <code>шесть</code> → <uni>Sesty</uni>, <code>центр</code> → <uni>Tentr</uni>).',
-			'The soft sign <code>ь</code> is written as <uni>y</uni>, and the hard sign <code>ъ</code> is written as <uni>w</uni>. Stress is marked with <uni>1</uni> on all polysyllabic words (e.g., <code>вода</code> → <uni>vOdA1</uni>).',
+			'The soft sign <code>ь</code> is written as <uni>y</uni>, and the hard sign <code>ъ</code> is written as an unspaced <uni>,</uni> (e.g., <code>съезд</code> → <uni>s,ezd</uni>, <code>объект</code> → <uni>Ob,e1kt</uni>). Stress is marked with <uni>1</uni> on all polysyllabic words (e.g., <code>вода</code> → <uni>vOdA1</uni>).',
 		],
 		tables: [
 			{
@@ -716,7 +872,7 @@ const SAMPLE_LANGUAGES = [
 					['з', 'z'], ['й, ь', 'y'], ['к', 'k'], ['л', 'l'], ['м', 'm'],
 					['н', 'n'], ['п', 'p'], ['р', 'r'], ['с', 's'], ['т', 't'],
 					['ф', 'f'], ['х', 'K'], ['ц', 'T'], ['ч', 'c'], ['ш', 'S'],
-					['щ', 'S2'], ['ъ', 'w'],
+					['щ', 'S2'], ['ъ', ','],
 				],
 			},
 			{
@@ -907,6 +1063,35 @@ const SAMPLE_LANGUAGES = [
 		original: 'มนุษย์ทั้งหลายเกิดมามีอิสระและเสมอภาคกันในเกียรติศักดิ์และสิทธิ ต่างมีเหตุผลและมโนธรรม และควรปฏิบัติต่อกันด้วยเจตนารมณ์แห่งภราดรภาพ',
 	},
 	{
+		code: 'to',
+		name: 'Tongan',
+		notes: [
+			'True vowel-initial words stay bare without <uni>q</uni> (e.g., <code>e</code> → <uni>e</uni> vs. <code>ʻo</code> → <uni>qO</uni>). Adjacent vowels stay separate letters (e.g., <code>tatau</code> → <uni>tAtAU</uni>, <code>ngaahi</code> → <uni>xAAhi</uni>), and <uni>2</uni> and <uni>3</uni> stack on long stressed vowels (e.g., <code>falé</code> → <uni>fAle3</uni>, <code>pṓ</code> → <uni>pO23</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Tongan',
+				items: [
+					['f', 'f'], ['h', 'h'], ['k', 'k'], ['l', 'l'],
+					['m', 'm'], ['n', 'n'], ['ng', 'x'], ['p', 'p'],
+					['s', 's'], ['t', 't'], ['v', 'v'], ['ʻ', 'q'],
+				],
+			},
+			{
+				title: 'Vowels & diacritics',
+				sourceLabel: 'Tongan',
+				items: [
+					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'], ['u', 'U'],
+					['long (toloi)\nā, ē, ī, ō, ū', '2', true],
+					['fakamamafa\ná, é, í, ó, ú', '3', true],
+				],
+			},
+		],
+		sample: 'kO e kOtOA qO hAqA tAxAtA qOkU fA2nAUqi mAi qOkU tAUqAtA2inA peA tAtAU qi he xeiA mO e xAAhi tOtOnU . nAqe fAkAnA2UnAUqi kinAUtOlU qAki qA e qAtAmAi mO e kOnise2nisi peA qOkU tOtOnU ke nAU feOhi qi he lAUmA2lie qO e nOfO fAkAtAUtehinA .',
+		original: 'Ko e kotoa ʻo haʻa tangata ʻoku fānauʻi mai ʻoku tauʻatāina pea tatau ʻi he ngeia mo e ngaahi totonu. Naʻe fakanāunauʻi kinautolu ʻaki ʻa e ʻatamai mo e konisēnisi pea ʻoku totonu ke nau feohi ʻi he laumālie ʻo e nofo fakatautehina.',
+	},
+	{
 		code: 'tr',
 		name: 'Turkish',
 		notes: [
@@ -1008,6 +1193,44 @@ const SAMPLE_LANGUAGES = [
 		],
 		sample: 'geniZ pAUb En SED Ak En gEdZAD A2,i gilED meUn IZDAs A hAUliAI . ve,I kEnEsgAeDiZ A2 SesUm A KEdUEbOd , A dElAi pAUb EmDUEn E nAir At E rAr meUn EsbZEd kEmOdlOn .',
 		original: "Genir pawb yn rhydd ac yn gydradd â'i gilydd mewn urddas a hawliau. Fe'u cynysgaeddir â rheswm a chydwybod, a dylai pawb ymddwyn y naill at y llall mewn ysbryd cymodlon.",
+	},
+	{
+		code: 'yo',
+		name: 'Yoruba',
+		notes: [
+			'<code>p</code> is written as <uni>pk</uni> so <uni>pk</uni> and <uni>gb</uni> are 180° rotations of each other (e.g., <code>púpọ̀</code> → <uni>pkU1pko3</uni>, <code>gbogbo</code> → <uni>gbOgbO</uni>). Syllable-final nasalization uses <uni>x</uni> (keeping <uni>n</uni> for syllable onsets and tone marks free on the vowel; e.g., <code>fún</code> → <uni>fU1x</uni>). Long vowels are doubled so each carries its own tone (e.g., <code>máa</code> → <uni>mA1A</uni>, <code>làákàyè</code> → <uni>lA3A1kA3ye3</uni>), and syllabic nasals carry tone directly (e.g., <code>ńlá</code> → <uni>n1lA1</uni>, <code>ǹkan</code> → <uni>n3kAx</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Yoruba / IPA',
+				items: [
+					['b\n/b/', 'b'], ['d\n/d/', 'd'], ['f\n/f/', 'f'], ['g\n/ɡ/', 'g'],
+					['gb\n/ɡ͡b/', 'gb'], ['h\n/h/', 'h'], ['j\n/dʒ/', 'j'], ['k\n/k/', 'k'],
+					['l\n/l/', 'l'], ['m\n/m/', 'm'], ['n\n/n/', 'n'], ['p\n/k͡p/', 'pk'],
+					['r\n/ɾ/', 'r'], ['s\n/s/', 's'], ['ṣ\n/ʃ/', 'S'], ['t\n/t/', 't'],
+					['w\n/w/', 'w'], ['y\n/j/', 'y'],
+				],
+			},
+			{
+				title: 'Vowels (oral & nasal)',
+				sourceLabel: 'Yoruba',
+				items: [
+					['a', 'A'], ['e', 'e'], ['ẹ', 'a'], ['i', 'i'],
+					['o', 'O'], ['ọ', 'o'], ['u', 'U'],
+					['an', 'Ax'], ['ẹn', 'ax'], ['in', 'ix'], ['ọn', 'ox'], ['un', 'Ux'],
+				],
+			},
+			{
+				title: 'Tones',
+				sourceLabel: 'Tone',
+				items: [
+					['high\ná, ń', '1', true], ['mid\na', '', true], ['low\nà, ǹ', '3', true],
+				],
+			},
+		],
+		sample: 'gbOgbO e3ni3yA3x ni A bi1 ni1 O3mi3nirA , iyi3 A3ti a3to1 ko3o3kAx si3 do1gbA . wo1x ni1 a3bU3x ti lA3A1kA3ye3 A3ti ti a3ri1-okA3x , O1 si3 ya ki1 wox O1 mA1A hU3wA3 si1 ArA wox ga1ga1 bi1 omo i3yA1 .',
+		original: 'Gbogbo ènìyàn ni a bí ní òmìnira; iyì àti ẹ̀tọ́ kọ̀ọ̀kan sì dọ́gba. Wọ́n ní ẹ̀bùn ti làákàyè àti ti ẹ̀rí-ọkàn, ó sì yẹ kí wọn ó máa hùwà sí ara wọn gẹ́gẹ́ bí ọmọ ìyá.',
 	},
 ];
 
