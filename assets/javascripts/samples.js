@@ -104,6 +104,39 @@ const SAMPLE_LANGUAGES = [
 		original: 'يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا عقلاً وضميرًا وعليهم أن يعامل بعضهم بعضًا بروح الإخاء.',
 	},
 	{
+		code: 'bn',
+		name: 'Bengali',
+		notes: [
+			'Merged letters follow spoken pronunciation, with <code>শ, ষ, স</code> as <uni>S</uni> (and <uni>s</uni> before dentals or in loans). Subscript/postscript <code>ব-ফলা</code>, <code>য-ফলা</code>, and conjuncts like <code>ক্ষ</code> and <code>জ্ঞ</code> are written as pronounced—dropping silent initial <code>ব-ফলা</code> (<code>স্বাধীন</code> → <uni>SADqin</uni>), doubling consonants medially (<code>বিশ্ব</code> → <uni>biSSO</uni>, <code>বিদ্যা</code> → <uni>biDDA</uni>), and fronting the vowel where triggered (<code>ব্যথা</code> → <uni>baTqA</uni>, vs. raised <code>ব্যক্তি</code> → <uni>bekTi</uni>). <code>ঃ</code> doubles the following consonant or writes <uni>h</uni>.',
+			'Inherent <code>অ</code> is omitted when silent (<code>মানুষ</code> → <uni>mAnUS</uni>, <code>এক</code> → <uni>ak</uni>). Both <code>অ</code> (<uni>E</uni>/<uni>O</uni>) and <code>এ</code> (<uni>e</uni>/<uni>a</uni>) follow spoken height, so stems alternate under vowel raising (<code>করা</code> → <uni>kErA</uni> vs. <code>করি</code> → <uni>kOri</uni>; <code>খেলা</code> → <uni>kqalA</uni> vs. <code>খেলি</code> → <uni>kqeli</uni>). Nasalization uses <uni>4</uni> to stay distinct from /ŋ/ (<code>গা</code> → <uni>gA</uni>, <code>গাঁ</code> → <uni>gA4</uni>, <code>গাঙ</code> → <uni>gAx</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Bengali / IPA',
+				items: [
+					['ক', 'k'], ['খ', 'kq'], ['গ', 'g'], ['ঘ', 'gq'], ['ঙ, ং', 'x'],
+					['চ', 'c'], ['ছ', 'cq'], ['জ, য', 'j'], ['ঝ', 'jq'],
+					['ট', 't'], ['ঠ', 'tq'], ['ড', 'd'], ['ঢ', 'dq'], ['ড়', 'd4'], ['ঢ়', 'd4q'],
+					['ত, ৎ', 'T'], ['থ', 'Tq'], ['দ', 'D'], ['ধ', 'Dq'], ['ন, ণ, ঞ', 'n'],
+					['প', 'p'], ['ফ', 'pq'], ['ব', 'b'], ['ভ', 'bq'], ['ম', 'm'],
+					['য়', 'y'], ['র', 'r'], ['ল', 'l'], ['শ, ষ, স\n/ʃ/', 'S'], ['স, শ, ষ\n/s/', 's'], ['হ', 'h'],
+				],
+			},
+			{
+				title: 'Vowels & nasalization',
+				sourceLabel: 'Bengali / IPA',
+				items: [
+					['অ\n/ɔ/', 'E'], ['অ, ও\n/o/', 'O'], ['আ', 'A'], ['ই, ঈ', 'i'], ['উ, ঊ', 'U'],
+					['ঋ', 'ri'], ['এ\n/e/', 'e'], ['এ, অ্যা\n/æ/', 'a'], ['ঐ', 'Oi'], ['ঔ', 'OU'],
+					['ঁ\n(nasal)', '4', true],
+				],
+			},
+		],
+		sample: 'SEmOsTO mAnUS SADqinbqAbe SOmAn mErjADA ebOx ODqikAr niye jEnmOgrOhOn kEre . TA4Der bibek ebOx bUDDqi Acqe , SUTOrAx SEkOleri ake EpErer prOTi bqrATriTTOSUlObq mOnObqAb niye AcErOn kErA UciT .',
+		original: 'সমস্ত মানুষ স্বাধীনভাবে সমান মর্যাদা এবং অধিকার নিয়ে জন্মগ্রহণ করে। তাঁদের বিবেক এবং বুদ্ধি আছে; সুতরাং সকলেরই একে অপরের প্রতি ভ্রাতৃত্বসুলভ মনোভাব নিয়ে আচরণ করা উচিত।',
+	},
+	{
 		code: 'my',
 		name: 'Burmese',
 		notes: [
@@ -206,6 +239,38 @@ const SAMPLE_LANGUAGES = [
 		],
 		sample: 'yE4nyE4n sA1xTo1tlE4y DE3w hE3y Di3yE4w ge , hE2y Du1nyi4m tU4x ku4nle3y so3x yE1tlo3t pi4xdE2x . ko23yde3y go3yyE23w le23ysix tU4x lo4xsE1m , yi4Te2 yi1xgO1y yU3x hi1xdE3y gA1n ge gwA1nhE3y lE4y wU3so1x doydO3y .',
 		original: '人人生出嚟就係自由嘅，喺尊嚴同權利上一律平等。佢哋具有理性同良心，而且應該用兄弟間嘅關係嚟互相對待。',
+	},
+	{
+		code: 'nl',
+		name: 'Dutch',
+		notes: [
+			'Long vowels take <uni>2</uni> even in open syllables, so doubled consonants simplify to single letters (<code>bellen</code> → <uni>belEn</uni>, <code>maken</code> → <uni>mA2kEn</uni>); <uni>U</uni> and <uni>o</uni> stay bare since they have no short counterparts. Unstressed /ə/ is written as <uni>E</uni>, including in <code>-lijk</code>, <code>-ig</code>, and indefinite <code>een</code> (<code>natuurlijk</code> → <uni>nAtu2rlEk</uni>, <code>een</code> → <uni>En</uni> vs. <code>één</code> → <uni>e2n</uni>). Long-vowel plus glide sequences use <uni>y</uni> and <uni>w</uni> (<code>aai/ooi/oei</code> → <uni>A2y</uni>/<uni>O2y</uni>/<uni>Uy</uni>, <code>eeuw/ieuw/uw</code> → <uni>e2w</uni>/<uni>i2w</uni>/<uni>u2w</uni>; e.g., <code>mooi</code> → <uni>mO2y</uni>, <code>nieuw</code> → <uni>ni2w</uni>).',
+			'Word-final <code>s</code> and <code>f</code> are written as <uni>z</uni> and <uni>v</uni> when they alternate with voiced consonants (<code>huis</code> → <uni>hoyz</uni>, cf. <code>huizen</code>; <code>brief</code> → <uni>bri2v</uni>, cf. <code>brieven</code>), alongside underlying <code>b</code> and <code>d</code>. Separable verb prefixes are written with a space (<code>opbellen</code> → <uni>Op belEn</uni>, <code>opgebeld</code> → <uni>Op GEbeld</uni>). Most Dutch diaereses and accents become unnecessary (<code>zeeën</code> → <uni>ze2En</uni>, <code>naïef</code> → <uni>nAi2v</uni>). Contraction apostrophes use an unspaced <uni>,</uni> (<code>\'t</code> → <uni>,t</uni>, <code>zo\'n</code> → <uni>zO2,n</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Dutch / IPA',
+				items: [
+					['b\n/b/', 'b'], ['ch\n/x/', 'K'], ['d\n/d/', 'd'], ['f\n/f/', 'f'], ['g\n/ɣ, x/', 'G'],
+					['h\n/ɦ/', 'h'], ['j\n/j/', 'y'], ['k\n/k/', 'k'], ['l\n/l/', 'l'], ['m\n/m/', 'm'],
+					['n\n/n/', 'n'], ['ng\n/ŋ/', 'x'], ['p\n/p/', 'p'], ['r\n/r, ʁ/', 'r'], ['s\n/s/', 's'],
+					['t\n/t/', 't'], ['v\n/v/', 'v'], ['w\n/ʋ/', 'w'], ['z\n/z/', 'z'],
+				],
+			},
+			{
+				title: 'Vowels & diphthongs',
+				sourceLabel: 'Dutch / IPA',
+				items: [
+					['a\n/ɑ/', 'A'], ['a, aa\n/aː/', 'A2'], ['e\n/ɛ/', 'e'], ['e, ee\n/eː/', 'e2'], ['e\n/ə/', 'E'],
+					['i\n/ɪ/', 'i'], ['ie\n/i/', 'i2'], ['o\n/ɔ/', 'O'], ['o, oo\n/oː/', 'O2'], ['u\n/ʏ/', 'u'],
+					['u, uu\n/y/', 'u2'], ['oe\n/u/', 'U'], ['eu\n/øː/', 'o'],
+					['ei\n/ɛi/', 'ey'], ['ij\n/ɛi/', 'iy'], ['au, auw\n/ɑu/', 'Aw'], ['ou, ouw\n/ɑu/', 'Ow'], ['ui\n/œy/', 'oy'],
+				],
+			},
+		],
+		sample: 'AlE mensEn wOrdEn vriy en GEliyk in wA2rdEGheyd en reKtEn GEbO2rEn . ziy ziyn bEGiftEGd met vErstAnd en GEwe2tEn , en bEhO2rEn ziK ye2GEns elkAndEr in En Ge2st vAn brUdErsKAp tE GEdrA2GEn .',
+		original: 'Alle mensen worden vrij en gelijk in waardigheid en rechten geboren. Zij zijn begiftigd met verstand en geweten, en behoren zich jegens elkander in een geest van broederschap te gedragen.',
 	},
 	{
 		code: 'en',
@@ -431,18 +496,55 @@ const SAMPLE_LANGUAGES = [
 		original: 'Mayma yvypóra ou ko yvy ári iñapytĩʼỹre ha peteĩcha dignidad ha derecho jeguerekópe; ha ikatu rupi oikuaa añetéva ha añeteʼỹva, iporãva ha ivaíva, tekotevẽ pehenguéicha oiko oñondivekuéra.',
 	},
 	{
+		code: 'ha',
+		name: 'Hausa',
+		notes: [
+			'Vowel length, tone, and <uni>Z</uni> (/ɽ/) vs. <uni>r</uni> (/r/) are marked even though omitted in everyday spelling (<code>bàraa</code> “begging” → <uni>bA3ZA2</uni> vs. <code>bàr̃aa</code> “servant” → <uni>bA3rA2</uni>). Length (<uni>2</uni>) stacks above low (<uni>3</uni>) and falling (<uni>4</uni>) tone on long vowels (<code>àa</code> → <uni>A23</uni>, <code>âa</code> → <uni>A24</uni>); on diphthongs, tone sits on the first vowel (<code>âi</code> → <uni>A4i</uni>, <code>kân</code> → <uni>kA4n</uni>). Automatic word-initial glottal stops stay bare (<code>àbin</code> → <uni>A3bin</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Hausa / IPA',
+				items: [
+					['b', 'b'], ['ɓ\n/ɓ/', 'bq'], ['c\n/tʃ/', 'c'], ['d', 'd'], ['ɗ\n/ɗ/', 'dq'],
+					['f\n/ɸ, f/', 'f'], ['g', 'g'], ['h', 'h'], ['j\n/dʒ/', 'j'], ['k', 'k'],
+					['ƙ\n/kʼ/', 'kq'], ['l', 'l'], ['m', 'm'], ['n', 'n'], ['r\n/ɽ/', 'Z'],
+					['r̃\n/r/', 'r'], ['s', 's'], ['sh\n/ʃ/', 'S'], ['t', 't'], ['ts\n/sʼ, tsʼ/', 'Tq'],
+					['w', 'w'], ['y', 'y'], ['ʼy\n/ʔʲ/', 'yq'], ['z', 'z'], ['ʼ\n/ʔ/', 'q'],
+				],
+			},
+			{
+				title: 'Vowels',
+				sourceLabel: 'Hausa',
+				items: [
+					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'], ['u', 'U'],
+					['long', '2', true],
+				],
+			},
+			{
+				title: 'Tones',
+				sourceLabel: 'Tone',
+				items: [
+					['high\na', '', true], ['low\nà', '3', true], ['falling\nâ', '4', true],
+				],
+			},
+		],
+		sample: 'sU2 dAi yqAn-A2dA3m , AnA23 hAifU3wArsU3 ne2 dUkA3 yqA3ntA3ttU2 , kUmA kO2wA3nnensU3 nA23 dA3 mU3tUnci2 dA3 hAkqkqO2kqi2 dAidAi dA3 nA kO2wA2 . sUnA23 dA3 hAnkA3li2 dA3 tU3nA2ni2 , sAbO23dA3 hAkA3 dUk A3bin dA3 zA2 sU3 AikA3tA2 wA3 jU2nA2 , yA2 kA3mA2tA2 sU3 yi Si3 A3 cikin yqAn-U3wAnci2 .',
+		original: 'Su dai ʼyan-adam, ana haifuwarsu ne duka ʼyantattu, kuma kowannensu na da mutunci da haƙƙoƙi daidai da na kowa. Suna da hankali da tunani, saboda haka duk abin da za su aikata wa juna, ya kamata su yi shi a cikin ʼyan-uwanci.',
+	},
+	{
 		code: 'hi',
 		name: 'Hindi',
 		notes: [
-			'Aspirated consonants are written by adding <uni>q</uni>, and nasalized vowels are written by adding <uni>x</uni>. Dental stops are written as <uni>T</uni> and <uni>D</uni>, leaving <uni>t</uni> and <uni>d</uni> for retroflex stops.',
+			'Aspirated consonants are written by adding <uni>q</uni>, and nasalized vowels are marked with <uni>4</uni> (e.g., <code>आँख</code> → <uni>A24kq</uni>, <code>में</code> → <uni>me4</uni>). Dental stops are written as <uni>T</uni> and <uni>D</uni>, leaving <uni>t</uni> and <uni>d</uni> for retroflex stops.',
 			'The inherent vowel <code>अ</code> is written as <uni>A</uni> only when pronounced, and omitted when silent (e.g., <code>कमल</code> → <uni>kAmAl</uni>, <code>कमरा</code> → <uni>kAmrA2</uni>).',
 		],
 		tables: [
 			{
-				title: 'Consonants & nasalization',
+				title: 'Consonants',
 				sourceLabel: 'Devanagari',
 				items: [
-					['क', 'k'], ['ख', 'kq'], ['ग', 'g'], ['घ', 'gq'], ['ङ\nं / ँ', 'x'],
+					['क', 'k'], ['ख', 'kq'], ['ग', 'g'], ['घ', 'gq'], ['ङ', 'x'],
 					['च', 'c'], ['छ', 'cq'], ['ज', 'j'], ['झ', 'jq'], ['ञ', 'N'],
 					['ट', 't'], ['ठ', 'tq'], ['ड', 'd'], ['ढ', 'dq'], ['ण', 'n1'],
 					['त', 'T'], ['थ', 'Tq'], ['द', 'D'], ['ध', 'Dq'], ['न', 'n'],
@@ -459,15 +561,16 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 			{
-				title: 'Vowels',
+				title: 'Vowels & nasalization',
 				sourceLabel: 'Devanagari',
 				items: [
 					['अ', 'A'], ['आ', 'A2'], ['इ', 'i'], ['ई', 'i2'], ['उ', 'U'], ['ऊ', 'U2'],
-					['ऋ', 'ri'], ['ए', 'e'], ['ऐ', 'e3'], ['ओ', 'O'], ['औ', 'O3'],
+					['ऋ', 'ri'], ['ए', 'e'], ['ऐ', 'a'], ['ओ', 'O'], ['औ', 'o'],
+					['ँ, ं\n(nasal)', '4', true],
 				],
 			},
 		],
-		sample: 'sAbqi2 mAnUs1yOx kO gO3rAw O3r ADqikA2rOx ke mA2mle mex jAnmAjA2T swATAnTrATA2 O3r sAmA2nTA2 prA2pT he3 . Unhex bUDDqi O3r AnTArA2TmA2 ki2 Den prA2pT he3 O3r pArAspAr Unhex bqA2i2cA2re ke bqA2w se bArTA2w kArnA2 cA2hie .',
+		sample: 'sAbqi2 mAnUs1yO4 kO gorAw or ADqikA2rO4 ke mA2mle me4 jAnmAjA2T swATAnTrATA2 or sAmA2nTA2 prA2pT ha . Unhe4 bUDDqi or AnTArA2TmA2 ki2 Den prA2pT ha or pArAspAr Unhe4 bqA2i2cA2re ke bqA2w se bArTA2w kArnA2 cA2hie .',
 		original: 'सभी मनुष्यों को गौरव और अधिकारों के मामले में जन्मजात स्वतन्त्रता और समानता प्राप्त है। उन्हें बुद्धि और अन्तरात्मा की देन प्राप्त है और परस्पर उन्हें भाईचारे के भाव से बर्ताव करना चाहिए।',
 	},
 	{
@@ -506,7 +609,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Indonesian',
 		notes: [
 			'The glottal stop /ʔ/ is written as <uni>q</uni> at the start of vowel-initial words (e.g., <code>orang</code> → <uni>qOrAx</uni>, <code>ibu</code> → <uni>qibU</uni>), kept after prefixes such as <code>di-</code> so the preceding vowel does not glide into the next (e.g., <code>diambil</code> → <uni>diqAmbil</uni>), and written between two different vowels that do not glide together (e.g., <code>soal</code> → <uni>sOqAl</uni>, <code>daerah</code> → <uni>dAqerAh</uni>). Suffixes such as <code>-an</code> and <code>-i</code> are consistently written without <uni>q</uni>, since they glide after a different vowel (e.g., <code>cobaan</code> → <uni>cObAAn</uni>, <code>temui</code> → <uni>tEmUi</uni>).',
-			'Syllable-final <code>k</code> remains <uni>k</uni> only when pronounced /k/ (e.g., <code>hak</code> → <uni>hAk</uni>); when pronounced as a glottal stop /ʔ/—as in <code>bapak</code> → <uni>bApAq</uni>, as well as Arabic loanwords from ayin or hamza such as <code>rakyat</code> → <uni>rAqyAt</uni>—it is written as <uni>q</uni>. Diphthongs are distinguished from two-syllable vowel sequences: diphthongs use <uni>y</uni> or <uni>w</uni> (e.g., <code>pantai</code> → <uni>pAntAy</uni>, <code>pulau</code> → <uni>pUlAw</uni>), whereas two-syllable sequences are written with two separate vowels (e.g., <code>baik</code> → <uni>bAik</uni>, <code>laut</code> → <uni>lAUt</uni>).',
+			'Syllable-final <code>k</code> remains <uni>k</uni> only when pronounced /k/ (e.g., <code>hak</code> → <uni>hAk</uni>); when pronounced as a glottal stop /ʔ/—as in <code>bapak</code> → <uni>bApAq</uni>, as well as Arabic loanwords from ayin or hamza such as <code>rakyat</code> → <uni>rAqyAt</uni>—it is written as <uni>q</uni>. Before <code>c</code> and <code>j</code>, <code>n</code> is written as <uni>N</uni> (e.g., <code>kunci</code> → <uni>kUNci</uni>, <code>panjang</code> → <uni>pANjAx</uni>). Diphthongs are distinguished from two-syllable vowel sequences: diphthongs use <uni>y</uni> or <uni>w</uni> (e.g., <code>pantai</code> → <uni>pAntAy</uni>, <code>pulau</code> → <uni>pUlAw</uni>), whereas two-syllable sequences are written with two separate vowels (e.g., <code>baik</code> → <uni>bAik</uni>, <code>laut</code> → <uni>lAUt</uni>).',
 		],
 		tables: [
 			{
@@ -857,6 +960,36 @@ const SAMPLE_LANGUAGES = [
 		original: 'Todos os seres humanos nascem livres e iguais em dignidade e direitos. São dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade.',
 	},
 	{
+		code: 'ro',
+		name: 'Romanian',
+		notes: [
+			'Purely orthographic <code>i</code> after <code>c</code> and <code>g</code> before another vowel is omitted (<code>ceas</code> → <uni>cAs</uni>, <code>geam</code> → <uni>jAm</uni>), and <code>x</code> is written <uni>ks</uni> or <uni>gz</uni> as pronounced (<code>text</code> → <uni>tekst</uni>, <code>examen</code> → <uni>egzA1men</uni>). Word-final asyllabic <code>-i</code> (/ʲ/) stays <uni>i</uni> so plurals and definite forms stay consistent (<code>lup</code>/<code>lupi</code>/<code>lupii</code> → <uni>lUp</uni>/<uni>lUpi</uni>/<uni>lU1pii</uni>), and diphthongs/glides stay <uni>i</uni>, <uni>U</uni>, <uni>eA</uni>, <uni>OA</uni>. Primary stress takes <uni>1</uni> on all polysyllabic words (<code>copii</code> “children” → <uni>kOpi1i</uni> vs. “copies” → <uni>kO1pii</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Romanian / IPA',
+				items: [
+					['b', 'b'], ['c, ch, k\n/k/', 'k'], ['c (e, i)\n/tʃ/', 'c'], ['d', 'd'],
+					['f', 'f'], ['g, gh\n/ɡ/', 'g'], ['g (e, i)\n/dʒ/', 'j'], ['h', 'h'],
+					['j\n/ʒ/', 'Z'], ['l', 'l'], ['m', 'm'], ['n', 'n'],
+					['p', 'p'], ['r', 'r'], ['s', 's'], ['ș\n/ʃ/', 'S'],
+					['t', 't'], ['ț\n/ts/', 'T'], ['v', 'v'], ['z', 'z'],
+				],
+			},
+			{
+				title: 'Vowels & stress',
+				sourceLabel: 'Romanian',
+				items: [
+					['a', 'A'], ['ă', 'E'], ['â, î', 'I'], ['e', 'e'],
+					['i', 'i'], ['o', 'O'], ['u', 'U'], ['stress', '1', true],
+				],
+			},
+		],
+		sample: 'tOA1te fii1nTele UmA1ne se nAsk li1bere Si egA1le In demnitA1te Si In dre1ptUri . e1le sUnt InzestrA1te kU rATiU1ne Si kOnStii1nTE Si tre1bUie sE se kOmpO1rte U1nele fA1TE de A1ltele In spi1ritUl frAternitE1Tii .',
+		original: 'Toate ființele umane se nasc libere și egale în demnitate și în drepturi. Ele sunt înzestrate cu rațiune și conștiință și trebuie să se comporte unele față de altele în spiritul fraternității.',
+	},
+	{
 		code: 'ru',
 		name: 'Russian',
 		notes: [
@@ -977,6 +1110,34 @@ const SAMPLE_LANGUAGES = [
 		],
 		sample: 'AllA manniSUr ar foddA friA Okk likA i varde Okk rattigheter . dOmm ar ItrIstAde med fornIft Okk sAmvete Okk bor hAndlA jentemUt vArAndrA i en AndA Av brUderskAp .',
 		original: 'Alla människor är födda fria och lika i värde och rättigheter. De är utrustade med förnuft och samvete och bör handla gentemot varandra i en anda av broderskap.',
+	},
+	{
+		code: 'tl',
+		name: 'Tagalog',
+		notes: [
+			'Every pronounced glottal stop is written as <uni>q</uni>—word-initially (<code>ang</code> → <uni>qAx</uni>), between vowels (<code>tao</code> → <uni>tAqO</uni>), after a consonant (<code>mag-aral</code> → <uni>mAgqArAl</uni>), and word-finally (<code>malayà</code> → <uni>mAlAyAq</uni>, kept even when dropped in connected speech). Penultimate stress is unmarked; final (and any rare antepenultimate) stress takes <uni>1</uni> (<code>buháy</code> → <uni>bUhA1y</uni>, <code>budhî</code> → <uni>bUdhi1q</uni>). The words <code>ng</code> and <code>mga</code> are written <uni>nAx</uni> and <uni>mAxA1</uni>, and contraction apostrophes use an unspaced <uni>,</uni> (<code>isa\'t</code> → <uni>qisA1,t</uni>).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Tagalog',
+				items: [
+					['b', 'b'], ['d', 'd'], ['g', 'g'], ['h', 'h'],
+					['k', 'k'], ['l', 'l'], ['m', 'm'], ['n', 'n'],
+					['ng', 'x'], ['p', 'p'], ['r', 'r'], ['s', 's'],
+					['t', 't'], ['w', 'w'], ['y', 'y'], ['/ʔ/', 'q'],
+				],
+			},
+			{
+				title: 'Vowels & stress',
+				sourceLabel: 'Tagalog',
+				items: [
+					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'], ['u', 'U'], ['stress', '1', true],
+				],
+			},
+		],
+		sample: 'qAx lAhA1t nAx tAqO,y qisinilAx nA mAlAyAq qAt pAntA1y-pAntA1y sA kArAxAlAn qAt mAxA1 kArApAtA1n . silA1,y pinAgkAlOqObA1n nAx kAtwirAn qAt bUdhi1q qAt dApAt mAgpAlAgAyAn qAx qisA1,t qisA1 sA diwAq nAx pAgkAkApAtirAn .',
+		original: "Ang lahat ng tao'y isinilang na malaya at pantay-pantay sa karangalan at mga karapatan. Sila'y pinagkalooban ng katwiran at budhi at dapat magpalagayan ang isa't isa sa diwa ng pagkakapatiran.",
 	},
 	{
 		code: 'ta',
@@ -1198,7 +1359,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'yo',
 		name: 'Yoruba',
 		notes: [
-			'<code>p</code> is written as <uni>pk</uni> so <uni>pk</uni> and <uni>gb</uni> are 180° rotations of each other (e.g., <code>púpọ̀</code> → <uni>pkU1pko3</uni>, <code>gbogbo</code> → <uni>gbOgbO</uni>). Syllable-final nasalization uses <uni>x</uni> (keeping <uni>n</uni> for syllable onsets and tone marks free on the vowel; e.g., <code>fún</code> → <uni>fU1x</uni>). Long vowels are doubled so each carries its own tone (e.g., <code>máa</code> → <uni>mA1A</uni>, <code>làákàyè</code> → <uni>lA3A1kA3ye3</uni>), and syllabic nasals carry tone directly (e.g., <code>ńlá</code> → <uni>n1lA1</uni>, <code>ǹkan</code> → <uni>n3kAx</uni>).',
+			'<code>p</code> is written as <uni>pk</uni> so <uni>pk</uni> and <uni>gb</uni> are 180° rotations of each other (e.g., <code>púpọ̀</code> → <uni>pkU1pko3</uni>, <code>gbogbo</code> → <uni>gbOgbO</uni>). Both <code>l</code> and onset <code>n</code> are written as <uni>l</uni>, read [n] before a nasal vowel and [l] before an oral vowel (e.g., <code>nílé</code> → <uni>li14le1</uni> vs. <code>lóko</code> → <uni>lO1kO</uni>). Syllabic nasals are always written as <uni>x</uni> (whether spelled <code>n</code> or <code>m</code>) and carry tone directly (e.g., <code>ńlá</code> → <uni>x1lA1</uni>, <code>ǹkan</code> → <uni>x3kA4</uni>, <code>bọ́m̀bù</code> → <uni>bo1x3bU3</uni>).',
+			'Nasal vowels take <uni>4</uni> (including after <uni>l</uni>, e.g., <code>ni</code> → <uni>li4</uni>, <code>ná</code> → <uni>lA14</uni>; vowels after <uni>m</uni> stay unmarked, e.g., <code>ọmọ</code> → <uni>omo</uni>). On a low nasal vowel, the nasal macron moves to the top as <uni>2</uni> above low tone <uni>3</uni>, giving <uni>23</uni> (e.g., <code>ẹ̀bùn</code> → <uni>a3bU23</uni>, <code>ènìyàn</code> → <uni>e3li23yA23</uni>). Long vowels are doubled so each mora carries its own tone and nasality, with no hyphen needed for long nasal vowels (e.g., <code>máa</code> → <uni>mA1A</uni>, <code>márùn-ún</code> → <uni>mA1rU23U14</uni>, <code>náà</code> → <uni>lA14A23</uni>).',
 		],
 		tables: [
 			{
@@ -1207,29 +1369,29 @@ const SAMPLE_LANGUAGES = [
 				items: [
 					['b\n/b/', 'b'], ['d\n/d/', 'd'], ['f\n/f/', 'f'], ['g\n/ɡ/', 'g'],
 					['gb\n/ɡ͡b/', 'gb'], ['h\n/h/', 'h'], ['j\n/dʒ/', 'j'], ['k\n/k/', 'k'],
-					['l\n/l/', 'l'], ['m\n/m/', 'm'], ['n\n/n/', 'n'], ['p\n/k͡p/', 'pk'],
+					['l, n\n[l, n]', 'l'], ['m\n/m/', 'm'], ['p\n/k͡p/', 'pk'],
 					['r\n/ɾ/', 'r'], ['s\n/s/', 's'], ['ṣ\n/ʃ/', 'S'], ['t\n/t/', 't'],
-					['w\n/w/', 'w'], ['y\n/j/', 'y'],
+					['w\n/w/', 'w'], ['y\n/j/', 'y'], ['n, m\n(syllabic)', 'x'],
 				],
 			},
 			{
-				title: 'Vowels (oral & nasal)',
+				title: 'Vowels',
 				sourceLabel: 'Yoruba',
 				items: [
 					['a', 'A'], ['e', 'e'], ['ẹ', 'a'], ['i', 'i'],
 					['o', 'O'], ['ọ', 'o'], ['u', 'U'],
-					['an', 'Ax'], ['ẹn', 'ax'], ['in', 'ix'], ['ọn', 'ox'], ['un', 'Ux'],
 				],
 			},
 			{
-				title: 'Tones',
+				title: 'Tones & nasalization',
 				sourceLabel: 'Tone',
 				items: [
-					['high\ná, ń', '1', true], ['mid\na', '', true], ['low\nà, ǹ', '3', true],
+					['high\ná', '1', true], ['mid\na', '', true], ['low\nà', '3', true],
+					['high nasal\nán', '14', true], ['mid nasal\nan', '4', true], ['low nasal\nàn', '23', true],
 				],
 			},
 		],
-		sample: 'gbOgbO e3ni3yA3x ni A bi1 ni1 O3mi3nirA , iyi3 A3ti a3to1 ko3o3kAx si3 do1gbA . wo1x ni1 a3bU3x ti lA3A1kA3ye3 A3ti ti a3ri1-okA3x , O1 si3 ya ki1 wox O1 mA1A hU3wA3 si1 ArA wox ga1ga1 bi1 omo i3yA1 .',
+		sample: 'gbOgbO e3li23yA23 li4 A bi1 li14 O3mi3li4rA , iyi3 A3ti a3to1 ko3o3kA4 si3 do1gbA . wo14 li14 a3bU23 ti lA3A1kA3ye3 A3ti ti a3ri1-okA23 , O1 si3 ya ki1 wo4 O1 mA1A hU3wA3 si1 ArA wo4 ga1ga1 bi1 omo i3yA1 .',
 		original: 'Gbogbo ènìyàn ni a bí ní òmìnira; iyì àti ẹ̀tọ́ kọ̀ọ̀kan sì dọ́gba. Wọ́n ní ẹ̀bùn ti làákàyè àti ti ẹ̀rí-ọkàn, ó sì yẹ kí wọn ó máa hùwà sí ara wọn gẹ́gẹ́ bí ọmọ ìyá.',
 	},
 ];
