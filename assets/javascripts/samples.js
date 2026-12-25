@@ -836,7 +836,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Navajo',
 		notes: [
 			'Ejective consonants are written by adding <uni>q</uni>, and vowel-initial words also begin with <uni>q</uni>. Labialized velars are written by adding <uni>w</uni> (e.g., <code>hw</code> → <uni>Kw</uni>). Both <code>h</code> and <code>x</code> are written as <uni>K</uni> throughout, since they represent a single phoneme (/x/).',
-			'The high-tone and nasalization marks can be combined on the same vowel (e.g., <code>į́</code> → <uni>i24</uni>), and long vowels are doubled (e.g., <code>aa</code> → <uni>AA</uni>, <code>į́į́</code> → <uni>i24i24</uni>).',
+			'The high-tone and nasalization marks can be combined on the same vowel (e.g., <code>į́</code> → <uni>i14</uni>), and long vowels are doubled (e.g., <code>aa</code> → <uni>AA</uni>, <code>į́į́</code> → <uni>i14i14</uni>).',
 		],
 		tables: [
 			{
@@ -856,11 +856,11 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Navajo',
 				items: [
 					['a', 'A'], ['e', 'e'], ['i', 'i'], ['o', 'O'],
-					['high\ná, é, í, ó', '2', true], ['nasal\ną, ę, į, ǫ', '4', true],
+					['high\ná, é, í, ó', '1', true], ['nasal\ną, ę, į, ǫ', '4', true],
 				],
 			},
 		],
-		sample: 'bi2lAqASD3Aqii tqA2A2 qArTOK yini2kqeKgO bidiZci4K dO2O2 qAKeertqeegO qi2li24i24gO bee bAAKO2ci4q . qei2i2 KA2ni2q dO2O2 KA2ni2TKAkees KwiiKdAAsyAq qei2i2 binAKji24q qAKidini2rnA2KgO qA2li2leekqeKgO kqe2 bee qAKir niiD3i24 .',
+		sample: 'bi1lAqASD3Aqii tqA1A1 qArTOK yini1kqeKgO bidiZci4K dO1O1 qAKeertqeegO qi1li14i14gO bee bAAKO1ci4q . qei1i1 KA1ni1q dO1O1 KA1ni1TKAkees KwiiKdAAsyAq qei1i1 binAKji14q qAKidini1rnA1KgO qA1li1leekqeKgO kqe1 bee qAKir niiD3i14 .',
 		original: 'Bílaʼashdlaʼii tʼáá ałtsoh yiníkʼehgo bidizhchįh dóó aheełtʼeego ílį́į́go bee baahóchįʼ. Eíí háníʼ dóó hánítshakees hwiihdaasyaʼ eíí binahjį́ʼ ahidiníłnáhgo álíleekʼehgo kʼé bee ahił niidlį́.',
 	},
 	{
