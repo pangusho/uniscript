@@ -42,7 +42,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'am',
 		name: 'Amharic',
 		notes: [
-			'The consonant table uses first-order base forms, grouping merged consonants under the first letter. Ejectives are written by adding <uni>q</uni>, geminated consonants are doubled (e.g., <code>ሁሉ</code> → <uni>hUllU</uni>), and labialized consonants are written by adding <uni>w</uni> (e.g., <code>ኳ</code> → <uni>kwA</uni>).',
+			'The consonant table uses first-order base forms, grouping merged consonants under the first letter. Ejectives are marked with <uni>1</uni>, geminated consonants are doubled (e.g., <code>ሁሉ</code> → <uni>hUllU</uni>), and labialized consonants are written by adding <uni>w</uni> (e.g., <code>ኳ</code> → <uni>kwA</uni>).',
 			'The glottal stop (<code>አ</code>, <code>ዐ</code>) is always written as <uni>q</uni>, including at the start of a word (e.g., <code>እኔ</code> → <uni>qIne</uni>, <code>አፍ</code> → <uni>qEf</uni>). The seven vowel orders are illustrated on <code>በ</code>. Although first-order laryngeals (<code>ሀ</code>, <code>ሐ</code>, <code>ኀ</code>, <code>ኸ</code>, <code>አ</code>, <code>ዐ</code>) are pronounced with /a/, they are still written with their underlying first-order vowel <uni>E</uni> rather than <uni>A</uni>. The sixth-order vowel /ɨ/ is written as <uni>I</uni> only when pronounced.',
 		],
 		tables: [
@@ -51,12 +51,12 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Ge’ez / IPA',
 				items: [
 					['ሀ, ሐ, ኀ, ኸ\n/h/', 'h'], ['ለ\n/l/', 'l'], ['መ\n/m/', 'm'], ['ሠ, ሰ\n/s/', 's'],
-					['ረ\n/r/', 'r'], ['ሸ\n/ʃ/', 'S'], ['ቀ\n/kʼ/', 'kq'], ['በ\n/b/', 'b'],
+					['ረ\n/r/', 'r'], ['ሸ\n/ʃ/', 'S'], ['ቀ\n/kʼ/', 'k1'], ['በ\n/b/', 'b'],
 					['ቨ\n/v/', 'v'], ['ተ\n/t/', 't'], ['ቸ\n/tʃ/', 'c'], ['ነ\n/n/', 'n'],
 					['ኘ\n/ɲ/', 'N'], ['አ, ዐ\n/ʔ/', 'q'], ['ከ\n/k/', 'k'], ['ወ\n/w/', 'w'],
 					['ዘ\n/z/', 'z'], ['ዠ\n/ʒ/', 'Z'], ['የ\n/j/', 'y'], ['ደ\n/d/', 'd'],
-					['ጀ\n/dʒ/', 'j'], ['ገ\n/ɡ/', 'g'], ['ጠ\n/tʼ/', 'tq'], ['ጨ\n/tʃʼ/', 'cq'],
-					['ጰ\n/pʼ/', 'pq'], ['ጸ, ፀ\n/sʼ/', 'sq'], ['ፈ\n/f/', 'f'], ['ፐ\n/p/', 'p'],
+					['ጀ\n/dʒ/', 'j'], ['ገ\n/ɡ/', 'g'], ['ጠ\n/tʼ/', 't1'], ['ጨ\n/tʃʼ/', 'c1'],
+					['ጰ\n/pʼ/', 'p1'], ['ጸ, ፀ\n/sʼ/', 's1'], ['ፈ\n/f/', 'f'], ['ፐ\n/p/', 'p'],
 				],
 			},
 			{
@@ -68,7 +68,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'yEsEw lIj hUllU siwwEllEd nEsqAnnA bEkIbrInnA bEmEbtIm qIkkUlInnEt yAllEw nEw . yEtEfEtqrO mAstEwAlInnA hIllinA sIlAllEw qEndU lelAwIn bEwEndImmAmAccInnEt mEnfEs mEmElkEt yIggEbbAwAl .',
+		sample: 'yEsEw lIj hUllU siwwEllEd nEs1AnnA bEkIbrInnA bEmEbtIm qIkkUlInnEt yAllEw nEw . yEtEfEt1rO mAstEwAlInnA hIllinA sIlAllEw qEndU lelAwIn bEwEndImmAmAccInnEt mEnfEs mEmElkEt yIggEbbAwAl .',
 		original: 'የሰው ልጅ ሁሉ ሲወለድ ነጻና በክብርና በመብትም እኩልነት ያለው ነው። የተፈጥሮ ማስተዋልና ሕሊና ስላለው አንዱ ሌላውን በወንድማማችነት መንፈስ መመልከት ይገባዋል።',
 	},
 	{
@@ -76,19 +76,19 @@ const SAMPLE_LANGUAGES = [
 		name: 'Arabic',
 		dir: 'rtl',
 		notes: [
-			'Pharyngeal and pharyngealized consonants are marked with a dot (<uni>1</uni> or <uni>3</uni>), and long vowels are marked with <uni>2</uni>. The letter <code>ق</code> (/q/) is written as <uni>k</uni>, and <code>ك</code> (/k/) is written as <uni>c</uni>.',
-			'The letter <uni>q</uni> is used only for hamzat al-qaṭʿ (<code>أ</code>, <code>إ</code>, <code>ء</code>; e.g., <code>أب</code> → <uni>qab</uni>), not for hamzat al-waṣl (e.g., <code>الكتاب</code> → <uni>alcita2b</uni>, <code>والبيت</code> → <uni>walbayt</uni>).',
+			'Pharyngeal, pharyngealized, and uvular <code>ق</code> consonants are marked with a dot (<uni>1</uni> or <uni>3</uni>), and long vowels are marked with <uni>2</uni>. Full iʿrāb case endings and tanwīn are written (including at the end of a sentence), so tāʾ marbūṭa (<code>ة</code>) is always <uni>t</uni>.',
+			'The letter <uni>q</uni> is used only for hamzat al-qaṭʿ (<code>أ</code>, <code>إ</code>, <code>ء</code>; e.g., <code>أب</code> → <uni>qabUn</uni>), not for hamzat al-waṣl (e.g., <code>الكتاب</code> → <uni>alkita2bU</uni>, <code>والبيت</code> → <uni>walbaytU</uni>). Word spacing follows Arabic script, keeping clitics such as <code>و</code> and <code>ب</code> attached.',
 		],
 		tables: [
 			{
 				title: 'Consonants',
 				sourceLabel: 'Arabic',
 				items: [
-					['ا / ء', 'q'], ['ب', 'b'], ['ت', 't'], ['ث', 'T'], ['ج', 'j'],
+					['ا / ء', 'q'], ['ب', 'b'], ['ت، ة', 't'], ['ث', 'T'], ['ج', 'g'],
 					['ح', 'K1'], ['خ', 'K'], ['د', 'd'], ['ذ', 'D'], ['ر', 'r'],
 					['ز', 'z'], ['س', 's'], ['ش', 'S'], ['ص', 's1'], ['ض', 'd3'],
 					['ط', 't1'], ['ظ', 'D3'], ['ع', 'G3'], ['غ', 'G'], ['ف', 'f'],
-					['ق', 'k'], ['ك', 'c'], ['ل', 'l'], ['م', 'm'], ['ن', 'n'],
+					['ق', 'k1'], ['ك', 'k'], ['ل', 'l'], ['م', 'm'], ['ن', 'n'],
 					['ه', 'h'], ['و', 'w'], ['ي', 'y'],
 				],
 			},
@@ -100,7 +100,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'yU2ladU jami2G3U anna2si qaK1ra2ran mUtasa2wi2na fi2 alcara2mati walK1UkU2k . wakad wUhibU2 G3aklan wad3ami2ran waG3alayhim qan yUG3a2mila baG3d3UhUm baG3d3an birU2K1i alqiKa2q .',
+		sample: 'yU2ladU gami2G3U anna2si qaK1ra2ran mUtasa2wi2na fi2 alkara2mati walK1Uk1U2k1i . wak1ad wUhibU2 G3ak1lan wad3ami2ran waG3alayhim qan yUG3a2mila baG3d3UhUm baG3d3an birU2K1i alqiKa2qi .',
 		original: 'يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا عقلاً وضميرًا وعليهم أن يعامل بعضهم بعضًا بروح الإخاء.',
 	},
 	{
@@ -334,7 +334,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'French',
 		notes: [
 			'This transcription uses no separate semivowel letters: /j/, /ɥ/, and /w/ are written as <uni>i</uni>, <uni>u</uni>, and <uni>U</uni> (e.g., <code>conscience</code> → <uni>kO4siE4s</uni>, <code>oui</code> → <uni>Ui</uni>, <code>fouet</code> → <uni>fUe3</uni>). The digraphs <code>oi</code> (/wa/) and <code>oin</code> (/wɛ̃/) are written <uni>Oi</uni> and <uni>Oi4</uni> to keep oral/nasal stems aligned (e.g., <code>loin</code> → <uni>lOi4</uni> / <code>éloigner</code> → <uni>elOiNe</uni>; <code>droits</code> → <uni>drOi</uni>), and stay <uni>Oi</uni> directly before a vowel for <code>oy</code> (e.g., <code>voyage</code> → <uni>vOiaZ</uni>, <code>moyen</code> → <uni>mOie4</uni>).',
-			'Lowered (open-mid) vowels are marked with <uni>3</uni> (e.g., /ɛ/ → <uni>e3</uni>), and silent final letters are omitted except in liaison (e.g., <code>les livres</code> → <uni>le livr</uni> vs. <code>les êtres</code> → <uni>lez e3tr</uni>). Elision apostrophes are written as an unspaced <uni>,</uni> (e.g., <code>l\'homme</code> → <uni>l,O3m</uni>, <code>c\'est</code> → <uni>s,e3</uni>, <code>d\'un</code> → <uni>d,u4</uni>).',
+			'Lowered (open-mid) vowels are marked with <uni>3</uni> (e.g., /ɛ/ → <uni>e3</uni>), and silent final letters are omitted except in liaison, marked inclusively across optional/formal liaisons (excluding forbidden ones like after <code>et</code>; e.g., <code>les livres</code> → <uni>le livr</uni> vs. <code>les êtres</code> → <uni>lez e3tr</uni>). Where dialects disagree on whether a segment is pronounced, follow the most conservative form (e.g., <code>août</code> → <uni>aUt</uni>, <code>persil</code> → <uni>pe3rsil</uni>). Elision apostrophes are written as an unspaced <uni>,</uni> (e.g., <code>l\'homme</code> → <uni>l,O3m</uni>, <code>c\'est</code> → <uni>s,e3</uni>, <code>d\'un</code> → <uni>d,u4</uni>).',
 			'Nasal vowels take <uni>4</uni> alone (without <uni>3</uni>) on their underlying base vowel so stems stay consistent across oral and nasal forms (e.g., <code>plan</code> → <uni>pla4</uni> / <code>plane</code> → <uni>plan</uni>, <code>prendre</code> → <uni>prE4dr</uni> / <code>prenons</code> → <uni>prEnO4</uni>, <code>humain</code> → <uni>ume4</uni> / <code>humaine</code> → <uni>ume3n</uni>, <code>fin</code> → <uni>fi4</uni> / <code>fine</code> → <uni>fin</uni>, <code>bon</code> → <uni>bO4</uni> / <code>bonne</code> → <uni>bO3n</uni>, <code>à jeun</code> → <uni>a Zo4</uni> / <code>jeûne</code> → <uni>Zon</uni>, <code>un</code> → <uni>u4</uni> / <code>une</code> → <uni>un</uni>).',
 		],
 		tables: [
@@ -363,7 +363,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tU lez e3tr ume4 ne3s libr e egO E4 diNite e E4 drOi . il sO4 dUe dE re3zO4 e dE kO4siE4s e dOivt aZir lez u4 E4ve3r lez Otr da4z u4n e3spri dE frate3rnite .',
+		sample: 'tU lez e3trz ume4 ne3s libr e egOz E4 diNite e E4 drOi . il sO4 dUe dE re3zO4 e dE kO4siE4s e dOivt aZir lez u4z E4ve3r lez Otr da4z u4n e3spri dE frate3rnite .',
 		original: 'Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité.',
 	},
 	{
@@ -438,7 +438,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Greek',
 		notes: [
 			'This mapping follows Modern Greek pronunciation, while keeping historical <code>υ</code>, <code>οι</code>, and <code>υι</code> distinct as <uni>u</uni> rather than <uni>i</uni>. The digraphs <code>αυ</code>, <code>ευ</code>, and <code>ηυ</code> are written as <uni>Aw</uni>, <uni>ew</uni>, and <uni>iw</uni> regardless of voicing (e.g., <code>αυτό</code> → <uni>AwtO1</uni>, <code>αύριο</code> → <uni>A1wriO</uni>, <code>φεύγω</code> → <uni>fe1wGO</uni>).',
-			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>A1xKOs</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
+			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>A1xKOs</uni>). The voiced-stop digraphs <code>μπ</code>, <code>ντ</code>, <code>γκ</code>, and <code>γγ</code> keep their underlying spelling as <uni>mp</uni>, <uni>nt</uni>, <uni>xk</uni>, and <uni>xG</uni> (e.g., <code>μπαμπάς</code> → <uni>mpAmpA1s</uni>, <code>ντομάτα</code> → <uni>ntOmA1tA</uni>, <code>γκάζι</code> → <uni>xkA1zi</uni>, <code>άγγελος</code> → <uni>A1xGelOs</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
 		],
 		tables: [
 			{
@@ -468,7 +468,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'gn',
 		name: 'Guarani',
 		notes: [
-			'<uni>1</uni> and <uni>4</uni> are marked only where written in Guarani spelling (e.g., <code>iporãva</code> → <uni>ipOrA4vA</uni>, <code>iñapytĩʼỹre</code> → <uni>iNApIti4qI4re</uni>). Unadapted Spanish loanwords also use standalone <code>b</code>, <code>d</code>, and <code>f</code> (<uni>b</uni>, <uni>d</uni>, <uni>f</uni>) and <code>ll</code> (<uni>y</uni>; e.g., <code>dignidad</code> → <uni>dignidAd</uni>).',
+			'<uni>1</uni> and <uni>4</uni> are marked only where written in Guarani spelling, omitting <uni>1</uni> when <uni>4</uni> is written on the same vowel (e.g., <code>iporãva</code> → <uni>ipOrA4vA</uni>, <code>iñapytĩʼỹre</code> → <uni>iNApIti4qI4re</uni>). Unadapted Spanish words also use standalone <code>b</code>, <code>d</code>, <code>f</code>, and <code>ll</code> (<uni>b</uni>, <uni>d</uni>, <uni>f</uni>, <uni>y</uni>; e.g., <code>dignidad</code> → <uni>dignidAd</uni>).',
 		],
 		tables: [
 			{
@@ -499,7 +499,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'ha',
 		name: 'Hausa',
 		notes: [
-			'Vowel length, tone, and <uni>Z</uni> (/ɽ/) vs. <uni>r</uni> (/r/) are marked even though omitted in everyday spelling (<code>bàraa</code> “begging” → <uni>bA3ZA2</uni> vs. <code>bàr̃aa</code> “servant” → <uni>bA3rA2</uni>). Length (<uni>2</uni>) stacks above low (<uni>3</uni>) and falling (<uni>4</uni>) tone on long vowels (<code>àa</code> → <uni>A23</uni>, <code>âa</code> → <uni>A24</uni>); on diphthongs, tone sits on the first vowel (<code>âi</code> → <uni>A4i</uni>, <code>kân</code> → <uni>kA4n</uni>). Automatic word-initial glottal stops stay bare (<code>àbin</code> → <uni>A3bin</uni>).',
+			'Vowel length, tone, and <uni>Z</uni> (/ɽ/) vs. <uni>r</uni> (/r/) are marked even though omitted in everyday spelling (<code>baràa</code> “servant” → <uni>bAZA23</uni> vs. <code>bar̃àa</code> “begging” → <uni>bArA23</uni>). Length (<uni>2</uni>) stacks above low (<uni>3</uni>) and falling (<uni>4</uni>) tone on long vowels (<code>àa</code> → <uni>A23</uni>, <code>âa</code> → <uni>A24</uni>); on diphthongs, tone sits on the first vowel (<code>âi</code> → <uni>A4i</uni>). Vowel-initial words also begin with <uni>q</uni> (<code>àbin</code> → <uni>qA3bin</uni>).',
 		],
 		tables: [
 			{
@@ -529,14 +529,14 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'sU2 dAi yqAn-A2dA3m , AnA23 hAifU3wArsU3 ne2 dUkA3 yqA3ntA3ttU2 , kUmA kO2wA3nnensU3 nA23 dA3 mU3tUnci2 dA3 hAkqkqO2kqi2 dAidAi dA3 nA kO2wA2 . sUnA23 dA3 hAnkA3li2 dA3 tU3nA2ni2 , sAbO23dA3 hAkA3 dUk A3bin dA3 zA2 sU3 AikA3tA2 wA3 jU2nA2 , yA2 kA3mA2tA2 sU3 yi Si3 A3 cikin yqAn-U3wAnci2 .',
+		sample: 'sU2 dAi yqAn-qA2dA3m , qAnA23 hAifU3wArsU3 ne2 dUkA3 yqA3ntA3ttU2 , kUmA kO2wA3nnensU3 nA23 dA3 mU3tUnci2 dA3 hAkqkqO2kqi2 dAidAi dA3 nA kO2wA2 . sUnA23 dA3 hAnkA3li2 dA3 tU3nA2ni2 , sAbO23dA3 hAkA3 dUk qA3bin dA3 zA2 sU3 qAikA3tA2 wA3 jU2nA2 , yA2 kA3mA2tA2 sU3 yi Si3 qA3 cikin yqAn-qU3wAnci2 .',
 		original: 'Su dai ʼyan-adam, ana haifuwarsu ne duka ʼyantattu, kuma kowannensu na da mutunci da haƙƙoƙi daidai da na kowa. Suna da hankali da tunani, saboda haka duk abin da za su aikata wa juna, ya kamata su yi shi a cikin ʼyan-uwanci.',
 	},
 	{
 		code: 'hi',
 		name: 'Hindi',
 		notes: [
-			'Aspirated consonants are written by adding <uni>q</uni>, and nasalized vowels are marked with <uni>4</uni> (e.g., <code>आँख</code> → <uni>A24kq</uni>, <code>में</code> → <uni>me4</uni>). Dental stops are written as <uni>T</uni> and <uni>D</uni>, leaving <uni>t</uni> and <uni>d</uni> for retroflex stops.',
+			'Aspirated consonants are written by adding <uni>q</uni>, and nasalized vowels are marked with <uni>4</uni> (e.g., <code>आँख</code> → <uni>A24kq</uni>, <code>में</code> → <uni>me4</uni>); anusvāra <code>ं</code> takes <uni>4</uni> only for vowel nasalization, and otherwise writes the homorganic nasal consonant (e.g., <code>हिंदी</code> → <uni>hinDi2</uni>, <code>गंगा</code> → <uni>gAxgA2</uni>). Dental stops are written as <uni>T</uni> and <uni>D</uni>, leaving <uni>t</uni> and <uni>d</uni> for retroflex stops.',
 			'The inherent vowel <code>अ</code> is written as <uni>A</uni> only when pronounced, and omitted when silent (e.g., <code>कमल</code> → <uni>kAmAl</uni>, <code>कमरा</code> → <uni>kAmrA2</uni>).',
 		],
 		tables: [
@@ -608,7 +608,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'id',
 		name: 'Indonesian',
 		notes: [
-			'The glottal stop /ʔ/ is written as <uni>q</uni> at the start of vowel-initial words (e.g., <code>orang</code> → <uni>qOrAx</uni>, <code>ibu</code> → <uni>qibU</uni>), kept after prefixes such as <code>di-</code> so the preceding vowel does not glide into the next (e.g., <code>diambil</code> → <uni>diqAmbil</uni>), and written between two different vowels that do not glide together (e.g., <code>soal</code> → <uni>sOqAl</uni>, <code>daerah</code> → <uni>dAqerAh</uni>). Suffixes such as <code>-an</code> and <code>-i</code> are consistently written without <uni>q</uni>, since they glide after a different vowel (e.g., <code>cobaan</code> → <uni>cObAAn</uni>, <code>temui</code> → <uni>tEmUi</uni>).',
+			'The glottal stop /ʔ/ is written as <uni>q</uni> at the start of vowel-initial words (e.g., <code>orang</code> → <uni>qOrAx</uni>, <code>ibu</code> → <uni>qibU</uni>), kept after prefixes such as <code>di-</code> so the preceding vowel does not glide into the next (e.g., <code>diambil</code> → <uni>diqAmbil</uni>), and written between two different vowels that do not glide together (e.g., <code>soal</code> → <uni>sOqAl</uni>, <code>daerah</code> → <uni>dAqerAh</uni>). Suffixes such as <code>-an</code> and <code>-i</code> never take <uni>q</uni>: they glide after a different vowel (e.g., <code>temui</code> → <uni>tEmUi</uni>), and also omit <uni>q</uni> after an identical vowel to stay uniform (e.g., <code>cobaan</code> → <uni>cObAAn</uni>).',
 			'Syllable-final <code>k</code> remains <uni>k</uni> only when pronounced /k/ (e.g., <code>hak</code> → <uni>hAk</uni>); when pronounced as a glottal stop /ʔ/—as in <code>bapak</code> → <uni>bApAq</uni>, as well as Arabic loanwords from ayin or hamza such as <code>rakyat</code> → <uni>rAqyAt</uni>—it is written as <uni>q</uni>. Before <code>c</code> and <code>j</code>, <code>n</code> is written as <uni>N</uni> (e.g., <code>kunci</code> → <uni>kUNci</uni>, <code>panjang</code> → <uni>pANjAx</uni>). Diphthongs are distinguished from two-syllable vowel sequences: diphthongs use <uni>y</uni> or <uni>w</uni> (e.g., <code>pantai</code> → <uni>pAntAy</uni>, <code>pulau</code> → <uni>pUlAw</uni>), whereas two-syllable sequences are written with two separate vowels (e.g., <code>baik</code> → <uni>bAik</uni>, <code>laut</code> → <uni>lAUt</uni>).',
 		],
 		tables: [
@@ -640,7 +640,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Italian',
 		notes: [
 			'Silent <code>h</code> and purely orthographic <code>i</code> after <code>c</code>, <code>g</code>, <code>sc</code>, and <code>gl</code> before another vowel are omitted (e.g., <code>giorno</code> → <uni>jO1rnO</uni>, <code>figlio</code> → <uni>fi1yO</uni>). The five intrinsically long consonants (<code>gn</code>, <code>gl(i)</code>, <code>sc(e, i)</code>, and <code>z</code>/<code>zz</code>) are always written single (e.g., <code>pazzo</code> → <uni>pA3TO</uni>, <code>mezzo</code> → <uni>me3DO</uni>); other geminates are doubled, and syntactic doubling across word boundaries is not written. Semivowels remain <uni>i</uni> and <uni>U</uni> (e.g., <code>quanto</code> → <uni>kUA3ntO</uni>).',
-			'Polysyllabic words mark primary stress with <uni>1</uni> or <uni>3</uni> even when unaccented in Italian spelling (e.g., <code>pesca</code> “fishing” → <uni>pe1skA</uni> vs. “peach” → <uni>pe3skA</uni>). Monosyllables are marked when written with an accent (e.g., <code>è</code> → <uni>e3</uni>, <code>più</code> → <uni>piU1</uni>), when starting with silent <code>h</code> (<code>ha</code> → <uni>A3</uni>, <code>hai</code> → <uni>A3i</uni>, <code>ho</code> → <uni>O3</uni>), and for <code>qui</code> (<uni>kUi1</uni>) and <code>qua</code> (<uni>kUA3</uni>) to avoid homographs. Apostrophes marking contractions or elisions are written as an unspaced <uni>,</uni> (e.g., <code>l\'uomo</code> → <uni>l,UO3mO</uni>, <code>un\'altra</code> → <uni>Un,A3ltrA</uni>, <code>c\'è</code> → <uni>c,e3</uni>).',
+			'Polysyllabic words mark primary stress with <uni>1</uni> or <uni>3</uni> even when unaccented in Italian spelling (e.g., <code>pesca</code> “fishing” → <uni>pe1skA</uni> vs. “peach” → <uni>pe3skA</uni>). Monosyllables are marked when written with an accent (e.g., <code>è</code> → <uni>e3</uni>, <code>più</code> → <uni>piU1</uni>), when starting with silent <code>h</code> (<code>ha</code> → <uni>A3</uni>, <code>hai</code> → <uni>A3i</uni>, <code>ho</code> → <uni>O3</uni>), and for <code>qui</code> (<uni>kUi1</uni>) and <code>qua</code> (<uni>kUA3</uni>) to avoid homographs. Apostrophes marking contractions or elisions are written as an unspaced <uni>,</uni> (e.g., <code>l\'uomo</code> → <uni>l,UO3mO</uni>, <code>un\'altra</code> → <uni>Un,A3ltrA</uni>, <code>c\'è</code> → <uni>c,e3</uni>); <code>gli</code> is also elided before a vowel (e.g., <code>gli uomini</code> → <uni>y,UO3mini</uni>).',
 		],
 		tables: [
 			{
@@ -665,7 +665,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tU1tti yi e3sseri UmA3ni nA3skOnO li1beri ed egUA3li in diNitA3 e diri1tti . e1ssi sO1nO dOtA3ti di rAjO1ne e di kOSe3nTA e de3vOnO Aji1re yi U1ni ve3rsO yi A3ltri in spi1ritO di frAtellA3nTA .',
+		sample: 'tU1tti y,e3sseri UmA3ni nA3skOnO li1beri ed egUA3li in diNitA3 e diri1tti . e1ssi sO1nO dOtA3ti di rAjO1ne e di kOSe3nTA e de3vOnO Aji1re y,U1ni ve3rsO y,A3ltri in spi1ritO di frAtellA3nTA .',
 		original: 'Tutti gli esseri umani nascono liberi ed eguali in dignità e diritti. Essi sono dotati di ragione e di coscienza e devono agire gli uni verso gli altri in spirito di fratellanza.',
 	},
 	{
@@ -775,7 +775,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Mongolian',
 		notes: [
 			'This mapping adapts Cyrillic to Mongolian’s vowel harmony and stem structure rather than Russian-derived conventions, removing <code>ъ</code>, <code>ь</code>, and the iotated letters. Iotated letters split into <uni>y</uni> + vowel by harmony (<code>я</code> → <uni>yA</uni>, <code>ё</code> → <uni>yO</uni>, <code>е</code> → <uni>ya</uni>/<uni>yo</uni>, <code>ю</code> → <uni>yU</uni>/<uni>yu</uni>; e.g., <code>бие</code> → <uni>biya</uni>, <code>ес</code> → <uni>yos</uni>, <code>оюун</code> → <uni>OyUUn</uni>, <code>юүлэх</code> → <uni>yuulaK</uni>), omitting dummy <code>ъ</code> and separator <code>ь</code> (<code>авъя</code> → <uni>AvyA</uni>, <code>хэлье</code> → <uni>Kalya</uni>). Palatalizing <code>ь</code> merges into <uni>i</uni> so stems stay invariant (<code>морь</code>/<code>морин</code> → <uni>mOri</uni>/<uni>mOrin</uni>, <code>харь</code>/<code>харья</code> → <uni>KAri</uni>/<uni>KAriyA</uni> vs. <code>хар</code>/<code>харъя</code> → <uni>KAr</uni>/<uni>KAryA</uni>; <uni>i</uni> + <uni>iin</uni> contracts to <uni>iin</uni>).',
-			'Diphthongs end in <uni>i</uni> (<uni>Ai</uni>, <uni>ai</uni>, <uni>Oi</uni>, <uni>Ui</uni>, <uni>ui</uni>; e.g., <code>байя</code> → <uni>bAiyA</uni>), and <uni>II</uni> marks non-palatalizing back-vowel long /iː/ (<code>ханын</code> → <uni>KAnIIn</uni> vs. <code>ханийн</code> → <uni>KAniin</uni>; <code>багын</code> → <uni>bAgIIn</uni> vs. <code>багийн</code> → <uni>bAgiin</uni>). Silent final vowels are kept so <uni>n</uni> and <uni>g</uni> do not split (<code>хана</code> → <uni>KAnA</uni> vs. <code>хан</code> → <uni>KAn</uni>), and stem-internal short vowels are retained before vowel-initial suffixes rather than dropped (<code>ажил</code>/<code>ажлын</code> → <uni>Ajil</uni>/<uni>AjilIIn</uni>, <code>мэндэлсэн</code>/<code>мэндлэхдээ</code> → <uni>mandalsan</uni>/<uni>mandalaKdaa</uni>); only stem-final short vowels drop. <code>п, ф, к</code> occur only in loanwords.',
+			'Diphthongs end in <uni>i</uni> (<uni>Ai</uni>, <uni>ai</uni>, <uni>Oi</uni>, <uni>Ui</uni>, <uni>ui</uni>; e.g., <code>байя</code> → <uni>bAiyA</uni>), and <uni>II</uni> marks non-palatalizing back-vowel long /iː/ (<code>ханын</code> → <uni>KAnIIn</uni> vs. <code>ханийн</code> → <uni>KAniin</uni>; <code>багын</code> → <uni>bAgIIn</uni> vs. <code>багийн</code> → <uni>bAgiin</uni>). Silent final vowels are kept so <uni>n</uni> and <uni>g</uni> do not split (<code>хана</code> → <uni>KAnA</uni> vs. <code>хан</code> → <uni>KAn</uni>), and stem-internal short vowels are retained before vowel-initial suffixes rather than dropped (<code>ажил</code>/<code>ажлын</code> → <uni>Ajil</uni>/<uni>AjilIIn</uni>, <code>мэндэлсэн</code>/<code>мэндлэхдээ</code> → <uni>mandalsan</uni>/<uni>mandalaKdaa</uni>); only stem-final short vowels drop before vowel-initial suffixes. <code>п, ф, к</code> occur only in loanwords.',
 		],
 		tables: [
 			{
@@ -868,7 +868,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Persian',
 		dir: 'rtl',
 		notes: [
-			'This transcription covers Iranian Persian, Dari, and Tajik with all 32 letters grouped by sound, keeping <code>غ</code> (<uni>G</uni>) distinct from <code>ق</code> (<uni>G3</uni>; e.g., <code>غذا</code> → <uni>GazA</uni>, <code>قضا</code> → <uni>G3azA</uni>). Short vowels and the ezāfe (<code>-e</code> / <code>-ye</code>) are written out, following conservative vowel forms where varieties differ (e.g., <code>به</code> → <uni>ba</uni>, <code>همه</code> → <uni>hama</uni>, <code>یک</code> → <uni>yak</uni>, <code>میدان</code> → <uni>maydAn</uni>).',
+			'This transcription covers Iranian Persian, Dari, and Tajik with all 32 letters grouped by sound, keeping <code>غ</code> (<uni>G</uni>) distinct from <code>ق</code> (<uni>G3</uni>; e.g., <code>غذا</code> → <uni>GazA</uni>, <code>قضا</code> → <uni>G3azA</uni>). Short vowels and the ezāfe (<code>-e</code> / <code>-ye</code>) are written out, following conservative vowel forms where varieties differ (e.g., <code>به</code> → <uni>ba</uni>, <code>همه</code> → <uni>hama</uni>, <code>یک</code> → <uni>yak</uni>, <code>میدان</code> → <uni>maydAn</uni>). Geminated consonants (tashdīd) are doubled (e.g., <code>حیثیت</code> → <uni>haysiyyat</uni>, <code>معلم</code> → <uni>mOqallem</uni>).',
 			'The eight-vowel table preserves long <code>ē</code> (<uni>e2</uni>; e.g., <code>شیر</code> “lion” → <uni>Se2r</uni>) and <code>ō</code> (<uni>O2</uni>; e.g., <code>روز</code> → <uni>rO2z</uni>). Iranian Persian merges <uni>e2</uni> with <uni>i</uni> and <uni>O2</uni> with <uni>U</uni>; Tajik merges <uni>e</uni> with <uni>i</uni> (<code>и</code>) and <uni>O</uni> with <uni>U</uni> (<code>у</code>), keeping <uni>e2</uni> (<code>е/э</code>) and <uni>O2</uni> (<code>ӯ</code>).',
 		],
 		tables: [
@@ -876,7 +876,7 @@ const SAMPLE_LANGUAGES = [
 				title: 'Consonants',
 				sourceLabel: 'Persian',
 				items: [
-					['ء، ع', 'q'], ['ب', 'b'], ['پ', 'p'], ['ت، ط', 't'], ['ث، س، ص', 's'],
+					['ا، آ، ء، ع', 'q'], ['ب', 'b'], ['پ', 'p'], ['ت، ط', 't'], ['ث، س، ص', 's'],
 					['ج', 'j'], ['چ', 'c'], ['ح، ه', 'h'], ['خ', 'K'], ['د', 'd'],
 					['ذ، ز، ض، ظ', 'z'], ['ر', 'r'], ['ژ', 'Z'], ['ش', 'S'], ['غ', 'G'],
 					['ف', 'f'], ['ق', 'G3'], ['ک', 'k'], ['گ', 'g'], ['ل', 'l'],
@@ -892,26 +892,26 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tamAme qafrAde baSar qAzAd ba dOnyA me2qAyand wa qaz lehAze haysiyat wa hOG3UG3 bA ham barAbarand . hama dArAye qaG3l wa wejdAn me2bASand wa bAyad nesbat ba yakdigar bA rUhe barAdari raftAr kOnand .',
+		sample: 'tamAme qafrAde baSar qAzAd ba dOnyA me2qAyand wa qaz lehAze haysiyyat wa hOG3UG3 bA ham barAbarand . hama dArAye qaG3l wa wejdAn me2bASand wa bAyad nesbat ba yakdigar bA rUhe barAdari raftAr kOnand .',
 		original: 'تمام افراد بشر آزاد به دنیا می‌آیند و از لحاظ حیثیت و حقوق با هم برابرند. همه دارای عقل و وجدان می‌باشند و باید نسبت به یکدیگر با روح برادری رفتار کنند.',
 	},
 	{
 		code: 'pl',
 		name: 'Polish',
 		notes: [
-			'Acute palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>, <code>ń</code> → <uni>n3</uni>), <code>rz</code> is written as <uni>r2</uni>, <code>ó</code> is written as <uni>O2</uni>, and nasal vowels are marked with <uni>4</uni>. A softening <code>i</code> is kept as <uni>i</uni> (e.g., <code>siebie</code> → <uni>siebie</uni>, <code>wolni</code> → <uni>vOlni</uni>).',
+			'Palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>) and <code>ń</code> as <uni>N</uni>, used consistently in place of softening <code>i</code> spellings too—dropping silent <code>i</code> before another vowel (e.g., <code>się</code> → <uni>s1e4</uni>, <code>ludzie</code> → <uni>lUD3e</uni>, <code>sumieniem</code> → <uni>sUmieNem</uni>) and keeping pronounced <code>i</code> (e.g., <code>wolni</code> → <uni>vOlNi</uni>, <code>godności</code> → <uni>gOdnOs1T1i</uni>). Other consonants retain softening <code>i</code> (e.g., <code>siebie</code> → <uni>s1ebie</uni>).',
 		],
 		tables: [
 			{
 				title: 'Consonants',
 				sourceLabel: 'Polish',
 				items: [
-					['b', 'b'], ['c', 'T'], ['ch', 'K'], ['cz', 'c'], ['ć', 'T1'],
-					['d', 'd'], ['dz', 'D'], ['dż', 'j'], ['dź', 'D3'], ['f', 'f'],
+					['b', 'b'], ['c', 'T'], ['ch', 'K'], ['cz', 'c'], ['ć, ci', 'T1'],
+					['d', 'd'], ['dz', 'D'], ['dż', 'j'], ['dź, dzi', 'D3'], ['f', 'f'],
 					['g', 'g'], ['h', 'h'], ['j', 'y'], ['k', 'k'], ['l', 'l'],
-					['ł', 'w'], ['m', 'm'], ['n', 'n'], ['ń', 'n3'], ['p', 'p'],
-					['r', 'r'], ['rz', 'r2'], ['s', 's'], ['sz', 'S'], ['ś', 's1'],
-					['t', 't'], ['w', 'v'], ['z', 'z'], ['ż', 'Z'], ['ź', 'z3'],
+					['ł', 'w'], ['m', 'm'], ['n', 'n'], ['ń, ni', 'N'], ['p', 'p'],
+					['r', 'r'], ['rz', 'r2'], ['s', 's'], ['sz', 'S'], ['ś, si', 's1'],
+					['t', 't'], ['w', 'v'], ['z', 'z'], ['ż', 'Z'], ['ź, zi', 'z3'],
 				],
 			},
 			{
@@ -923,7 +923,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'vSIsTI lUDie rODA4 sie4 vOlni i rO2vni v svOyey gOdnOs1Ti i prAvAK . sA4 ObdAr2eni rOzUmem i sUmieniem i pOvinni pOste4pOvAT1 vObeT siebie v dUKU brAterstvA .',
+		sample: 'vSIsTI lUD3e rODA4 s1e4 vOlNi i rO2vNi v svOyey gOdnOs1T1i i prAvAK . sA4 ObdAr2eNi rOzUmem i sUmieNem i pOvinNi pOste4pOvAT1 vObeT s1ebie v dUKU brAterstvA .',
 		original: 'Wszyscy ludzie rodzą się wolni i równi w swojej godności i prawach. Są obdarzeni rozumem i sumieniem i powinni postępować wobec siebie w duchu braterstwa.',
 	},
 	{
@@ -1025,7 +1025,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'es',
 		name: 'Spanish',
 		notes: [
-			'The letters <code>z</code> and soft <code>c</code> are kept distinct from <code>s</code> and written as <uni>T</uni>. Silent <code>h</code> is omitted, and <code>y</code> is always written as <uni>i</uni>—both as a vowel and as a consonant (e.g., <code>yo</code> → <uni>iO</uni>, <code>mayo</code> → <uni>mA1iO</uni>)—reserving <uni>y</uni> for <code>ll</code> (e.g., <code>calle</code> → <uni>kA1ye</uni>). Stress is marked with <uni>1</uni> on all polysyllabic words (even when not accented in Spanish spelling).',
+			'The letters <code>z</code> and soft <code>c</code> are kept distinct from <code>s</code> and written as <uni>T</uni>, and <code>x</code> is written as <uni>ks</uni> (e.g., <code>examen</code> → <uni>eksA1men</uni>). Silent <code>h</code> is omitted, and <code>y</code> is always written as <uni>i</uni>—both as a vowel and as a consonant (e.g., <code>yo</code> → <uni>iO</uni>, <code>mayo</code> → <uni>mA1iO</uni>)—reserving <uni>y</uni> for <code>ll</code> (e.g., <code>calle</code> → <uni>kA1ye</uni>). Stress is marked with <uni>1</uni> on stressed polysyllabic words (even when unaccented in Spanish spelling, excluding unstressed function words like <code>como</code> → <uni>kOmO</uni>), and on monosyllables written with an acute accent (e.g., <code>sí</code> → <uni>si1</uni>, <code>tú</code> → <uni>tU1</uni>, <code>él</code> → <uni>e1l</uni>).',
 		],
 		tables: [
 			{
@@ -1047,14 +1047,14 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tO1dOs lOs se1res UmA1nOs nA1Ten li1bres e igUA1les en dignidA1d i dere1cOs i , dOtA1dOs kO1mO estA1n de rATO1n i kOnTie1nTiA , de1ben kOmpOrtA1rse frAternAlme1nte lOs U1nOs kOn lOs O1trOs .',
+		sample: 'tO1dOs lOs se1res UmA1nOs nA1Ten li1bres e igUA1les en dignidA1d i dere1cOs i , dOtA1dOs kOmO estA1n de rATO1n i kOnTie1nTiA , de1ben kOmpOrtA1rse frAternAlme1nte lOs U1nOs kOn lOs O1trOs .',
 		original: 'Todos los seres humanos nacen libres e iguales en dignidad y derechos y, dotados como están de razón y conciencia, deben comportarse fraternalmente los unos con los otros.',
 	},
 	{
 		code: 'sw',
 		name: 'Swahili',
 		notes: [
-			'Prenasalized consonants (e.g., <code>mb</code>, <code>nd</code>, <code>ng</code>) are written as a nasal followed by a consonant.',
+			'Prenasalized consonants use the homorganic nasal (e.g., <code>njia</code> → <uni>NjiA</uni>, <code>ngoma</code> → <uni>xgOmA</uni>, distinct from <code>ngʼ</code> → <uni>x</uni>).',
 		],
 		tables: [
 			{
@@ -1066,6 +1066,13 @@ const SAMPLE_LANGUAGES = [
 					['kh', 'K'], ['l', 'l'], ['m', 'm'], ['n', 'n'], ['ngʼ', 'x'],
 					['ny', 'N'], ['p', 'p'], ['r', 'r'], ['s', 's'], ['sh', 'S'],
 					['t', 't'], ['th', 'T'], ['v', 'v'], ['w', 'w'], ['y', 'y'], ['z', 'z'],
+				],
+			},
+			{
+				title: 'Prenasalized consonants',
+				sourceLabel: 'Swahili',
+				items: [
+					['mb', 'mb'], ['mv', 'mv'], ['nd', 'nd'], ['nz', 'nz'], ['nj', 'Nj'], ['ng', 'xg'],
 				],
 			},
 			{
@@ -1083,8 +1090,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'sv',
 		name: 'Swedish',
 		notes: [
-			'The sje-sound (/ɧ/, spelled <code>sj</code>, <code>skj</code>, <code>stj</code>, and soft <code>sk</code>) is written as <uni>S</uni> (e.g., <code>sju</code> → <uni>SI</uni>, <code>sked</code> → <uni>Sed</uni>), while the tje-sound (/ɕ/, spelled <code>tj</code>, <code>kj</code>, and soft <code>k</code>) is written as <uni>c</uni> (e.g., <code>kjol</code> → <uni>cUl</uni>, <code>köpa</code> → <uni>copA</uni>). To preserve an older and dialectal distinction, <code>dj</code>, <code>gj</code>, and soft <code>g</code> are written as <uni>j</uni> (e.g., <code>djur</code> → <uni>jIr</uni>, <code>ge</code> → <uni>je</uni>), whereas <code>j</code>, <code>hj</code>, and <code>lj</code> are written as <uni>y</uni> (e.g., <code>hjälp</code> → <uni>yalp</uni>, <code>ljus</code> → <uni>yIs</uni>). The letter <code>x</code> is written as <uni>ks</uni>, <code>ck</code> as <uni>kk</uni>, and <code>gn</code> as <uni>xn</uni> when pronounced /ŋn/, while retroflex clusters (<code>rd</code>, <code>rl</code>, <code>rn</code>, <code>rs</code>, <code>rt</code>) are kept as <uni>r</uni> plus the following consonant.',
-			'Because stressed-syllable vowel and consonant length are complementary in Swedish, vowel length is left unmarked and geminated consonants are doubled instead—even where standard Swedish does not double them, such as final <code>m</code>, final <code>n</code>, and <code>och</code> (e.g., <code>hem</code> → <uni>hemm</uni>, <code>men</code> → <uni>menn</uni>, <code>och</code> → <uni>Okk</uni>, <code>de</code> → <uni>dOmm</uni>). Pitch accent is left unmarked. Because closed <code>o</code> (/uː, ʊ/) is written as <uni>U</uni> and <code>y</code> (/yː, ʏ/) as <uni>u</uni>, central rounded <code>u</code> (/ʉː, ɵ/) is written as <uni>I</uni> (e.g., <code>hus</code> → <uni>hIs</uni>).',
+			'The sje-sound (/ɧ/, spelled <code>sj</code>, <code>skj</code>, <code>stj</code>, and soft <code>sk</code>) is written as <uni>S</uni> (e.g., <code>sju</code> → <uni>SI</uni>, <code>sked</code> → <uni>Sed</uni>), while the tje-sound (/ɕ/, spelled <code>tj</code>, <code>kj</code>, and soft <code>k</code>) is written as <uni>c</uni> (e.g., <code>kjol</code> → <uni>cUl</uni>, <code>köpa</code> → <uni>co3pA</uni>). To preserve an older and dialectal distinction, <code>dj</code>, <code>gj</code>, and soft <code>g</code> are written as <uni>j</uni> (e.g., <code>djur</code> → <uni>jIr</uni>, <code>ge</code> → <uni>je</uni>), whereas <code>j</code>, <code>hj</code>, and <code>lj</code> are written as <uni>y</uni> (e.g., <code>hjälp</code> → <uni>yalp</uni>, <code>ljus</code> → <uni>yIs</uni>). The letter <code>x</code> is written as <uni>ks</uni>, <code>ck</code> as <uni>kk</uni>, and <code>gn</code> as <uni>xn</uni> when pronounced /ŋn/, while retroflex clusters (<code>rd</code>, <code>rl</code>, <code>rn</code>, <code>rs</code>, <code>rt</code>) are kept as <uni>r</uni> plus the following consonant.',
+			'Because stressed-syllable vowel and consonant length are complementary in Swedish, vowel length is left unmarked and geminated consonants are doubled instead—even where standard Swedish does not double them, such as final <code>m</code>, final <code>n</code>, and <code>och</code> (e.g., <code>hem</code> → <uni>hemm</uni>, <code>men</code> → <uni>menn</uni>, <code>och</code> → <uni>Okk</uni>, <code>de</code> → <uni>dOmm</uni>). On polysyllabic words, the stressed vowel is marked with <uni>1</uni> for accent 1 (acute) or <uni>3</uni> for accent 2 (grave) (e.g., <code>anden</code> “the duck” → <uni>A1nden</uni> vs. “the spirit” → <uni>A3nden</uni>, <code>banan</code> “the track” → <uni>bA1nAn</uni> vs. “banana” → <uni>bAnA1n</uni>).',
 		],
 		tables: [
 			{
@@ -1099,23 +1106,24 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 			{
-				title: 'Vowels',
+				title: 'Vowels & pitch accent',
 				sourceLabel: 'Swedish / IPA',
 				items: [
 					['a\n/ɑː, a/', 'A'], ['e\n/eː, ɛ/', 'e'], ['i\n/iː, ɪ/', 'i'],
 					['o\n/uː, ʊ/', 'U'], ['u\n/ʉː, ɵ/', 'I'], ['y\n/yː, ʏ/', 'u'],
 					['å, o\n/oː, ɔ/', 'O'], ['ä\n/ɛː, ɛ/', 'a'], ['ö\n/øː, œ/', 'o'],
+					['accent 1', '1', true], ['accent 2', '3', true],
 				],
 			},
 		],
-		sample: 'AllA manniSUr ar foddA friA Okk likA i varde Okk rattigheter . dOmm ar ItrIstAde med fornIft Okk sAmvete Okk bor hAndlA jentemUt vArAndrA i en AndA Av brUderskAp .',
+		sample: 'A3llA ma3nniSUr ar fo3ddA fri3A Okk li3kA i va3rde Okk ra3ttigheter . dOmm ar I3trIstAde med fornI1ft Okk sA3mmvete Okk bor hA3ndlA jentemU1t vArA3ndrA i en A3ndA Av brU3derskAp .',
 		original: 'Alla människor är födda fria och lika i värde och rättigheter. De är utrustade med förnuft och samvete och bör handla gentemot varandra i en anda av broderskap.',
 	},
 	{
 		code: 'tl',
 		name: 'Tagalog',
 		notes: [
-			'Every pronounced glottal stop is written as <uni>q</uni>—word-initially (<code>ang</code> → <uni>qAx</uni>), between vowels (<code>tao</code> → <uni>tAqO</uni>), after a consonant (<code>mag-aral</code> → <uni>mAgqArAl</uni>), and word-finally (<code>malayà</code> → <uni>mAlAyAq</uni>, kept even when dropped in connected speech). Penultimate stress is unmarked; final (and any rare antepenultimate) stress takes <uni>1</uni> (<code>buháy</code> → <uni>bUhA1y</uni>, <code>budhî</code> → <uni>bUdhi1q</uni>). The words <code>ng</code> and <code>mga</code> are written <uni>nAx</uni> and <uni>mAxA1</uni>, and contraction apostrophes use an unspaced <uni>,</uni> (<code>isa\'t</code> → <uni>qisA1,t</uni>).',
+			'Every pronounced glottal stop is written as <uni>q</uni>—word-initially (<code>ang</code> → <uni>qAx</uni>), between vowels (<code>tao</code> → <uni>tA1qO</uni>), after a consonant (<code>mag-aral</code> → <uni>mAgqA1rAl</uni>), and word-finally (<code>malayà</code> → <uni>mAlA1yAq</uni>, kept even when dropped in connected speech). Primary stress takes <uni>1</uni> on all polysyllabic words (<code>búhay</code> → <uni>bU1hAy</uni> vs. <code>buháy</code> → <uni>bUhA1y</uni>, <code>budhî</code> → <uni>bUdhi1q</uni>). The words <code>ng</code> and <code>mga</code> are written <uni>nAx</uni> and <uni>mAxA1</uni>, and contraction apostrophes use an unspaced <uni>,</uni> (<code>isa\'t</code> → <uni>qisA1,t</uni>).',
 		],
 		tables: [
 			{
@@ -1136,15 +1144,14 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'qAx lAhA1t nAx tAqO,y qisinilAx nA mAlAyAq qAt pAntA1y-pAntA1y sA kArAxAlAn qAt mAxA1 kArApAtA1n . silA1,y pinAgkAlOqObA1n nAx kAtwirAn qAt bUdhi1q qAt dApAt mAgpAlAgAyAn qAx qisA1,t qisA1 sA diwAq nAx pAgkAkApAtirAn .',
+		sample: 'qAx lAhA1t nAx tA1qO,y qisini1lAx nA mAlA1yAq qAt pAntA1y-pAntA1y sA kArAxA1lAn qAt mAxA1 kArApAtA1n . silA1,y pinAgkAlOqObA1n nAx kAtwi1rAn qAt bUdhi1q qAt dA1pAt mAgpAlAgA1yAn qAx qisA1,t qisA1 sA di1wAq nAx pAgkAkApAti1rAn .',
 		original: "Ang lahat ng tao'y isinilang na malaya at pantay-pantay sa karangalan at mga karapatan. Sila'y pinagkalooban ng katwiran at budhi at dapat magpalagayan ang isa't isa sa diwa ng pagkakapatiran.",
 	},
 	{
 		code: 'ta',
 		name: 'Tamil',
 		notes: [
-			'In this phonemic mapping, native stops are always written as unvoiced (<code>க</code> → <uni>k</uni>, <code>ச</code> → <uni>c</uni>, <code>ட</code> → <uni>t1</uni>, <code>த</code> → <uni>T</uni>, <code>ப</code> → <uni>p</uni>, <code>ற</code> → <uni>t</uni>), even when voiced or lenited between vowels or after nasals. All retroflex consonants are marked with <uni>1</uni> (<code>ட</code> → <uni>t1</uni>, <code>ண</code> → <uni>n1</uni>, <code>ழ</code> → <uni>r1</uni>, <code>ள</code> → <uni>l1</uni>, <code>ஷ</code> → <uni>s1</uni>), while dental <code>த</code> is written as <uni>T</uni> and alveolar <code>ற</code> as <uni>t</uni>. Grantha loan consonants are listed separately.',
-			'Long vowels are marked with <uni>2</uni>. Modern Tamil merges dental <code>ந</code> and alveolar <code>ன</code> as <uni>n</uni>, and the diphthongs <code>ஐ</code> and <code>ஔ</code> are written as <uni>Ay</uni> and <uni>Aw</uni>.',
+			'In this phonemic mapping, native stops are always written as unvoiced even when voiced or lenited between vowels or after nasals. All retroflex consonants are marked with <uni>1</uni>. Long vowels are marked with <uni>2</uni>.',
 		],
 		tables: [
 			{
@@ -1183,7 +1190,7 @@ const SAMPLE_LANGUAGES = [
 		notes: [
 			'Thai’s three-way stop series is represented using voiced/unvoiced pairs and fricatives: aspirated /pʰ, tʰ, kʰ/ are written as <uni>p</uni>, <uni>T</uni>, and <uni>k</uni>; tenuis /p, t, k/ as <uni>b</uni>, <uni>D</uni>, and <uni>g</uni>; and voiced /b, d/ as <uni>v</uni> and <uni>z</uni>. The letter <code>ญ</code> is written as <uni>N</uni> rather than merging with <code>ย</code> (<uni>y</uni>), preserving its regional /ɲ/ and keeping coda <code>ญ</code> (/n/) distinct from coda <code>ย</code> (/j/). Every vowel-initial syllable begins with <uni>q</uni> (<code>อ</code>).',
 			'Syllable-final consonants keep their original Thai letter rather than the neutralized sound, and are pronounced /k/ (<uni>g</uni>, <uni>k</uni>), /t/ (<uni>j</uni>, <uni>c</uni>, <uni>s</uni>, <uni>z</uni>, <uni>D</uni>, <uni>T</uni>), /p/ (<uni>v</uni>, <uni>b</uni>, <uni>p</uni>, <uni>f</uni>), or /n/ (<uni>n</uni>, <uni>N</uni>, <uni>r</uni>, <uni>l</uni>), alongside <uni>m</uni>, <uni>x</uni>, <uni>y</uni>, and <uni>w</uni>—for example, <code>เลข</code> → <uni>lee4k</uni>, <code>รถ</code> → <uni>rO1T</uni>, <code>สิบ</code> → <uni>si3v</uni>, <code>เชิญ</code> → <uni>cEEN</uni> (vs. <code>เชย</code> → <uni>cEEy</uni>), and <code>อาหาร</code> → <uni>qAAhAA2r</uni>. Only the pronounced final consonant is written, omitting karan (<code>อ์</code>), silent trailing <code>อิ</code>/<code>อุ</code>, and silent <code>ร</code> (e.g., <code>สัตว์</code> → <uni>sA3D</uni>, <code>ชาติ</code> → <uni>cAA4D</uni>, <code>บัตร</code> → <uni>vA3D</uni>). A single consonant that serves as both coda and following onset is doubled (e.g., <code>วิทยุ</code> → <uni>wi1TTA1yU1</uni>), and bare <code>รร</code> pronounced /an/ ends with <uni>r</uni> (e.g., <code>บรรทัด</code> → <uni>vArTA1z</uni>; contrast <code>กรรม</code> → <uni>gAm</uni>). Inside a word, insert an unspaced <uni>,</uni> before a syllable beginning with a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>วิเคราะห์</code> → <uni>wi1,kro1</uni>, vs. <code>ภาครัฐ</code> → <uni>pAA4krA1T</uni>).',
-			'Long vowels are doubled, with the tone mark placed on the second vowel. The mid tone is left unmarked, while <uni>1</uni>, <uni>2</uni>, <uni>3</uni>, and <uni>4</uni> mark the high, rising, low, and falling tones. In the table, Thai vowels are shown with <code>อ</code> as a placeholder consonant, and Thai’s unwritten short /o/ is always spelled out as <uni>O</uni> (e.g., <code>คน</code> → <uni>kOn</uni>).',
+			'Long vowels are doubled, with the tone mark placed on the second vowel.',
 		],
 		tables: [
 			{
@@ -1257,7 +1264,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Turkish',
 		notes: [
 			'Turkish’s eight vowels map neatly onto Uniscript’s four front/back vowel pairs, so <code>e</code> is written as <uni>a</uni> (the front counterpart of <uni>A</uni>).',
-			'Long <code>a</code>, <code>i</code>, and <code>u</code> may optionally be marked with <uni>2</uni> (e.g., <code>tarih</code> → <uni>tA2rih</uni>, <code>resmî</code> → <uni>rasmi2</uni>, <code>suret</code> → <uni>sU2rat</uni>). When <code>g</code>, <code>k</code>, or <code>l</code> is palatalized in a back-vowel environment, it is marked with a dot diacritic; for example, <code>rüzgâr</code> → <uni>ruzg3Ar</uni>, <code>kâr</code> → <uni>k1Ar</uni>, and <code>rol</code> → <uni>rOl3</uni>.',
+			'Long <code>a</code>, <code>i</code>, and <code>u</code> may optionally be marked with <uni>2</uni> (e.g., <code>târih</code> → <uni>tA2rih</uni>, <code>resmî</code> → <uni>rasmi2</uni>, <code>sûret</code> → <uni>sU2rat</uni>). When <code>g</code>, <code>k</code>, or <code>l</code> is palatalized in a back-vowel environment, it is marked with a dot diacritic; for example, <code>rüzgâr</code> → <uni>ruzg3Ar</uni>, <code>kâr</code> → <uni>k1Ar</uni>, and <code>rol</code> → <uni>rOl3</uni>.',
 		],
 		tables: [
 			{
