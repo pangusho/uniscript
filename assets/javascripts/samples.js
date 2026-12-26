@@ -1371,8 +1371,9 @@ const SAMPLE_LANGUAGES = [
 		code: 'yo',
 		name: 'Yoruba',
 		notes: [
-			'<code>p</code> is written as <uni>pk</uni> so <uni>pk</uni> and <uni>gb</uni> are 180° rotations of each other (e.g., <code>púpọ̀</code> → <uni>pkU1pko3</uni>, <code>gbogbo</code> → <uni>gbOgbO</uni>). Both <code>l</code> and onset <code>n</code> are written as <uni>l</uni>, read [n] before a nasal vowel and [l] before an oral vowel (e.g., <code>nílé</code> → <uni>li14le1</uni> vs. <code>lóko</code> → <uni>lO1kO</uni>). Syllabic nasals are always written as <uni>x</uni> (whether spelled <code>n</code> or <code>m</code>) and carry tone directly (e.g., <code>ńlá</code> → <uni>x1lA1</uni>, <code>ǹkan</code> → <uni>x3kA4</uni>, <code>bọ́m̀bù</code> → <uni>bo1x3bU3</uni>).',
-			'Nasal vowels take <uni>4</uni> (including after <uni>l</uni>, e.g., <code>ni</code> → <uni>li4</uni>, <code>ná</code> → <uni>lA14</uni>; vowels after <uni>m</uni> stay unmarked, e.g., <code>ọmọ</code> → <uni>omo</uni>). On a low nasal vowel, the nasal macron moves to the top as <uni>2</uni> above low tone <uni>3</uni>, giving <uni>23</uni> (e.g., <code>ẹ̀bùn</code> → <uni>a3bU23</uni>, <code>ènìyàn</code> → <uni>e3li23yA23</uni>). Long vowels are doubled so each mora carries its own tone and nasality, with no hyphen needed for long nasal vowels (e.g., <code>máa</code> → <uni>mA1A</uni>, <code>márùn-ún</code> → <uni>mA1rU23U14</uni>, <code>náà</code> → <uni>lA14A23</uni>).',
+			'<code>p</code> is written as <uni>pk</uni> so <uni>pk</uni> and <uni>gb</uni> are 180° rotations of each other (e.g., <code>púpọ̀</code> → <uni>pkU1pkO3</uni>, <code>gbogbo</code> → <uni>gbogbo</uni>). Both <code>l</code> and onset <code>n</code> are written as <uni>l</uni>, read [n] before a nasal vowel and [l] before an oral vowel (e.g., <code>nílé</code> → <uni>li14le1</uni> vs. <code>lóko</code> → <uni>lo1ko</uni>). Syllabic nasals are always written as <uni>x</uni> (whether spelled <code>n</code> or <code>m</code>) and carry tone directly (e.g., <code>ńlá</code> → <uni>x1lA1</uni>, <code>ǹkan</code> → <uni>x3kA4</uni>, <code>bọ́m̀bù</code> → <uni>bO1x3bU3</uni>).',
+			'Mid vowels follow ATR harmony using 180° rotation pairs: +ATR <code>e</code>/<code>o</code> take front signs (<uni>e</uni>/<uni>o</uni>) and −ATR <code>ẹ</code>/<code>ọ</code> take back signs (<uni>E</uni>/<uni>O</uni>), alongside −ATR <code>a</code> (<uni>A</uni>) and unpaired high <code>i</code>/<code>u</code> (<uni>i</uni>/<uni>U</uni>; e.g., <code>ẹ̀tọ́</code> → <uni>E3tO1</uni> vs. <code>gbogbo</code> → <uni>gbogbo</uni>).',
+			'Nasal vowels take <uni>4</uni> (including after <uni>l</uni>, e.g., <code>ni</code> → <uni>li4</uni>, <code>ná</code> → <uni>lA14</uni>; vowels after <uni>m</uni> stay unmarked, e.g., <code>ọmọ</code> → <uni>OmO</uni>). On a low nasal vowel, the nasal macron moves to the top as <uni>2</uni> above low tone <uni>3</uni>, giving <uni>23</uni> (e.g., <code>ẹ̀bùn</code> → <uni>E3bU23</uni>, <code>ènìyàn</code> → <uni>e3li23yA23</uni>). Long vowels are doubled so each mora carries its own tone and nasality, with no hyphen needed for long nasal vowels (e.g., <code>máa</code> → <uni>mA1A</uni>, <code>márùn-ún</code> → <uni>mA1rU23U14</uni>, <code>náà</code> → <uni>lA14A23</uni>).',
 		],
 		tables: [
 			{
@@ -1390,8 +1391,8 @@ const SAMPLE_LANGUAGES = [
 				title: 'Vowels',
 				sourceLabel: 'Yoruba',
 				items: [
-					['a', 'A'], ['e', 'e'], ['ẹ', 'a'], ['i', 'i'],
-					['o', 'O'], ['ọ', 'o'], ['u', 'U'],
+					['a', 'A'], ['e', 'e'], ['ẹ', 'E'], ['i', 'i'],
+					['o', 'o'], ['ọ', 'O'], ['u', 'U'],
 				],
 			},
 			{
@@ -1403,7 +1404,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'gbOgbO e3li23yA23 li4 A bi1 li14 O3mi3li4rA , iyi3 A3ti a3to1 ko3o3kA4 si3 do1gbA . wo14 li14 a3bU23 ti lA3A1kA3ye3 A3ti ti a3ri1-okA23 , O1 si3 ya ki1 wo4 O1 mA1A hU3wA3 si1 ArA wo4 ga1ga1 bi1 omo i3yA1 .',
+		sample: 'gbogbo e3li23yA23 li4 A bi1 li14 o3mi3li4rA , iyi3 A3ti E3tO1 kO3O3kA4 si3 dO1gbA . wO14 li14 E3bU23 ti lA3A1kA3ye3 A3ti ti E3ri1-OkA23 , o1 si3 yE ki1 wO4 o1 mA1A hU3wA3 si1 ArA wO4 gE1gE1 bi1 OmO i3yA1 .',
 		original: 'Gbogbo ènìyàn ni a bí ní òmìnira; iyì àti ẹ̀tọ́ kọ̀ọ̀kan sì dọ́gba. Wọ́n ní ẹ̀bùn ti làákàyè àti ti ẹ̀rí-ọkàn, ó sì yẹ kí wọn ó máa hùwà sí ara wọn gẹ́gẹ́ bí ọmọ ìyá.',
 	},
 ];
