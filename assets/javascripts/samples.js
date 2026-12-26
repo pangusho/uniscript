@@ -245,7 +245,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Dutch',
 		notes: [
 			'Long vowels take <uni>2</uni> even in open syllables, so doubled consonants simplify to single letters (<code>bellen</code> → <uni>belEn</uni>, <code>maken</code> → <uni>mA2kEn</uni>); <uni>U</uni> and <uni>o</uni> stay bare since they have no short counterparts. Unstressed /ə/ is written as <uni>E</uni>, including in <code>-lijk</code>, <code>-ig</code>, and indefinite <code>een</code> (<code>natuurlijk</code> → <uni>nAtu2rlEk</uni>, <code>een</code> → <uni>En</uni> vs. <code>één</code> → <uni>e2n</uni>). Long-vowel plus glide sequences use <uni>y</uni> and <uni>w</uni> (<code>aai/ooi/oei</code> → <uni>A2y</uni>/<uni>O2y</uni>/<uni>Uy</uni>, <code>eeuw/ieuw/uw</code> → <uni>e2w</uni>/<uni>i2w</uni>/<uni>u2w</uni>; e.g., <code>mooi</code> → <uni>mO2y</uni>, <code>nieuw</code> → <uni>ni2w</uni>).',
-			'Word-final <code>s</code> and <code>f</code> are written as <uni>z</uni> and <uni>v</uni> when they alternate with voiced consonants (<code>huis</code> → <uni>hoyz</uni>, cf. <code>huizen</code>; <code>brief</code> → <uni>bri2v</uni>, cf. <code>brieven</code>), alongside underlying <code>b</code> and <code>d</code>. Separable verb prefixes are written with a space (<code>opbellen</code> → <uni>Op belEn</uni>, <code>opgebeld</code> → <uni>Op GEbeld</uni>). Most Dutch diaereses and accents become unnecessary (<code>zeeën</code> → <uni>ze2En</uni>, <code>naïef</code> → <uni>nAi2v</uni>). Contraction apostrophes use an unspaced <uni>,</uni> (<code>\'t</code> → <uni>,t</uni>, <code>zo\'n</code> → <uni>zO2,n</uni>).',
+			'Word-final <code>s</code> and <code>f</code> are written as <uni>z</uni> and <uni>v</uni> when they alternate with voiced consonants (<code>huis</code> → <uni>hoyz</uni>, cf. <code>huizen</code>; <code>brief</code> → <uni>bri2v</uni>, cf. <code>brieven</code>), alongside underlying <code>b</code> and <code>d</code>. Separable verb prefixes are written with a space to distinguish homographs (e.g., <code>vóórkomen</code> “occur” → <uni>vO2r kO2mEn</uni> vs. <code>voorkómen</code> “prevent” → <uni>vO2rkO2mEn</uni>). Most Dutch diaereses and accents become unnecessary (<code>zeeën</code> → <uni>ze2En</uni>, <code>naïef</code> → <uni>nAi2v</uni>). Contraction apostrophes use an unspaced <uni>,</uni> (<code>\'t</code> → <uni>,t</uni>, <code>zo\'n</code> → <uni>zO2,n</uni>).',
 		],
 		tables: [
 			{
@@ -779,8 +779,9 @@ const SAMPLE_LANGUAGES = [
 		code: 'mn',
 		name: 'Mongolian',
 		notes: [
-			'This mapping adapts Cyrillic to Mongolian’s vowel harmony and stem structure rather than Russian-derived conventions, removing <code>ъ</code>, <code>ь</code>, and the iotated letters. Iotated letters split into <uni>y</uni> + vowel by harmony (<code>я</code> → <uni>yA</uni>, <code>ё</code> → <uni>yO</uni>, <code>е</code> → <uni>ya</uni>/<uni>yo</uni>, <code>ю</code> → <uni>yU</uni>/<uni>yu</uni>; e.g., <code>бие</code> → <uni>biya</uni>, <code>ес</code> → <uni>yos</uni>, <code>оюун</code> → <uni>OyUUn</uni>, <code>юүлэх</code> → <uni>yuulaK</uni>), omitting dummy <code>ъ</code> and separator <code>ь</code> (<code>авъя</code> → <uni>AvyA</uni>, <code>хэлье</code> → <uni>Kalya</uni>). Palatalizing <code>ь</code> merges into <uni>i</uni> so stems stay invariant (<code>морь</code>/<code>морин</code> → <uni>mOri</uni>/<uni>mOrin</uni>, <code>харь</code>/<code>харья</code> → <uni>KAri</uni>/<uni>KAriyA</uni> vs. <code>хар</code>/<code>харъя</code> → <uni>KAr</uni>/<uni>KAryA</uni>; <uni>i</uni> + <uni>iin</uni> contracts to <uni>iin</uni>).',
-			'Diphthongs end in <uni>i</uni> (<uni>Ai</uni>, <uni>ai</uni>, <uni>Oi</uni>, <uni>Ui</uni>, <uni>ui</uni>; e.g., <code>байя</code> → <uni>bAiyA</uni>), and <uni>II</uni> marks non-palatalizing back-vowel long /iː/ (<code>ханын</code> → <uni>KAnIIn</uni> vs. <code>ханийн</code> → <uni>KAniin</uni>; <code>багын</code> → <uni>bAgIIn</uni> vs. <code>багийн</code> → <uni>bAgiin</uni>). Silent final vowels are kept so <uni>n</uni> and <uni>g</uni> do not split (<code>хана</code> → <uni>KAnA</uni> vs. <code>хан</code> → <uni>KAn</uni>), and stem-internal short vowels are retained before vowel-initial suffixes rather than dropped (<code>ажил</code>/<code>ажлын</code> → <uni>Ajil</uni>/<uni>AjilIIn</uni>, <code>мэндэлсэн</code>/<code>мэндлэхдээ</code> → <uni>mandalsan</uni>/<uni>mandalaKdaa</uni>); only stem-final short vowels drop before vowel-initial suffixes. <code>п, ф, к</code> occur only in loanwords.',
+			'This mapping adapts Cyrillic to Mongolian’s vowel harmony and stem structure rather than Russian-derived conventions, removing <code>ъ</code>, <code>ь</code>, and the iotated letters. Iotated letters split into <uni>y</uni> + vowel by harmony (<code>я</code> → <uni>yA</uni>, <code>ё</code> → <uni>yO</uni>, <code>е</code> → <uni>ya</uni>/<uni>yo</uni>, <code>ю</code> → <uni>yU</uni>/<uni>yu</uni>; e.g., <code>бие</code> → <uni>biya</uni>, <code>ес</code> → <uni>yos</uni>, <code>оюун</code> → <uni>OyUUn</uni>, <code>юүлэх</code> → <uni>yuulaK</uni>). Dummy separators <code>ъ</code> and <code>ь</code> are omitted, while palatalizing <code>ь</code> merges into <uni>i</uni> so stems stay invariant (e.g., <code>хар</code>/<code>харна</code>/<code>харъя</code> “look” → <uni>KAr</uni>/<uni>KArnA</uni>/<uni>KAryA</uni>, <code>хэл</code>/<code>хэлнэ</code>/<code>хэлье</code> “say” → <uni>Kal</uni>/<uni>Kalna</uni>/<uni>Kalya</uni>, <code>харь</code>/<code>харина</code>/<code>харья</code> “return” → <uni>KAri</uni>/<uni>KArinA</uni>/<uni>KAriyA</uni>).',
+			'Silent final vowels are kept so <uni>n</uni> and <uni>g</uni> do not need separate letters: a trailing vowel marks word-final <uni>n</uni> as [n] rather than [ŋ] and <uni>g</uni> as [ɢ] rather than [ɡ]. Likewise, <uni>II</uni> marks non-palatalizing back-vowel long /iː/ (keeping [n] and [ɢ] after a dropped final vowel) in contrast to palatalizing <uni>ii</uni>—compare bare and genitive forms: <code>хана</code>/<code>ханын</code> “wall” → <uni>KAnA</uni>/<uni>KAnIIn</uni>, <code>хан</code>/<code>ханы</code> “khan” → <uni>KAn</uni>/<uni>KAnII</uni>, <code>хань</code>/<code>ханийн</code> “spouse” → <uni>KAni</uni>/<uni>KAniin</uni>; and <code>бага</code>/<code>багын</code> “small” → <uni>bAgA</uni>/<uni>bAgIIn</uni>, <code>баг</code>/<code>багийн</code> “team” → <uni>bAg</uni>/<uni>bAgiin</uni>.',
+			'Short vowels inside a stem stay written even where Cyrillic drops them (<code>ажил</code>/<code>ажлын</code> → <uni>Ajil</uni>/<uni>AjilIIn</uni>, <code>мэндэлсэн</code>/<code>мэндлэхдээ</code> → <uni>mandalsan</uni>/<uni>mandalaKdaa</uni>). Diphthongs end in <uni>i</uni> (<uni>Ai</uni>, <uni>ai</uni>, <uni>Oi</uni>, <uni>Ui</uni>, <uni>ui</uni>; e.g., <code>байя</code> → <uni>bAiyA</uni>), and <code>п, ф, к</code> occur only in loanwords.',
 		],
 		tables: [
 			{
@@ -811,17 +812,17 @@ const SAMPLE_LANGUAGES = [
 		code: 'nah',
 		name: 'Nahuatl',
 		notes: [
-			'Geminate <code>ll</code> is doubled where distinct (e.g., <code>cualli</code> → <uni>kwAlli</uni> vs. <code>kuali</code> → <uni>kwAli</uni>). Long vowels take <uni>2</uni> even when omitted in practical spelling (e.g., <code>cē</code> → <uni>se2</uni>, <code>tlācatl</code> → <uni>T1A2kAT1</uni>), staying unmarked where shortened before a saltillo (e.g., <code>-lojkej</code> → <uni>-lOqkeq</uni>).',
+			'The table follows modern SEP spelling (matching the Eastern Huasteca sample below), with macrons added to show vowel length. Geminate consonants are doubled even when written single in practical spelling, reflecting classical and conservative pronunciation (e.g., <code>kuali</code> → <uni>kwAlli</uni>, <code>nikita</code> → <uni>nikittA</uni>). Long vowels take <uni>2</uni> even when omitted in practical spelling (e.g., <code>sē</code> → <uni>se2</uni>, <code>tlākatl</code> → <uni>T1A2kAT1</uni>), staying unmarked where shortened before a saltillo (e.g., <code>-lojkej</code> → <uni>-lOqkeq</uni>).',
 		],
 		tables: [
 			{
 				title: 'Consonants',
 				sourceLabel: 'Nahuatl / IPA',
 				items: [
-					['c, k, qu\n/k/', 'k'], ['c, s, z\n/s/', 's'], ['ch\n/tʃ/', 'c'], ['cu, ku, kw\n/kʷ/', 'kw'],
-					['h, j\n/ʔ, h/', 'q'], ['hu, u, w\n/w/', 'w'], ['l\n/l/', 'l'], ['m\n/m/', 'm'],
-					['n\n/n/', 'n'], ['p\n/p/', 'p'], ['t\n/t/', 't'], ['tl\n/tɬ/', 'T1'],
-					['ts, tz\n/ts/', 'T'], ['x\n/ʃ/', 'S'], ['y\n/j/', 'y'],
+					['ch\n/tʃ/', 'c'], ['j\n/h/', 'q'], ['k\n/k/', 'k'], ['ku\n/kʷ/', 'kw'],
+					['l\n/l/', 'l'], ['m\n/m/', 'm'], ['n\n/n/', 'n'], ['p\n/p/', 'p'],
+					['s\n/s/', 's'], ['t\n/t/', 't'], ['tl\n/tɬ/', 'T1'], ['ts\n/ts/', 'T'],
+					['u\n/w/', 'w'], ['x\n/ʃ/', 'S'], ['y\n/j/', 'y'],
 				],
 			},
 			{
@@ -833,7 +834,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'nOci T1A2kAmeq wA2n siwA2meq kipiAq mA2nOq kwAli T1A2kAtiseq , nOci sAn se2 tOT1AtecpO2wiltilis wA2n tiT1AtepAnitAlOqkeq , yekA mOneki kwAli mA2 timOwi2kAkAq , mA2 timOikne2likAq , mA2 timOT1AsOqT1AkAq wA2n mA2 timOT1epAnitAkAq .',
+		sample: 'nOci T1A2kAmeq wA2n siwA2meq kipiAq mA2nOq kwAlli T1A2kAtiseq , nOci sAn se2 tOT1AtecpO2wiltilis wA2n tiT1AtepAnittAlOqkeq , yekA mOneki kwAlli mA2 timOwi2kAkAq , mA2 timOikne2likAq , mA2 timOT1AsOqT1AkAq wA2n mA2 timOT1epAnittAkAq .',
 		original: 'Nochi tlakamej uan siuamej kipiaj manoj kuali tlakatisej, nochi san se totlatechpouiltilis uan titlatepanitalojkej, yeka moneki kuali ma timouikakaj, ma timoiknelikaj, ma timotlasojtlakaj uan ma timotlepanitakaj.',
 	},
 	{
@@ -904,7 +905,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'pl',
 		name: 'Polish',
 		notes: [
-			'Palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>) and <code>ń</code> as <uni>N</uni>, used consistently in place of softening <code>i</code> spellings too—dropping silent <code>i</code> before another vowel (e.g., <code>się</code> → <uni>s1e4</uni>, <code>ludzie</code> → <uni>lUD3e</uni>, <code>sumieniem</code> → <uni>sUmieNem</uni>) and keeping pronounced <code>i</code> (e.g., <code>wolni</code> → <uni>vOlNi</uni>, <code>godności</code> → <uni>gOdnOs1T1i</uni>). Other consonants retain softening <code>i</code> (e.g., <code>siebie</code> → <uni>s1ebie</uni>).',
+			'Palatal consonants are marked with a dot (<code>ś</code> → <uni>s1</uni>, <code>ć</code> → <uni>T1</uni>, <code>ź</code> → <uni>z3</uni>, <code>dź</code> → <uni>D3</uni>) and <code>ń</code> as <uni>N</uni>, used consistently in place of softening <code>i</code> spellings too—dropping silent <code>i</code> before another vowel (e.g., <code>siostra</code> → <uni>s1OstrA</uni>, <code>dzień</code> → <uni>D3eN</uni>) and keeping syllabic <code>i</code> (e.g., <code>cisza</code> → <uni>T1iSA</uni>, <code>zima</code> → <uni>z3imA</uni>). Elsewhere, non-syllabic softening <code>i</code> before a vowel (and /j/-glide <code>i</code>, including before <code>i</code> in <code>-ii</code>) is written as <uni>y</uni> so <uni>i</uni> stays syllabic (e.g., <code>miasto</code> → <uni>myAstO</uni>, <code>kiedy</code> → <uni>kyedI</uni>). This also distinguishes homographs like <code>Mania</code> (the name, /ˈma.ɲa/) → <uni>mANA</uni> vs. <code>mania</code> (“obsession”, /ˈmaɲ.ja/) → <uni>mANyA</uni> (and genitive <code>Mani</code> → <uni>mANi</uni> vs. <code>manii</code> → <uni>mANyi</uni>).',
 		],
 		tables: [
 			{
@@ -928,7 +929,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'vSIsTI lUD3e rODA4 s1e4 vOlNi i rO2vNi v svOyey gOdnOs1T1i i prAvAK . sA4 ObdAr2eNi rOzUmem i sUmieNem i pOvinNi pOste4pOvAT1 vObeT s1ebie v dUKU brAterstvA .',
+		sample: 'vSIsTI lUD3e rODA4 s1e4 vOlNi i rO2vNi v svOyey gOdnOs1T1i i prAvAK . sA4 ObdAr2eNi rOzUmem i sUmyeNem i pOvinNi pOste4pOvAT1 vObeT s1ebye v dUKU brAterstvA .',
 		original: 'Wszyscy ludzie rodzą się wolni i równi w swojej godności i prawach. Są obdarzeni rozumem i sumieniem i powinni postępować wobec siebie w duchu braterstwa.',
 	},
 	{
