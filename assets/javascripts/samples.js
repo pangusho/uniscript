@@ -84,7 +84,7 @@ const SAMPLE_LANGUAGES = [
 				title: 'Consonants',
 				sourceLabel: 'Arabic',
 				items: [
-					['ا / ء', 'q'], ['ب', 'b'], ['ت، ة', 't'], ['ث', 'T'], ['ج', 'g'],
+					['أ، إ، ء', 'q'], ['ب', 'b'], ['ت، ة', 't'], ['ث', 'T'], ['ج', 'g'],
 					['ح', 'K1'], ['خ', 'K'], ['د', 'd'], ['ذ', 'D'], ['ر', 'r'],
 					['ز', 'z'], ['س', 's'], ['ش', 'S'], ['ص', 's1'], ['ض', 'd3'],
 					['ط', 't1'], ['ظ', 'D3'], ['ع', 'G3'], ['غ', 'G'], ['ف', 'f'],
@@ -277,7 +277,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'English',
 		notes: [
 			'A morphophonemic vowel system keeps related words visually close across stress shifts (e.g., <code>photograph</code> → <uni>fO2tOgraf</uni>, <code>photography</code> → <uni>fOtO1grafi</uni>, <code>photographic</code> → <uni>fO2tOgra1fik</uni>).',
-			'<strong>Long vowels vs. digraphs:</strong> Macron vowels mark historical long vowels, keeping them distinct from <uni>y</uni>/<uni>w</uni> digraphs (<code>pane</code> → <uni>pa2n</uni> vs. <code>pain</code> → <uni>peyn</uni>; <code>toe</code> → <uni>tO2</uni> vs. <code>tow</code> → <uni>tOw</uni>). Long <uni>u2</uni> stays <uni>u2</uni> even when /j/ drops or the syllable is unstressed (<code>manual</code> → <uni>ma1nu2al</uni>, <code>assume</code> → <uni>asu2m</uni> / <code>assumption</code> → <uni>asu1mpSOn</uni>).',
+			'<strong>Long vowels vs. digraphs:</strong> Macron vowels mark historical long vowels, keeping them distinct from <uni>y</uni>/<uni>w</uni> digraphs (<code>pane</code> → <uni>pa2n</uni> vs. <code>pain</code> → <uni>peyn</uni>; <code>toe</code> → <uni>tO2</uni> vs. <code>tow</code> → <uni>tOw</uni>). Long <uni>u2</uni> stays <uni>u2</uni> even when /j/ drops or the syllable is unstressed (<code>manual</code> → <uni>ma1nu2al</uni>, <code>assume</code>/<code>assumption</code> → <uni>asu2m</uni>/<uni>asu1mpSOn</uni>).',
 			'<strong>Stress:</strong> In polysyllables, mark primary stress with <uni>1</uni> unless it falls on a macron vowel (on digraphs, place <uni>1</uni> on the vowel: <code>about</code> → <uni>aba1wt</uni>). Words with two or more macrons and no <uni>1</uni> leave stress unmarked (<code>profile</code> → <uni>prO2fi2l</uni>).',
 			'<strong>Reduced vowels:</strong> There is no separate schwa letter; write the underlying vowel, or omit it before a syllabic consonant where English spelling does (<code>bottle</code> → <uni>bO1tl</uni>). For reduced digraphs, follow a stressed cognate when one exists (<code>curious</code> → <uni>ku2riOs</uni>, cf. <code>curiosity</code>); otherwise use <uni>i</uni> for weak /ɪ/ (<code>biscuit</code> → <uni>bi1skit</uni>) and the spelling’s main vowel for /ə/.',
 			'<strong>Other rules:</strong> Before a vowel, short vowels plus <uni>r</uni> stay short (<code>marry</code> → <uni>ma1ri</uni>, <code>merry</code> → <uni>me1ri</uni>, <code>sorry</code> → <uni>sO1ri</uni>). BATH uses <uni>a</uni> or <uni>A</uni> depending on dialect, CLOTH uses <uni>O</uni>, and function words use strong forms (<code>a</code> → <uni>a2</uni>, <code>are</code> → <uni>Ar</uni>, <code>of</code> → <uni>Ov</uni>). Apostrophes follow standard English usage and are written as an unspaced <uni>,</uni> (e.g., <code>it\'s</code> → <uni>it,s</uni>, <code>don\'t</code> → <uni>dO2n,t</uni>, <code>cat\'s</code> → <uni>kat,s</uni>, <code>cats\'</code> → <uni>kats,</uni>).',
@@ -336,7 +336,7 @@ const SAMPLE_LANGUAGES = [
 			'<strong>Vowels:</strong> Open-mid vowels take <uni>3</uni>; nasal vowels take <uni>4</uni> alone on their underlying base vowel to keep stems aligned (<code>plan</code>/<code>plane</code> → <uni>pla4</uni>/<uni>planE</uni>, <code>prendre</code>/<code>prenons</code> → <uni>prE4drE</uni>/<uni>prEnO4z</uni>, <code>humain</code>/<code>humaine</code> → <uni>ume4</uni>/<uni>ume3nE</uni>, <code>fin</code>/<code>fine</code> → <uni>fi4</uni>/<uni>finE</uni>, <code>bon</code>/<code>bonne</code> → <uni>bO4</uni>/<uni>bO3nE</uni>, <code>à jeun</code>/<code>jeûne</code> → <uni>a Zo4</uni>/<uni>ZonE</uni>, <code>un</code>/<code>une</code> → <uni>u4n</uni>/<uni>unE</uni>).',
 			'<strong>Semivowels & oi:</strong> Use <uni>i</uni>, <uni>u</uni>, and <uni>U</uni> for /j, ɥ, w/ (<code>oui</code> → <uni>Ui</uni>), except <uni>y</uni> for the historical palatal lateral <code>-il</code>/<code>-ill-</code> (<code>fille</code> → <uni>fiyE</uni>, <code>gentil</code> → <uni>ZE4tiy</uni>). Write <code>oi</code>/<code>oy</code> as <uni>Oi</uni> and <code>oin</code> as <uni>Oi4</uni> (<code>loin</code>/<code>éloigner</code> → <uni>lOi4</uni>/<uni>elOiNer</uni>; <code>voyage</code> → <uni>vOiaZE</uni>).',
 			'<strong>Mute e:</strong> Write final mute <code>e</code> after a consonant as <uni>E</uni>, including in <code>-es</code> and <code>-ent</code>, since it is pronounced in poetry and some dialects (<code>petite</code> → <uni>pEtitE</uni>, <code>êtres</code> → <uni>e3trEz</uni>); omit after a vowel (<code>vie</code> → <uni>vi</uni>).',
-			'<strong>Liaison:</strong> Always write productively liaising final consonants—even if optional, formal, or poetic (<code>parler</code> → <uni>parler</uni>)—and drop non-liaising or silent inner ones (<code>et</code> → <uni>e</uni>, <code>grands</code> → <uni>gra4z</uni>). Write latent <code>-s</code>/<code>-x</code>/<code>-z</code> as <uni>z</uni> (<code>droits</code> → <uni>drOiz</uni>), and keep <code>-d</code>/<code>-g</code> voiced even when devoiced to [t, k] (<code>grand</code> → <uni>gra4d</uni>, <code>long</code> → <uni>lO4g</uni>). Unproductive fixed-expression and compound-word liaisons appear only inside them (<code>temps</code> → <uni>tE4</uni> / <code>de temps en temps</code> → <uni>dE tE4z E4n tE4</uni>, <code>porc</code> → <uni>pO3r</uni> / <code>porc-épic</code> → <uni>pO3rk-epik</uni>).',
+			'<strong>Liaison:</strong> Always write productively liaising final consonants—even if optional, formal, or poetic (<code>parler</code> → <uni>parler</uni>)—and drop non-liaising or silent inner ones (<code>et</code> → <uni>e</uni>, <code>grands</code> → <uni>gra4z</uni>). Write latent <code>-s</code>/<code>-x</code>/<code>-z</code> as <uni>z</uni> (<code>droits</code> → <uni>drOiz</uni>), and keep <code>-d</code>/<code>-g</code> voiced even when devoiced to [t, k] (<code>grand</code> → <uni>gra4d</uni>, <code>long</code> → <uni>lO4g</uni>). Unproductive fixed-expression and compound-word liaisons appear only inside them (<code>temps</code>/<code>de temps en temps</code> → <uni>tE4</uni>/<uni>dE tE4z E4n tE4</uni>, <code>porc</code>/<code>porc-épic</code> → <uni>pO3r</uni>/<uni>pO3rk-epik</uni>).',
 			'<strong>Alternations:</strong> Adjectives that denasalize before a vowel take their oral <uni>n</uni> form there, like <code>beau</code>/<code>bel</code> (<code>divin roi</code> → <uni>divi4 rOi</uni> vs. <code>divin enfant</code> → <uni>divin E4fa4</uni>); other nasal-liaising words keep <uni>4</uni> + <uni>n</uni> (<code>un</code> → <uni>u4n</uni>). <code>six</code>/<code>dix</code> (<uni>sis</uni>/<uni>dis</uni>) and <code>neuf</code> (<uni>no3f</uni>) keep their unvoiced final consonants even though they are voiced during liaison.',
 			'<strong>h aspiré, elision & dialects:</strong> Write word-initial <code>h</code> aspiré as <uni>h</uni> (blocking elision and liaison); omit mute <code>h</code> (<code>le héros</code> → <uni>lE herO</uni>, <code>l\'homme</code> → <uni>l,O3mE</uni>). Use unspaced <uni>,</uni> for elision (<code>c\'est</code> → <uni>s,e3t</uni>), and prefer the most conservative dialect form (<code>août</code> → <uni>aUt</uni>).',
 		],
@@ -834,7 +834,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'nOci T1A2kAmeq wA2n siwA2meq kipiAq mA2nOq kwAlli T1A2kAtiseq , nOci sAn se2 tOT1AtecpO2wiltilis wA2n tiT1AtepAnittAlOqkeq , yekA mOneki kwAlli mA2 timOwi2kAkAq , mA2 timOikne2likAq , mA2 timOT1AsOqT1AkAq wA2n mA2 timOT1epAnittAkAq .',
+		sample: 'nOci T1A2kAmeq wA2n siwA2meq kipiAq mA2nOq kwAlli T1A2kAtiseq , nOci sAn se2 tOT1AtecpO2wiltilis wA2n tiT1AtepAnittAlOqkeq , yekA mOneki kwAlli mA2 timOwi2kAkAq , mA2 timOikne2li2kAq , mA2 timOT1AsOqT1AkAq wA2n mA2 timOT1epAnittAkAq .',
 		original: 'Nochi tlakamej uan siuamej kipiaj manoj kuali tlakatisej, nochi san se totlatechpouiltilis uan titlatepanitalojkej, yeka moneki kuali ma timouikakaj, ma timoiknelikaj, ma timotlasojtlakaj uan ma timotlepanitakaj.',
 	},
 	{
@@ -1039,7 +1039,7 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Spanish',
 				items: [
 					['b, v', 'b'], ['c /k/, qu', 'k'], ['c /θ/, z', 'T'], ['ch', 'c'],
-					['d', 'd'], ['f', 'f'], ['g /ɡ/', 'g'], ['j, g /x/', 'K'],
+					['d', 'd'], ['f', 'f'], ['g /ɡ/, gu', 'g'], ['j, g /x/', 'K'],
 					['l', 'l'], ['ll', 'y'], ['m', 'm'], ['n', 'n'],
 					['ñ', 'N'], ['p', 'p'], ['r', 'r'], ['rr', 'rr'],
 					['s', 's'], ['t', 't'],
@@ -1205,7 +1205,7 @@ const SAMPLE_LANGUAGES = [
 				items: [
 					['ก\n/k/', 'g'], ['ข, ค, ฆ\n/kʰ/', 'k'], ['ง\n/ŋ/', 'x'], ['จ\n/tɕ/', 'j'],
 					['ฉ, ช, ฌ\n/tɕʰ/', 'c'], ['ซ, ศ, ษ, ส\n/s/', 's'], ['ญ\n/j-/, /-n/', 'N'], ['ฎ, ด\n/d/', 'z'],
-					['ฏ, ต\n/t/', 'D'], ['ถ, ท, ธ\nฐ, ฑ, ฒ\n/tʰ/', 'T'], ['ณ, น\n/n/', 'n'], ['บ\n/b/', 'v'],
+					['ฏ, ต\n/t/', 'D'], ['ถ, ท, ธ,\nฐ, ฑ, ฒ\n/tʰ/', 'T'], ['ณ, น\n/n/', 'n'], ['บ\n/b/', 'v'],
 					['ป\n/p/', 'b'], ['ผ, พ, ภ\n/pʰ/', 'p'], ['ฝ, ฟ\n/f/', 'f'], ['ม\n/m/', 'm'],
 					['ย\n/j/', 'y'], ['ร\n/r/', 'r'], ['ล, ฬ\n/l/', 'l'], ['ว\n/w/', 'w'],
 					['ห, ฮ\n/h/', 'h'], ['อ\n/ʔ/', 'q'],
