@@ -215,8 +215,8 @@ document.addEventListener('DOMContentLoaded', function () {
 				section.appendChild(el('h5', 'ex-map-title', tbl.title));
 			}
 			const wrap = el('div', 'ex-map-wrap');
-			const rtlSource = lang.dir === 'rtl' && tbl.sourceLabel !== 'Vowel';
-			const sourceLang = (tbl.sourceLabel !== 'IPA' && tbl.sourceLabel !== 'Vowel' && tbl.sourceLabel !== 'Tone')
+			const rtlSource = lang.dir === 'rtl' && !tbl.sourceLabel.startsWith('Vowel');
+			const sourceLang = (tbl.sourceLabel !== 'IPA' && !tbl.sourceLabel.startsWith('Vowel') && tbl.sourceLabel !== 'Tone')
 				? lang.code
 				: null;
 			const entry = { wrap: wrap, tbl: tbl, rtlSource: rtlSource, sourceLang: sourceLang, headerW: 0, colWs: null, signature: '' };
