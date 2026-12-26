@@ -107,8 +107,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'bn',
 		name: 'Bengali',
 		notes: [
-			'Merged letters follow spoken pronunciation, with <code>শ, ষ, স</code> as <uni>S</uni> (and <uni>s</uni> before dentals or in loans). Subscript/postscript <code>ব-ফলা</code>, <code>য-ফলা</code>, and conjuncts like <code>ক্ষ</code> and <code>জ্ঞ</code> are written as pronounced—dropping silent initial <code>ব-ফলা</code> (<code>স্বাধীন</code> → <uni>SADqin</uni>), doubling consonants medially (<code>বিশ্ব</code> → <uni>biSSO</uni>, <code>বিদ্যা</code> → <uni>biDDA</uni>), and fronting the vowel where triggered (<code>ব্যথা</code> → <uni>baTqA</uni>, vs. raised <code>ব্যক্তি</code> → <uni>bekTi</uni>). <code>ঃ</code> doubles the following consonant or writes <uni>h</uni>.',
-			'Inherent <code>অ</code> is omitted when silent (<code>মানুষ</code> → <uni>mAnUS</uni>, <code>এক</code> → <uni>ak</uni>). Both <code>অ</code> (<uni>E</uni>/<uni>O</uni>) and <code>এ</code> (<uni>e</uni>/<uni>a</uni>) follow spoken height, so stems alternate under vowel raising (<code>করা</code> → <uni>kErA</uni> vs. <code>করি</code> → <uni>kOri</uni>; <code>খেলা</code> → <uni>kqalA</uni> vs. <code>খেলি</code> → <uni>kqeli</uni>). Nasalization uses <uni>4</uni> to stay distinct from /ŋ/ (<code>গা</code> → <uni>gA</uni>, <code>গাঁ</code> → <uni>gA4</uni>, <code>গাঙ</code> → <uni>gAx</uni>).',
+			'Merged letters follow spoken pronunciation, with <code>শ, ষ, স</code> as <uni>S</uni> (and <uni>s</uni> before dentals or in loans). Subscript/postscript <code>ব-ফলা</code>, <code>য-ফলা</code>, and conjuncts like <code>ক্ষ</code> and <code>জ্ঞ</code> are written as pronounced—dropping silent initial <code>ব-ফলা</code> (<code>স্বাধীন</code> → <uni>SADqin</uni>), doubling consonants medially (<code>বিশ্ব</code> → <uni>biSSo</uni>, <code>বিদ্যা</code> → <uni>biDDA</uni>), and fronting the vowel where triggered (<code>ব্যথা</code> → <uni>baTqA</uni>, vs. raised <code>ব্যক্তি</code> → <uni>bekTi</uni>). <code>ঃ</code> doubles the following consonant or writes <uni>h</uni>.',
+			'Inherent <code>অ</code> is omitted when silent (<code>মানুষ</code> → <uni>mAnUS</uni>, <code>এক</code> → <uni>ak</uni>). Both <code>অ</code> (<uni>O</uni>/<uni>o</uni>) and <code>এ</code> (<uni>e</uni>/<uni>a</uni>) follow spoken height, so stems alternate under vowel raising (<code>করা</code> → <uni>kOrA</uni> vs. <code>করি</code> → <uni>kori</uni>; <code>খেলা</code> → <uni>kqalA</uni> vs. <code>খেলি</code> → <uni>kqeli</uni>). Nasalization uses <uni>4</uni> to stay distinct from /ŋ/ (<code>গা</code> → <uni>gA</uni>, <code>গাঁ</code> → <uni>gA4</uni>, <code>গাঙ</code> → <uni>gAx</uni>).',
 		],
 		tables: [
 			{
@@ -127,13 +127,13 @@ const SAMPLE_LANGUAGES = [
 				title: 'Vowels & nasalization',
 				sourceLabel: 'Bengali / IPA',
 				items: [
-					['অ\n/ɔ/', 'E'], ['অ, ও\n/o/', 'O'], ['আ', 'A'], ['ই, ঈ', 'i'], ['উ, ঊ', 'U'],
-					['ঋ', 'ri'], ['এ\n/e/', 'e'], ['এ, অ্যা\n/æ/', 'a'], ['ঐ', 'Oi'], ['ঔ', 'OU'],
+					['অ\n/ɔ/', 'O'], ['অ, ও\n/o/', 'o'], ['আ', 'A'], ['ই, ঈ', 'i'], ['উ, ঊ', 'U'],
+					['ঋ', 'ri'], ['এ\n/e/', 'e'], ['এ, অ্যা\n/æ/', 'a'], ['ঐ', 'oi'], ['ঔ', 'oU'],
 					['ঁ\n(nasal)', '4', true],
 				],
 			},
 		],
-		sample: 'SEmOsTO mAnUS SADqinbqAbe SOmAn mErjADA ebOx ODqikAr niye jEnmOgrOhOn kEre . TA4Der bibek ebOx bUDDqi Acqe , SUTOrAx SEkOleri ake EpErer prOTi bqrATriTTOSUlObq mOnObqAb niye AcErOn kErA UciT .',
+		sample: 'SOmosTo mAnUS SADqinbqAbe SomAn mOrjADA ebox oDqikAr niye jOnmogrohon kOre . TA4Der bibek ebox bUDDqi Acqe , SUTorAx SOkoleri ake OpOrer proTi bqrATriTToSUlobq monobqAb niye AcOron kOrA UciT .',
 		original: 'সমস্ত মানুষ স্বাধীনভাবে সমান মর্যাদা এবং অধিকার নিয়ে জন্মগ্রহণ করে। তাঁদের বিবেক এবং বুদ্ধি আছে; সুতরাং সকলেরই একে অপরের প্রতি ভ্রাতৃত্বসুলভ মনোভাব নিয়ে আচরণ করা উচিত।',
 	},
 	{
@@ -141,7 +141,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Burmese',
 		notes: [
 			'This mapping follows Myanmar spelling across dialects, keeping underlying consonants (no voicing sandhi; e.g., <code>လူကြီး</code> → <uni>lU,gri1</uni>), both <code>ယ</code> (<uni>y</uni>) and <code>ရ</code> (<uni>r</uni>) including as medials, and full underlying vowels and tones on reduced syllables (e.g., <code>တစ်ခု</code> → <uni>DijkU2</uni>, <code>ငါးပိ</code> → <uni>xA1bi2</uni>). Vowel-initial syllables begin with <uni>q</uni> (<code>အ</code>). Inside a word, insert an unspaced <uni>,</uni> before a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>မကြာ</code> → <uni>mA,grA</uni>, <code>အကြွေး</code> → <uni>qA,grwe1</uni>; contrast <code>လက်ရေး</code> → <uni>lAgre1</uni>).',
-			'In native words, <code>ကစ်</code> and <code>ကဉ်</code> use <uni>ij</uni> and <uni>iN</uni>, while oral <code>ကည်</code> omits <uni>N</uni> and writes the pronounced vowel (e.g., <code>ပြည်</code> → <uni>bri</uni>, <code>ရည်</code> → <uni>re</uni>). Pali loans keep their Myanmar spelling with tone marks (e.g., <code>မေတ္တာ</code> → <uni>meDDA</uni>, <code>သစ္စာ</code> → <uni>sAjjA</uni>, <code>သတ္တိ</code> → <uni>sADDi2</uni>), omitting silent codas (e.g., <code>ဗိုလ်</code> → <uni>vO</uni>, <code>ကိုယ်</code> → <uni>gO</uni>). The low tone, checked syllables, and toneless bound prefixes (e.g., <code>အ-</code> → <uni>qA</uni>, <code>မ-</code> → <uni>mA</uni>) are left unmarked; <uni>1</uni> marks the high tone and <uni>2</uni> marks the creaky tone.',
+			'In native words, <code>ကစ်</code> and <code>ကဉ်</code> use <uni>ij</uni> and <uni>iN</uni>, while oral <code>ကည်</code> omits <uni>N</uni> and writes the pronounced vowel (e.g., <code>ပြည်</code> → <uni>bri</uni>, <code>ရည်</code> → <uni>re</uni>). Pali loans keep their Myanmar spelling with tone marks (e.g., <code>မေတ္တာ</code> → <uni>meDDA</uni>, <code>သစ္စာ</code> → <uni>sAjjA</uni>, <code>သတ္တိ</code> → <uni>sADDi2</uni>), omitting silent codas (e.g., <code>ဗိုလ်</code> → <uni>vo</uni>, <code>ကိုယ်</code> → <uni>go</uni>). The low tone, checked syllables, and toneless bound prefixes (e.g., <code>အ-</code> → <uni>qA</uni>, <code>မ-</code> → <uni>mA</uni>) are left unmarked; <uni>1</uni> marks the high tone and <uni>2</uni> marks the creaky tone.',
 		],
 		tables: [
 			{
@@ -162,7 +162,7 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Myanmar / IPA',
 				items: [
 					['ကာ\n/a/', 'A'], ['ကီ\n/i/', 'i'], ['ကူ\n/u/', 'U'],
-					['ကေ\n/e/', 'e'], ['ကယ်\n/ɛ/', 'a'], ['ကော်\n/ɔ/', 'o'], ['ကို\n/o/', 'O'],
+					['ကေ\n/e/', 'e'], ['ကယ်\n/ɛ/', 'a'], ['ကော်\n/ɔ/', 'O'], ['ကို\n/o/', 'o'],
 				],
 			},
 			{
@@ -178,7 +178,7 @@ const SAMPLE_LANGUAGES = [
 					['ကုတ်\n/oʊʔ/', 'UD'], ['ကုန်, ကုဏ်\n/oʊɴ/', 'Un'],
 					['ကုပ်\n/oʊʔ/', 'Ub'], ['ကုမ်, ကုံ\n/oʊɴ/', 'Um'],
 					['ကိုက်\n/aɪʔ/', 'ag'], ['ကိုင်\n/aɪɴ/', 'ax'],
-					['ကောက်\n/aʊʔ/', 'og'], ['ကောင်\n/aʊɴ/', 'ox'],
+					['ကောက်\n/aʊʔ/', 'Og'], ['ကောင်\n/aʊɴ/', 'Ox'],
 					['ကွတ်\n/ʊʔ/', 'wAD'], ['ကွန်\n/ʊɴ/', 'wAn'],
 					['ကွပ်\n/ʊʔ/', 'wAb'], ['ကွမ်, ကွံ\n/ʊɴ/', 'wAm'],
 				],
@@ -193,7 +193,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'lUDa1x si DUNi lwADlAb so1 GUnsigkA prA2x la1go1x , DUNi lwADlAb so1 qA,kwA2xqAre1 myA1 prA2x la1go1x , mwe1,pwA1 lA sU myA1 prij si . TO sU DO2 n3ag ba1xkrA1 wepAn DAD so1 NAn n3A2x gyA2xwAD si2 DAD so1 jiD DO2 r3i2 grA2 rwe2 TO sU DO2 si qA,kyA1xkyA1x meDDA TA1 rwe2 cAgcAm gyA2xsU1m sA2x qi2 .',
+		sample: 'lUDa1x si DUNi lwADlAb sO1 GUnsigkA prA2x la1gO1x , DUNi lwADlAb sO1 qA,kwA2xqAre1 myA1 prA2x la1gO1x , mwe1,pwA1 lA sU myA1 prij si . To sU Do2 n3ag ba1xkrA1 wepAn DAD sO1 NAn n3A2x gyA2xwAD si2 DAD sO1 jiD Do2 r3i2 grA2 rwe2 To sU Do2 si qA,kyA1xkyA1x meDDA TA1 rwe2 cAgcAm gyA2xsU1m sA2x qi2 .',
 		original: 'လူတိုင်းသည် တူညီ လွတ်လပ်သော ဂုဏ်သိက္ခာဖြင့် လည်းကောင်း၊ တူညီလွတ်လပ်သော အခွင့်အရေးများဖြင့် လည်းကောင်း၊ မွေးဖွားလာသူများ ဖြစ်သည်။ ထိုသူတို့၌ ပိုင်းခြား ဝေဖန်တတ်သော ဉာဏ်နှင့် ကျင့်ဝတ် သိတတ်သော စိတ်တို့ရှိကြ၍ ထိုသူတို့သည် အချင်းချင်း မေတ္တာထား၍ ဆက်ဆံကျင့်သုံးသင့်၏။',
 	},
 	{
@@ -569,12 +569,12 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Devanagari',
 				items: [
 					['अ', 'A'], ['आ', 'A2'], ['इ', 'i'], ['ई', 'i2'], ['उ', 'U'], ['ऊ', 'U2'],
-					['ऋ', 'ri'], ['ए', 'e'], ['ऐ', 'a'], ['ओ', 'O'], ['औ', 'o'],
+					['ऋ', 'ri'], ['ए', 'e'], ['ऐ', 'a'], ['ओ', 'o'], ['औ', 'O'],
 					['ँ, ं\n(nasal)', '4', true],
 				],
 			},
 		],
-		sample: 'sAbqi2 mAnUs1yO4 kO gorAw or ADqikA2rO4 ke mA2mle me4 jAnmAjA2T swATAnTrATA2 or sAmA2nTA2 prA2pT ha . Unhe4 bUDDqi or AnTArA2TmA2 ki2 Den prA2pT ha or pArAspAr Unhe4 bqA2i2cA2re ke bqA2w se bArTA2w kArnA2 cA2hie .',
+		sample: 'sAbqi2 mAnUs1yo4 ko gOrAw Or ADqikA2ro4 ke mA2mle me4 jAnmAjA2T swATAnTrATA2 Or sAmA2nTA2 prA2pT ha . Unhe4 bUDDqi Or AnTArA2TmA2 ki2 Den prA2pT ha Or pArAspAr Unhe4 bqA2i2cA2re ke bqA2w se bArTA2w kArnA2 cA2hie .',
 		original: 'सभी मनुष्यों को गौरव और अधिकारों के मामले में जन्मजात स्वतन्त्रता और समानता प्राप्त है। उन्हें बुद्धि और अन्तरात्मा की देन प्राप्त है और परस्पर उन्हें भाईचारे के भाव से बर्ताव करना चाहिए।',
 	},
 	{
@@ -1194,7 +1194,7 @@ const SAMPLE_LANGUAGES = [
 		name: 'Thai',
 		notes: [
 			'Thai’s three-way stop series is represented using voiced/unvoiced pairs and fricatives: aspirated /pʰ, tʰ, kʰ/ are written as <uni>p</uni>, <uni>T</uni>, and <uni>k</uni>; tenuis /p, t, k/ as <uni>b</uni>, <uni>D</uni>, and <uni>g</uni>; and voiced /b, d/ as <uni>v</uni> and <uni>z</uni>. The letter <code>ญ</code> is written as <uni>N</uni> rather than merging with <code>ย</code> (<uni>y</uni>), preserving its regional /ɲ/ and keeping coda <code>ญ</code> (/n/) distinct from coda <code>ย</code> (/j/). Every vowel-initial syllable begins with <uni>q</uni> (<code>อ</code>).',
-			'Syllable-final consonants keep their original Thai letter rather than the neutralized sound, and are pronounced /k/ (<uni>g</uni>, <uni>k</uni>), /t/ (<uni>j</uni>, <uni>c</uni>, <uni>s</uni>, <uni>z</uni>, <uni>D</uni>, <uni>T</uni>), /p/ (<uni>v</uni>, <uni>b</uni>, <uni>p</uni>, <uni>f</uni>), or /n/ (<uni>n</uni>, <uni>N</uni>, <uni>r</uni>, <uni>l</uni>), alongside <uni>m</uni>, <uni>x</uni>, <uni>y</uni>, and <uni>w</uni>—for example, <code>เลข</code> → <uni>lee4k</uni>, <code>รถ</code> → <uni>rO1T</uni>, <code>สิบ</code> → <uni>si3v</uni>, <code>เชิญ</code> → <uni>cEEN</uni> (vs. <code>เชย</code> → <uni>cEEy</uni>), and <code>อาหาร</code> → <uni>qAAhAA2r</uni>. Only the pronounced final consonant is written, omitting karan (<code>อ์</code>), silent trailing <code>อิ</code>/<code>อุ</code>, and silent <code>ร</code> (e.g., <code>สัตว์</code> → <uni>sA3D</uni>, <code>ชาติ</code> → <uni>cAA4D</uni>, <code>บัตร</code> → <uni>vA3D</uni>). A single consonant that serves as both coda and following onset is doubled (e.g., <code>วิทยุ</code> → <uni>wi1TTA1yU1</uni>), and bare <code>รร</code> pronounced /an/ ends with <uni>r</uni> (e.g., <code>บรรทัด</code> → <uni>vArTA1z</uni>; contrast <code>กรรม</code> → <uni>gAm</uni>). Inside a word, insert an unspaced <uni>,</uni> before a syllable beginning with a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>วิเคราะห์</code> → <uni>wi1,kro1</uni>, vs. <code>ภาครัฐ</code> → <uni>pAA4krA1T</uni>).',
+			'Syllable-final consonants keep their original Thai letter rather than the neutralized sound, and are pronounced /k/ (<uni>g</uni>, <uni>k</uni>), /t/ (<uni>j</uni>, <uni>c</uni>, <uni>s</uni>, <uni>z</uni>, <uni>D</uni>, <uni>T</uni>), /p/ (<uni>v</uni>, <uni>b</uni>, <uni>p</uni>, <uni>f</uni>), or /n/ (<uni>n</uni>, <uni>N</uni>, <uni>r</uni>, <uni>l</uni>), alongside <uni>m</uni>, <uni>x</uni>, <uni>y</uni>, and <uni>w</uni>—for example, <code>เลข</code> → <uni>lee4k</uni>, <code>รถ</code> → <uni>ro1T</uni>, <code>สิบ</code> → <uni>si3v</uni>, <code>เชิญ</code> → <uni>cEEN</uni> (vs. <code>เชย</code> → <uni>cEEy</uni>), and <code>อาหาร</code> → <uni>qAAhAA2r</uni>. Only the pronounced final consonant is written, omitting karan (<code>อ์</code>), silent trailing <code>อิ</code>/<code>อุ</code>, and silent <code>ร</code> (e.g., <code>สัตว์</code> → <uni>sA3D</uni>, <code>ชาติ</code> → <uni>cAA4D</uni>, <code>บัตร</code> → <uni>vA3D</uni>). A single consonant that serves as both coda and following onset is doubled (e.g., <code>วิทยุ</code> → <uni>wi1TTA1yU1</uni>), and bare <code>รร</code> pronounced /an/ ends with <uni>r</uni> (e.g., <code>บรรทัด</code> → <uni>vArTA1z</uni>; contrast <code>กรรม</code> → <uni>gAm</uni>). Inside a word, insert an unspaced <uni>,</uni> before a syllable beginning with a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>วิเคราะห์</code> → <uni>wi1,krO1</uni>, vs. <code>ภาครัฐ</code> → <uni>pAA4krA1T</uni>).',
 			'Long vowels are doubled, with the tone mark placed on the second vowel.',
 		],
 		tables: [
@@ -1217,7 +1217,7 @@ const SAMPLE_LANGUAGES = [
 					['อะ\n/a/', 'A'], ['อา\n/aː/', 'AA'], ['อิ\n/i/', 'i'], ['อี\n/iː/', 'ii'],
 					['อึ\n/ɯ/', 'I'], ['อือ\n/ɯː/', 'II'], ['อุ\n/u/', 'U'], ['อู\n/uː/', 'UU'],
 					['เอะ\n/e/', 'e'], ['เอ\n/eː/', 'ee'], ['แอะ\n/ɛ/', 'a'], ['แอ\n/ɛː/', 'aa'],
-					['โอะ\n/o/', 'O'], ['โอ\n/oː/', 'OO'], ['เอาะ\n/ɔ/', 'o'], ['ออ\n/ɔː/', 'oo'],
+					['โอะ\n/o/', 'o'], ['โอ\n/oː/', 'oo'], ['เอาะ\n/ɔ/', 'O'], ['ออ\n/ɔː/', 'OO'],
 					['เออะ\n/ɤ/', 'E'], ['เออ\n/ɤː/', 'EE'],
 					['เอียะ\n/ia/', 'iA'], ['เอีย\n/iːa/', 'iiA'],
 					['เอือะ\n/ɯa/', 'IA'], ['เอือ\n/ɯːa/', 'IIA'],
@@ -1232,7 +1232,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'mA1nU1s TA1xlAA2y gEE3z mAA mii qi3ssA3rA3 la1 sA3mEE2pAA4k gAn nAy gii3ADDi3sA3g la1 si3TTi1 . DAA3x mii hee3DpO2l la1 mA1nOOTAm , la1 kUUAr bA3Di3vA3D Doo3 gAn zUU4Ay jee3DDA3nAArOm haa3x pA1rAAzoorpAA4p .',
+		sample: 'mA1nU1s TA1xlAA2y gEE3z mAA mii qi3ssA3rA3 la1 sA3mEE2pAA4k gAn nAy gii3ADDi3sA3g la1 si3TTi1 . DAA3x mii hee3Dpo2l la1 mA1nooTAm , la1 kUUAr bA3Di3vA3D DOO3 gAn zUU4Ay jee3DDA3nAArom haa3x pA1rAAzOOrpAA4p .',
 		original: 'มนุษย์ทั้งหลายเกิดมามีอิสระและเสมอภาคกันในเกียรติศักดิ์และสิทธิ ต่างมีเหตุผลและมโนธรรม และควรปฏิบัติต่อกันด้วยเจตนารมณ์แห่งภราดรภาพ',
 	},
 	{
@@ -1320,9 +1320,9 @@ const SAMPLE_LANGUAGES = [
 				sourceLabel: 'Vietnamese / IPA',
 				items: [
 					['a (closed)\n/aː/', 'AA'], ['a (open) /aː/,\nă /a/', 'A'], ['â /ə/,\nơ (open) /əː/', 'E'], ['e /ɛ/,\na (-anh, -ach)', 'a'],
-					['ê\n/e/', 'e'], ['i, y\n/i/', 'i'], ['o\n/ɔ/', 'o'], ['ô\n/o/', 'O'],
+					['ê\n/e/', 'e'], ['i, y\n/i/', 'i'], ['o\n/ɔ/', 'O'], ['ô\n/o/', 'o'],
 					['ơ (closed)\n/əː/', 'EE'], ['u\n/u/', 'U'], ['ư\n/ɯ/', 'I'],
-					['ia, iê,\nya, yê\n/iə/', 'ie'], ['ua, uô\n/uə/', 'UO'], ['ưa, ươ\n/ɯə/', 'IE'],
+					['ia, iê,\nya, yê\n/iə/', 'ie'], ['ua, uô\n/uə/', 'Uo'], ['ưa, ươ\n/ɯə/', 'IE'],
 				],
 			},
 			{
@@ -1334,7 +1334,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tE1t kA2 mo3y xIE4y SiN rA de4w dIE3k tI3 zo vA4 bi4N dA2x ve4 NEn fE2m vA4 kwie4n . mo3y kon xIE4y de4w dIE3k tAA3w hwA1 bAAn co li1 Ti1 vA4 lIEx tEm vA4 kE4n fAA2y dO1y sI2 vEE1y NAw Tox ti4N bA4x hI23w .',
+		sample: 'tE1t kA2 mO3y xIE4y SiN rA de4w dIE3k tI3 zO vA4 bi4N dA2x ve4 NEn fE2m vA4 kwie4n . mO3y kOn xIE4y de4w dIE3k tAA3w hwA1 bAAn cO li1 Ti1 vA4 lIEx tEm vA4 kE4n fAA2y do1y sI2 vEE1y NAw TOx ti4N bA4x hI23w .',
 		original: 'Tất cả mọi người sinh ra đều được tự do và bình đẳng về nhân phẩm và quyền. Mọi con người đều được tạo hóa ban cho lý trí và lương tâm và cần phải đối xử với nhau trong tình bằng hữu.',
 	},
 	{
