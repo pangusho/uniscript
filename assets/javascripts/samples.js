@@ -581,7 +581,8 @@ const SAMPLE_LANGUAGES = [
 		code: 'hu',
 		name: 'Hungarian',
 		notes: [
-			'Long vowels are marked with <uni>2</uni>. To keep <code>j</code> and historical palatal <code>ly</code> distinct, <code>j</code> is written as <uni>y</uni>, <code>ly</code> as <uni>l</uni>, and <code>l</code> as <uni>w</uni> (e.g., <code>jó</code> → <uni>yO2</uni>, <code>folyó</code> → <uni>fOlO2</uni>, <code>ló</code> → <uni>wO2</uni>).',
+			'Long vowels are marked with <uni>2</uni>. To keep vowel-harmony pairs aligned as 180° rotations, <code>e</code>/<code>é</code> are written <uni>a</uni>/<uni>a2</uni> (paired with <code>a</code>/<code>á</code> → <uni>A</uni>/<uni>A2</uni>; e.g., <code>házban</code>/<code>kézben</code> → <uni>hA2zbAn</uni>/<uni>ka2zban</uni>), while <uni>e</uni> writes the historical/dialectal close-mid <code>ë</code> (/e/) that alternates with <code>o</code>/<code>ö</code> (e.g., <code>házhoz</code>/<code>kézhëz</code>/<code>tűzhöz</code> → <uni>hA2zhOz</uni>/<uni>ka2zhez</uni>/<uni>tu2zhoz</uni>, <code>embër</code> → <uni>amber</uni>).',
+			'To keep <code>j</code> and historical palatal <code>ly</code> distinct, <code>j</code> is written as <uni>y</uni>, <code>ly</code> as <uni>l</uni>, and <code>l</code> as <uni>w</uni> (e.g., <code>jó</code> → <uni>yO2</uni>, <code>folyó</code> → <uni>fOlO2</uni>, <code>ló</code> → <uni>wO2</uni>).',
 		],
 		tables: [
 			{
@@ -599,13 +600,13 @@ const SAMPLE_LANGUAGES = [
 				title: 'Vowels',
 				sourceLabel: 'Hungarian',
 				items: [
-					['a', 'A'], ['á', 'A2'], ['e', 'e'], ['é', 'e2'], ['i', 'i'],
-					['í', 'i2'], ['o', 'O'], ['ó', 'O2'], ['ö', 'o'], ['ő', 'o2'],
-					['u', 'U'], ['ú', 'U2'], ['ü', 'u'], ['ű', 'u2'],
+					['a', 'A'], ['á', 'A2'], ['e', 'a'], ['é', 'a2'], ['ë', 'e'],
+					['i', 'i'], ['í', 'i2'], ['o', 'O'], ['ó', 'O2'], ['ö', 'o'],
+					['ő', 'o2'], ['u', 'U'], ['ú', 'U2'], ['ü', 'u'], ['ű', 'u2'],
 				],
 			},
 		],
-		sample: 'minden emberi we2N sAbAdOn suwetik e2S eGenwo2 me2wtO2SA2gA e2S yOgA vAn . Az emberek , e2ssew e2S wewkiiSmerettew bi2rvA2n , eGmA2SSAw semben teStve2ri sewwemben keww hOG viSewteSSenek .',
+		sample: 'minden amberi wa2N sAbAdOn suwatik a2S eGanwo2 ma2wtO2SA2gA a2S yOgA vAn . Az amberek , a2ssaw a2S wewkiiSmarattaw bi2rvA2n , eGmA2SSAw semban taStva2ri sawwamban keww hOG viSawtaSSanak .',
 		original: 'Minden emberi lény szabadon születik és egyenlő méltósága és joga van. Az emberek, ésszel és lelkiismerettel bírván, egymással szemben testvéri szellemben kell hogy viseltessenek.',
 	},
 	{
