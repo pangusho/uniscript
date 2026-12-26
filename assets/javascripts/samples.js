@@ -333,9 +333,12 @@ const SAMPLE_LANGUAGES = [
 		code: 'fr',
 		name: 'French',
 		notes: [
-			'This transcription uses no separate semivowel letters: /j/, /ɥ/, and /w/ are written as <uni>i</uni>, <uni>u</uni>, and <uni>U</uni> (e.g., <code>conscience</code> → <uni>kO4siE4s</uni>, <code>oui</code> → <uni>Ui</uni>, <code>fouet</code> → <uni>fUe3</uni>). The digraphs <code>oi</code> (/wa/) and <code>oin</code> (/wɛ̃/) are written <uni>Oi</uni> and <uni>Oi4</uni> to keep oral/nasal stems aligned (e.g., <code>loin</code> → <uni>lOi4</uni> / <code>éloigner</code> → <uni>elOiNe</uni>; <code>droits</code> → <uni>drOi</uni>), and stay <uni>Oi</uni> directly before a vowel for <code>oy</code> (e.g., <code>voyage</code> → <uni>vOiaZ</uni>, <code>moyen</code> → <uni>mOie4</uni>).',
-			'Lowered (open-mid) vowels are marked with <uni>3</uni> (e.g., /ɛ/ → <uni>e3</uni>), and silent final letters are omitted except in liaison, marked inclusively across optional/formal liaisons (excluding forbidden ones like after <code>et</code>; e.g., <code>les livres</code> → <uni>le livr</uni> vs. <code>les êtres</code> → <uni>lez e3tr</uni>). Where dialects disagree on whether a segment is pronounced, follow the most conservative form (e.g., <code>août</code> → <uni>aUt</uni>, <code>persil</code> → <uni>pe3rsil</uni>). Elision apostrophes are written as an unspaced <uni>,</uni> (e.g., <code>l\'homme</code> → <uni>l,O3m</uni>, <code>c\'est</code> → <uni>s,e3</uni>, <code>d\'un</code> → <uni>d,u4</uni>).',
-			'Nasal vowels take <uni>4</uni> alone (without <uni>3</uni>) on their underlying base vowel so stems stay consistent across oral and nasal forms (e.g., <code>plan</code> → <uni>pla4</uni> / <code>plane</code> → <uni>plan</uni>, <code>prendre</code> → <uni>prE4dr</uni> / <code>prenons</code> → <uni>prEnO4</uni>, <code>humain</code> → <uni>ume4</uni> / <code>humaine</code> → <uni>ume3n</uni>, <code>fin</code> → <uni>fi4</uni> / <code>fine</code> → <uni>fin</uni>, <code>bon</code> → <uni>bO4</uni> / <code>bonne</code> → <uni>bO3n</uni>, <code>à jeun</code> → <uni>a Zo4</uni> / <code>jeûne</code> → <uni>Zon</uni>, <code>un</code> → <uni>u4</uni> / <code>une</code> → <uni>un</uni>).',
+			'<strong>Vowels:</strong> Open-mid vowels take <uni>3</uni>; nasal vowels take <uni>4</uni> alone on their underlying base vowel to keep stems aligned (<code>fin</code> → <uni>fi4</uni> / <code>fine</code> → <uni>finE</uni>, <code>bon</code> → <uni>bO4</uni> / <code>bonne</code> → <uni>bO3nE</uni>, <code>humain</code> → <uni>ume4</uni> / <code>humaine</code> → <uni>ume3nE</uni>).',
+			'<strong>Semivowels & oi:</strong> Use <uni>i</uni>, <uni>u</uni>, and <uni>U</uni> for /j, ɥ, w/ (<code>oui</code> → <uni>Ui</uni>), except <uni>y</uni> for the historical palatal lateral <code>-il</code>/<code>-ill-</code> (<code>fille</code> → <uni>fiyE</uni>, <code>gentil</code> → <uni>ZE4tiy</uni>). Write <code>oi</code>/<code>oy</code> as <uni>Oi</uni> and <code>oin</code> as <uni>Oi4</uni> (<code>loin</code> → <uni>lOi4</uni> / <code>éloigner</code> → <uni>elOiNer</uni>; <code>voyage</code> → <uni>vOiaZE</uni>).',
+			'<strong>Mute e:</strong> Write final mute <code>e</code> after a consonant as <uni>E</uni>, including in <code>-es</code> and <code>-ent</code>, since it is pronounced in poetry and some dialects (<code>petite</code> → <uni>pEtitE</uni>, <code>êtres</code> → <uni>e3trEz</uni>); omit after a vowel (<code>vie</code> → <uni>vi</uni>).',
+			'<strong>Liaison:</strong> Always write productively liaising final consonants—even if optional, formal, or poetic (<code>parler</code> → <uni>parler</uni>)—and drop non-liaising or silent inner ones (<code>et</code> → <uni>e</uni>, <code>grands</code> → <uni>gra4z</uni>). Write latent <code>-s</code>/<code>-x</code>/<code>-z</code> as <uni>z</uni> (<code>droits</code> → <uni>drOiz</uni>), and keep <code>-d</code>/<code>-g</code> voiced even when devoiced to [t, k] (<code>grand</code> → <uni>gra4d</uni>, <code>long</code> → <uni>lO4g</uni>). Unproductive fixed-expression and compound-word liaisons appear only inside them (<code>temps</code> → <uni>tE4</uni> / <code>de temps en temps</code> → <uni>dE tE4z E4n tE4</uni>, <code>porc</code> → <uni>pO3r</uni> / <code>porc-épic</code> → <uni>pO3rk-epik</uni>).',
+			'<strong>Alternations:</strong> Adjectives that denasalize before a vowel take their oral <uni>n</uni> form there, like <code>beau</code>/<code>bel</code> (<code>divin roi</code> → <uni>divi4 rOi</uni> vs. <code>divin enfant</code> → <uni>divin E4fa4</uni>); other nasal-liaising words keep <uni>4</uni> + <uni>n</uni> (<code>un</code> → <uni>u4n</uni>). <code>six</code>/<code>dix</code> (<uni>sis</uni>/<uni>dis</uni>) and <code>neuf</code> (<uni>no3f</uni>) keep their unvoiced final consonants even though they are voiced during liaison.',
+			'<strong>h aspiré, elision & dialects:</strong> Write word-initial <code>h</code> aspiré as <uni>h</uni> (blocking elision and liaison); omit mute <code>h</code> (<code>le héros</code> → <uni>lE herO</uni>, <code>l\'homme</code> → <uni>l,O3mE</uni>). Use unspaced <uni>,</uni> for elision (<code>c\'est</code> → <uni>s,e3t</uni>), and prefer the most conservative dialect form (<code>août</code> → <uni>aUt</uni>).',
 		],
 		tables: [
 			{
@@ -345,6 +348,7 @@ const SAMPLE_LANGUAGES = [
 					['/p/', 'p'], ['/b/', 'b'], ['/t/', 't'], ['/d/', 'd'], ['/k/', 'k'], ['/ɡ/', 'g'],
 					['/f/', 'f'], ['/v/', 'v'], ['/s/', 's'], ['/z/', 'z'], ['/ʃ/', 'S'], ['/ʒ/', 'Z'],
 					['/m/', 'm'], ['/n/', 'n'], ['/ɲ/', 'N'], ['/l/', 'l'], ['/ʁ/', 'r'],
+					['/j/\n(il, ill)', 'y'], ['∅\n(h aspiré)', 'h'],
 				],
 			},
 			{
@@ -363,7 +367,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tU lez e3trz ume4 ne3s libr e egOz E4 diNite e E4 drOi . il sO4 dUe dE re3zO4 e dE kO4siE4s e dOivt aZir lez u4z E4ve3r lez Otr da4z u4n e3spri dE frate3rnite .',
+		sample: 'tUz lez e3trEz ume4z ne3sEt librEz e egOz E4n diNite e E4n drOiz . ilz sO4t dUez dE re3zO4 e dE kO4siE4sE e dOivEt aZir lez u4z E4ve3rz lez OtrEz da4z u4n e3spri dE frate3rnite .',
 		original: 'Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité.',
 	},
 	{
