@@ -558,10 +558,10 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 			{
-				title: 'Flaps & nukta consonants',
+				title: 'Flaps & nuqta consonants',
 				sourceLabel: 'Devanagari',
 				items: [
-					['ड़', 'd4'], ['ढ़', 'd4q'], ['ख़', 'K'], ['ग़', 'G'], ['ज़', 'z'], ['फ़', 'f'],
+					['ड़', 'd3'], ['ढ़', 'd3q'], ['क़', 'k1'], ['ख़', 'K'], ['ग़', 'G'], ['ज़', 'z'], ['झ़', 'Z'], ['फ़', 'f'],
 				],
 			},
 			{
