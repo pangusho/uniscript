@@ -679,7 +679,7 @@ $(document).ready(function () {
 	});
 	
 	var language_menu = $("#language-menu");
-	SAMPLE_LANGUAGES.forEach(function (lang) {
+	SAMPLE_ENTRIES.forEach(function (lang) {
 		var item = $("<li></li>");
 		var link = $("<a></a>")
 			.attr("data-language", lang.code)

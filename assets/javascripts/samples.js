@@ -6,6 +6,7 @@
 // when rendering a standalone diacritic over a placeholder circle (use '' for an
 // unmarked tone). In notes, <code>...</code> renders source-language text and
 // <uni>...</uni> renders inline Uniscript (standalone 1–4 digits use the placeholder circle).
+// A language sharing one mapping across multiple texts may pass `samples: [{ code, name, dir?, sample, original }]`.
 const SAMPLE_LANGUAGES = [
 	{
 		code: 'sq',
@@ -538,44 +539,59 @@ const SAMPLE_LANGUAGES = [
 	},
 	{
 		code: 'hi',
-		name: 'Hindi',
+		name: 'Hindustani',
 		notes: [
-			'Aspirated consonants are written by adding <uni>q</uni>, and nasalized vowels are marked with <uni>4</uni> (e.g., <code>आँख</code> → <uni>A24kq</uni>, <code>में</code> → <uni>me4</uni>); anusvāra <code>ं</code> takes <uni>4</uni> only for vowel nasalization, and otherwise writes the homorganic nasal consonant (e.g., <code>हिंदी</code> → <uni>hinDi2</uni>, <code>गंगा</code> → <uni>gAxgA2</uni>). Dental stops are written as <uni>T</uni> and <uni>D</uni>, leaving <uni>t</uni> and <uni>d</uni> for retroflex stops.',
-			'The inherent vowel <code>अ</code> is written as <uni>A</uni> only when pronounced, and omitted when silent (e.g., <code>कमल</code> → <uni>kAmAl</uni>, <code>कमरा</code> → <uni>kAmrA2</uni>).',
+			'This mapping covers both Hindi (Devanagari) and Urdu (Perso-Arabic).',
+			'<strong>Consonants:</strong> Dental stops are written as <uni>T</uni> and <uni>D</uni>, leaving <uni>t</uni> and <uni>d</uni> for retroflex stops, while <uni>q</uni> marks aspiration. Geminated consonants are doubled, including where Urdu omits tashdīd (e.g., <code>इज़्ज़त</code>/<code>عزت</code> → <uni>izzAT</uni>). The retroflex distinctions <code>ण</code> (<uni>n1</uni>) and <code>ष</code> (<uni>s1</uni>) occur in Sanskrit loans (spelled <code>ن</code> and <code>ش</code> in Urdu). Urdu’s silent or hiatus <code>ع</code> and <code>ء</code> are omitted, writing the resulting vowels directly (e.g., <code>बाद</code>/<code>بعد</code> → <uni>bA2D</uni>, <code>अक़्ल</code>/<code>عقل</code> → <uni>Ak1l</uni>, <code>भाई</code>/<code>بھائی</code> → <uni>bqA2i2</uni>).',
+			'<strong>Nasalization:</strong> Nasalized vowels are marked with <uni>4</uni> for Devanagari <code>ँ</code> or nasalizing <code>ं</code>, and for Urdu word-final <code>ں</code> or nasalizing <code>ن</code> (e.g., <code>आँख</code>/<code>آنکھ</code> → <uni>A24kq</uni>, <code>में</code>/<code>میں</code> → <uni>me4</uni>). Otherwise, <code>ं</code> and <code>ن</code> write the homorganic nasal consonant (e.g., <code>सिंधु</code>/<code>سندھو</code> → <uni>sinDqU</uni>, <code>गंगा</code>/<code>گنگا</code> → <uni>gAxgA2</uni>).',
+			'<strong>Vowels:</strong> In Devanagari, the inherent vowel <code>अ</code> is written as <uni>A</uni> only when pronounced and omitted when silent; in Urdu, normally unwritten short vowels are written out and initial carrier <code>ا</code> is omitted (e.g., <code>कमल</code>/<code>کمل</code> → <uni>kAmAl</uni>, <code>कमरा</code>/<code>کمرہ</code> → <uni>kAmrA2</uni>). Word-final Urdu <code>ہ</code> acts as a vowel marker rather than <uni>h</uni> unless pronounced (e.g., <code>कि</code>/<code>کہ</code> → <uni>ki</uni>, vs. <code>शाह</code>/<code>شاہ</code> → <uni>SA2h</uni>).',
 		],
 		tables: [
 			{
 				title: 'Consonants',
-				sourceLabel: 'Devanagari',
+				sourceLabel: 'Devanagari / Urdu',
 				items: [
-					['क', 'k'], ['ख', 'kq'], ['ग', 'g'], ['घ', 'gq'], ['ङ', 'x'],
-					['च', 'c'], ['छ', 'cq'], ['ज', 'j'], ['झ', 'jq'], ['ञ', 'N'],
-					['ट', 't'], ['ठ', 'tq'], ['ड', 'd'], ['ढ', 'dq'], ['ण', 'n1'],
-					['त', 'T'], ['थ', 'Tq'], ['द', 'D'], ['ध', 'Dq'], ['न', 'n'],
-					['प', 'p'], ['फ', 'pq'], ['ब', 'b'], ['भ', 'bq'], ['म', 'm'],
-					['य', 'y'], ['र', 'r'], ['ल', 'l'], ['व', 'w'],
-					['श', 'S'], ['ष', 's1'], ['स', 's'], ['ह', 'h'],
+					['क\nک', 'k'], ['ख\nکھ', 'kq'], ['ग\nگ', 'g'], ['घ\nگھ', 'gq'], ['ङ\nن', 'x'],
+					['च\nچ', 'c'], ['छ\nچھ', 'cq'], ['ज\nج', 'j'], ['झ\nجھ', 'jq'], ['ञ\nن', 'N'],
+					['ट\nٹ', 't'], ['ठ\nٹھ', 'tq'], ['ड\nڈ', 'd'], ['ढ\nڈھ', 'dq'], ['ण\nن', 'n1'],
+					['त\nت، ط', 'T'], ['थ\nتھ', 'Tq'], ['द\nد', 'D'], ['ध\nدھ', 'Dq'], ['न\nن', 'n'],
+					['प\nپ', 'p'], ['फ\nپھ', 'pq'], ['ब\nب', 'b'], ['भ\nبھ', 'bq'], ['म\nم', 'm'],
+					['य\nی', 'y'], ['र\nر', 'r'], ['ल\nل', 'l'], ['व\nو', 'w'],
+					['श\nش', 'S'], ['ष\nش', 's1'], ['स\nث، س، ص', 's'], ['ह\nہ، ح', 'h'],
 				],
 			},
 			{
 				title: 'Flaps & nuqta consonants',
-				sourceLabel: 'Devanagari',
+				sourceLabel: 'Devanagari / Urdu',
 				items: [
-					['ड़', 'd3'], ['ढ़', 'd3q'], ['क़', 'k1'], ['ख़', 'K'], ['ग़', 'G'], ['ज़', 'z'], ['झ़', 'Z'], ['फ़', 'f'],
+					['ड़\nڑ', 'd3'], ['ढ़\nڑھ', 'd3q'], ['क़\nق', 'k1'], ['ख़\nخ', 'K'], ['ग़\nغ', 'G'], ['ज़\nذ، ز، ض، ظ', 'z'], ['झ़\nژ', 'Z'], ['फ़\nف', 'f'],
 				],
 			},
 			{
 				title: 'Vowels & nasalization',
-				sourceLabel: 'Devanagari',
+				sourceLabel: 'Devanagari / Urdu',
 				items: [
-					['अ', 'A'], ['आ', 'A2'], ['इ', 'i'], ['ई', 'i2'], ['उ', 'U'], ['ऊ', 'U2'],
-					['ऋ', 'ri'], ['ए', 'e'], ['ऐ', 'a'], ['ओ', 'o'], ['औ', 'O'],
-					['ँ, ं\n(nasal)', '4', true],
+					['अ\nـَ', 'A'], ['आ\nا، آ', 'A2'], ['इ\nـِ', 'i'], ['ई\nی', 'i2'], ['उ\nـُ', 'U'], ['ऊ\nو', 'U2'],
+					['ऋ\nرِ', 'ri'], ['ए\nی، ے', 'e'], ['ऐ\nی، ے', 'a'], ['ओ\nو', 'o'], ['औ\nو', 'O'],
+					['ँ, ं\nں، ن\n(nasal)', '4', true],
 				],
 			},
 		],
-		sample: 'sAbqi2 mAnUs1yo4 ko gOrAw Or ADqikA2ro4 ke mA2mle me4 jAnmAjA2T swATAnTrATA2 Or sAmA2nTA2 prA2pT ha . Unhe4 bUDDqi Or AnTArA2TmA2 ki2 Den prA2pT ha Or pArAspAr Unhe4 bqA2i2cA2re ke bqA2w se bArTA2w kArnA2 cA2hie .',
-		original: 'सभी मनुष्यों को गौरव और अधिकारों के मामले में जन्मजात स्वतन्त्रता और समानता प्राप्त है। उन्हें बुद्धि और अन्तरात्मा की देन प्राप्त है और परस्पर उन्हें भाईचारे के भाव से बर्ताव करना चाहिए।',
+		samples: [
+			{
+				code: 'hi',
+				name: 'Hindi',
+				sample: 'sAbqi2 mAnUs1yo4 ko gOrAw Or ADqikA2ro4 ke mA2mle me4 jAnmAjA2T swATAnTrATA2 Or sAmA2nTA2 prA2pT ha . Unhe4 bUDDqi Or AnTArA2TmA2 ki2 Den prA2pT ha Or pArAspAr Unhe4 bqA2i2cA2re ke bqA2w se bArTA2w kArnA2 cA2hie .',
+				original: 'सभी मनुष्यों को गौरव और अधिकारों के मामले में जन्मजात स्वतन्त्रता और समानता प्राप्त है। उन्हें बुद्धि और अन्तरात्मा की देन प्राप्त है और परस्पर उन्हें भाईचारे के भाव से बर्ताव करना चाहिए।',
+			},
+			{
+				code: 'ur',
+				name: 'Urdu',
+				dir: 'rtl',
+				sample: 'TAmA2m insA2n A2zA2D Or hUk1U2k1 o izzAT ke eTbA2r se bArA2bAr paDA2 hUe ha4 . Unhe4 zAmi2r Or Ak1l wADi2AT hUi2 ha . is lie Unhe4 ek DU2sre ke sA2Tq bqA2i2 cA2re kA2 sUlU2k kArnA2 cA2hie .',
+				original: 'تمام انسان آزاد اور حقوق و عزت کے اعتبار سے برابر پیدا ہوئے ہیں۔ انہیں ضمیر اور عقل ودیعت ہوئی ہے۔ اس لیے انہیں ایک دوسرے کے ساتھ بھائی چارے کا سلوک کرنا چاہیے۔',
+			},
+		],
 	},
 	{
 		code: 'hu',
@@ -1420,8 +1436,16 @@ const SAMPLE_LANGUAGES = [
 	},
 ];
 
+const SAMPLE_ENTRIES = SAMPLE_LANGUAGES.flatMap(function (lang) {
+	return lang.samples
+		? lang.samples.map(function (s) { return { code: s.code, name: s.name, sample: s.sample }; })
+		: [{ code: lang.code, name: lang.name, sample: lang.sample }];
+}).sort(function (a, b) {
+	return a.name.localeCompare(b.name);
+});
+
 const SAMPLE_TEXTS = Object.fromEntries(
-	SAMPLE_LANGUAGES.map(function (lang) {
-		return [lang.code, lang.sample];
+	SAMPLE_ENTRIES.map(function (entry) {
+		return [entry.code, entry.sample];
 	})
 );

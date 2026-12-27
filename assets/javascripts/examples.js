@@ -225,29 +225,35 @@ document.addEventListener('DOMContentLoaded', function () {
 			section.appendChild(wrap);
 		});
 
-		const sampleTable = el('table', 'doc-examples');
+		const samples = lang.samples || [{ code: lang.code, dir: lang.dir, sample: lang.sample, original: lang.original }];
+		samples.forEach(function (s) {
+			if (s.name) {
+				section.appendChild(el('h5', 'ex-map-title', s.name));
+			}
+			const sampleTable = el('table', 'doc-examples');
 
-		const trKey = document.createElement('tr');
-		trKey.appendChild(el('th', null, 'Key'));
-		trKey.appendChild(el('td', 'example-key', lang.sample));
-		sampleTable.appendChild(trKey);
+			const trKey = document.createElement('tr');
+			trKey.appendChild(el('th', null, 'Key'));
+			trKey.appendChild(el('td', 'example-key', s.sample));
+			sampleTable.appendChild(trKey);
 
-		const trUni = document.createElement('tr');
-		trUni.appendChild(el('th', null, 'Uniscript'));
-		const tdUni = document.createElement('td');
-		tdUni.appendChild(el('span', 'uniscript doc-example', lang.sample));
-		trUni.appendChild(tdUni);
-		sampleTable.appendChild(trUni);
+			const trUni = document.createElement('tr');
+			trUni.appendChild(el('th', null, 'Uniscript'));
+			const tdUni = document.createElement('td');
+			tdUni.appendChild(el('span', 'uniscript doc-example', s.sample));
+			trUni.appendChild(tdUni);
+			sampleTable.appendChild(trUni);
 
-		const trOrig = document.createElement('tr');
-		trOrig.appendChild(el('th', null, 'Original'));
-		const tdOrig = el('td', lang.dir === 'rtl' ? 'example-orig example-orig-rtl' : 'example-orig', lang.original);
-		tdOrig.setAttribute('lang', lang.code);
-		if (lang.dir === 'rtl') tdOrig.setAttribute('dir', 'rtl');
-		trOrig.appendChild(tdOrig);
-		sampleTable.appendChild(trOrig);
+			const trOrig = document.createElement('tr');
+			trOrig.appendChild(el('th', null, 'Original'));
+			const tdOrig = el('td', s.dir === 'rtl' ? 'example-orig example-orig-rtl' : 'example-orig', s.original);
+			tdOrig.setAttribute('lang', s.code);
+			if (s.dir === 'rtl') tdOrig.setAttribute('dir', 'rtl');
+			trOrig.appendChild(tdOrig);
+			sampleTable.appendChild(trOrig);
 
-		section.appendChild(sampleTable);
+			section.appendChild(sampleTable);
+		});
 		containerEl.appendChild(section);
 	});
 
