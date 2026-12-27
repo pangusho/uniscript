@@ -541,7 +541,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'hi',
 		name: 'Hindustani',
 		notes: [
-			'This mapping covers both Hindi (Devanagari) and Urdu (Perso-Arabic).',
+			'This transcription covers both Hindi (Devanagari) and Urdu (Perso-Arabic).',
 			'<strong>Consonants:</strong> Dental stops are written as <uni>T</uni> and <uni>D</uni>, leaving <uni>t</uni> and <uni>d</uni> for retroflex stops, while <uni>q</uni> marks aspiration. Geminated consonants are doubled, including where Urdu omits tashdīd (e.g., <code>इज़्ज़त</code>/<code>عزت</code> → <uni>izzAT</uni>). The retroflex distinctions <code>ण</code> (<uni>n1</uni>) and <code>ष</code> (<uni>s1</uni>) occur in Sanskrit loans (spelled <code>ن</code> and <code>ش</code> in Urdu). Urdu’s silent or hiatus <code>ع</code> and <code>ء</code> are omitted, writing the resulting vowels directly (e.g., <code>बाद</code>/<code>بعد</code> → <uni>bA2D</uni>, <code>अक़्ल</code>/<code>عقل</code> → <uni>Ak1l</uni>, <code>भाई</code>/<code>بھائی</code> → <uni>bqA2i2</uni>).',
 			'<strong>Nasalization:</strong> Nasalized vowels are marked with <uni>4</uni> for Devanagari <code>ँ</code> or nasalizing <code>ं</code>, and for Urdu word-final <code>ں</code> or nasalizing <code>ن</code> (e.g., <code>आँख</code>/<code>آنکھ</code> → <uni>A24kq</uni>, <code>में</code>/<code>میں</code> → <uni>me4</uni>). Otherwise, <code>ं</code> and <code>ن</code> write the homorganic nasal consonant (e.g., <code>सिंधु</code>/<code>سندھو</code> → <uni>sinDqU</uni>, <code>गंगा</code>/<code>گنگا</code> → <uni>gAxgA2</uni>).',
 			'<strong>Vowels:</strong> In Devanagari, the inherent vowel <code>अ</code> is written as <uni>A</uni> only when pronounced and omitted when silent; in Urdu, normally unwritten short vowels are written out and initial carrier <code>ا</code> is omitted (e.g., <code>कमल</code>/<code>کمل</code> → <uni>kAmAl</uni>, <code>कमरा</code>/<code>کمرہ</code> → <uni>kAmrA2</uni>). Word-final Urdu <code>ہ</code> acts as a vowel marker rather than <uni>h</uni> unless pronounced (e.g., <code>कि</code>/<code>کہ</code> → <uni>ki</uni>, vs. <code>शाह</code>/<code>شاہ</code> → <uni>SA2h</uni>).',
@@ -722,7 +722,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'id',
 		name: 'Malay',
 		notes: [
-			'This mapping covers both Indonesian and Malay.',
+			'This transcription covers both Indonesian and Malaysian Malay.',
 			'<strong>Glottal stops:</strong> The glottal stop /ʔ/ is written as <uni>q</uni> at the start of vowel-initial words (e.g., <code>orang</code> → <uni>qOrAx</uni>, <code>ibu</code> → <uni>qibU</uni>), kept after prefixes such as <code>di-</code> so the preceding vowel does not glide into the next (e.g., <code>diambil</code> → <uni>diqAmbil</uni>), and written between two different vowels that do not glide together (e.g., <code>soal</code> → <uni>sOqAl</uni>, <code>daerah</code> → <uni>dAqerAh</uni>). Suffixes such as <code>-an</code> and <code>-i</code> never take <uni>q</uni>: they glide after a different vowel (e.g., <code>temui</code> → <uni>tEmUi</uni>), and also omit <uni>q</uni> after an identical vowel to stay uniform (e.g., <code>bacaan</code> → <uni>bAcAAn</uni>).',
 			'<strong>Syllable-final k:</strong> Assigned by etymology—write <uni>q</uni> when it comes from Arabic <code>ع</code> or <code>ء</code> (e.g., <code>rakyat</code> → <uni>rAqyAt</uni>, <code>mukmin</code> → <uni>mUqmin</uni>) or never had a <code>-k</code> etymologically (e.g., <code>nenek</code> → <uni>neneq</uni>, from Proto-Malayic <code>*niniʔ</code>; <code>tidak</code> → <uni>tidAq</uni>, from <code>ti-</code> + <code>ada</code>). Keep <uni>k</uni> when it comes from Western or Sanskrit <code>-k</code> (e.g., <code>klinik</code> → <uni>klinik</uni>, <code>bakti</code> → <uni>bAkti</uni>), Arabic <code>ك</code> or <code>ق</code> (e.g., <code>hak</code> → <uni>hAk</uni>), or a historical <code>-k</code> (e.g., <code>anak</code> → <uni>qAnAk</uni>, from Proto-Austronesian <code>*aNak</code>).',
 			'<strong>Diphthongs:</strong> Diphthongs are distinguished from two-syllable vowel sequences: diphthongs use <uni>y</uni> or <uni>w</uni> (e.g., <code>pantai</code> → <uni>pAntAy</uni>, <code>pulau</code> → <uni>pUlAw</uni>), whereas two-syllable sequences are written with two separate vowels (e.g., <code>baik</code> → <uni>bAik</uni>, <code>laut</code> → <uni>lAUt</uni>).',
@@ -907,34 +907,50 @@ const SAMPLE_LANGUAGES = [
 	{
 		code: 'fa',
 		name: 'Persian',
-		dir: 'rtl',
 		notes: [
-			'This transcription covers Iranian Persian, Dari, and Tajik with all 32 letters grouped by sound, keeping <code>غ</code> (<uni>G</uni>) distinct from <code>ق</code> (<uni>G3</uni>; e.g., <code>غذا</code> → <uni>GazA</uni>, <code>قضا</code> → <uni>G3azA</uni>). Short vowels and the ezāfe (<code>-e</code>/<code>-ye</code>; e.g., <code>کتاب من</code> → <uni>ketAbe man</uni>, <code>هوای گرم</code> → <uni>hawAye garm</uni>) are written out, following conservative vowel forms where varieties differ (e.g., <code>به</code> → <uni>ba</uni>, <code>همه</code> → <uni>hama</uni>, <code>یک</code> → <uni>yak</uni>, <code>میدان</code> → <uni>maydAn</uni>). Vowel-initial words—and vowel-initial stems after prefixes such as <code>می‌</code>—begin with <uni>q</uni> (e.g., <code>آب</code> → <uni>qAb</uni>, <code>می‌آید</code> → <uni>me2qAyad</uni>). Geminated consonants (tashdīd) are doubled (e.g., <code>حیثیت</code> → <uni>haysiyyat</uni>, <code>معلم</code> → <uni>mOqallem</uni>).',
-			'The eight-vowel table preserves long <code>ē</code> (<uni>e2</uni>; e.g., <code>شیر</code> “lion” → <uni>Se2r</uni>) and <code>ō</code> (<uni>O2</uni>; e.g., <code>روز</code> → <uni>rO2z</uni>). Iranian Persian merges <uni>e2</uni> with <uni>i</uni> and <uni>O2</uni> with <uni>U</uni>; Tajik merges <uni>e</uni> with <uni>i</uni> (<code>и</code>) and <uni>O</uni> with <uni>U</uni> (<code>у</code>), keeping <uni>e2</uni> (<code>е</code>/<code>э</code>) and <uni>O2</uni> (<code>ӯ</code>).',
+			'This transcription covers Iranian Persian, Dari, and Tajik.',
+			'<strong>Consonants:</strong> All 32 Perso-Arabic letters and their Tajik Cyrillic counterparts are grouped by sound, keeping <code>غ</code>/<code>ғ</code> (<uni>G</uni>) distinct from <code>ق</code>/<code>қ</code> (<uni>G3</uni>; e.g., <code>غالب</code>/<code>ғолиб</code> → <uni>GAlIb</uni>, <code>قالب</code>/<code>қолиб</code> → <uni>G3AlIb</uni>). Vowel-initial words—and vowel-initial stems after prefixes such as <code>می‌</code>/<code>ме-</code>—begin with <uni>q</uni> (e.g., <code>آب</code>/<code>об</code> → <uni>qAb</uni>, <code>می‌آید</code>/<code>меояд</code> → <uni>meqAyad</uni>). Geminated consonants (tashdīd) are doubled (e.g., <code>ملت</code>/<code>миллат</code> → <uni>mIllat</uni>).',
+			'<strong>Short vowels:</strong> Short vowels (<uni>a</uni>, <uni>I</uni>, <uni>u</uni>) and the ezāfe (<uni>I</uni>/<uni>yI</uni>, Tajik <code>-и</code>; e.g., <code>کتاب من</code>/<code>китоби ман</code> → <uni>kItAbI man</uni>, <code>هوای گرم</code>/<code>ҳавои гарм</code> → <uni>hawAyI garm</uni>) are written out, following conservative vowel forms where varieties differ (e.g., <code>به</code>/<code>ба</code> → <uni>ba</uni>, <code>همه</code>/<code>ҳама</code> → <uni>hama</uni>, <code>یک</code>/<code>як</code> → <uni>yak</uni>, <code>میدان</code>/<code>майдон</code> → <uni>maydAn</uni>).',
+			'<strong>Long vowels:</strong> The eight-vowel table preserves all five long vowels in Dari: <code>ā</code> (<code>کار</code>/<code>кор</code> → <uni>kAr</uni>), <code>ē</code> (<code>شیر</code>/<code>шер</code> “lion” → <uni>Ser</uni>), <code>ī</code> (<code>شیر</code>/<code>шир</code> “milk” → <uni>Sir</uni>), <code>ō</code> (<code>روز</code>/<code>рӯз</code> → <uni>rOz</uni>), and <code>ū</code> (<code>نور</code>/<code>нур</code> → <uni>nUr</uni>). Iranian Persian merges <uni>e</uni> with <uni>i</uni> and <uni>O</uni> with <uni>U</uni>; Tajik merges <uni>I</uni> with <uni>i</uni> (<code>и</code>) and <uni>u</uni> with <uni>U</uni> (<code>у</code>), keeping <uni>e</uni> (<code>е</code>/<code>э</code>) and <uni>O</uni> (<code>ӯ</code>).',
+			'<strong>Tajik orthography:</strong> In Tajik Cyrillic, <code>ъ</code> marks medial or final <uni>q</uni> (initial and post-prefix <uni>q</uni> are unwritten), <code>ӣ</code> marks word-final stressed <uni>i</uni>, the enclitic conjunction <code>-у</code> (“and”) is written as <uni>u</uni>, and iotated letters expand as <code>е</code> → <uni>ye</uni> (initially or after a vowel or <code>ъ</code>), <code>ё</code> → <uni>yA</uni>, <code>ю</code> → <uni>yu</uni>/<uni>yU</uni>, and <code>я</code> → <uni>ya</uni> (e.g., <code>дунё</code> → <uni>dunyA</uni>).',
 		],
 		tables: [
 			{
 				title: 'Consonants',
-				sourceLabel: 'Persian',
+				sourceLabel: 'Persian / Tajik',
 				items: [
-					['ا، آ، ء، ع', 'q'], ['ب', 'b'], ['پ', 'p'], ['ت، ط', 't'], ['ث، س، ص', 's'],
-					['ج', 'j'], ['چ', 'c'], ['ح، ه', 'h'], ['خ', 'K'], ['د', 'd'],
-					['ذ، ز، ض، ظ', 'z'], ['ر', 'r'], ['ژ', 'Z'], ['ش', 'S'], ['غ', 'G'],
-					['ف', 'f'], ['ق', 'G3'], ['ک', 'k'], ['گ', 'g'], ['ل', 'l'],
-					['م', 'm'], ['ن', 'n'], ['و', 'w'], ['ی', 'y'],
+					['ا، آ، ء، ع\nъ', 'q'], ['ب\nб', 'b'], ['پ\nп', 'p'], ['ت، ط\nт', 't'], ['ث، س، ص\nс', 's'],
+					['ج\nҷ', 'j'], ['چ\nч', 'c'], ['ح، ه\nҳ', 'h'], ['خ\nх', 'K'], ['د\nд', 'd'],
+					['ذ، ز، ض، ظ\nз', 'z'], ['ر\nр', 'r'], ['ژ\nж', 'Z'], ['ش\nш', 'S'], ['غ\nғ', 'G'],
+					['ف\nф', 'f'], ['ق\nқ', 'G3'], ['ک\nк', 'k'], ['گ\nг', 'g'], ['ل\nл', 'l'],
+					['م\nм', 'm'], ['ن\nн', 'n'], ['و\nв', 'w'], ['ی\nй', 'y'],
 				],
 			},
 			{
 				title: 'Vowels',
-				sourceLabel: 'Vowel / IPA',
+				sourceLabel: 'Vowel / Persian / Tajik',
 				items: [
-					['a\n/a, æ/', 'a'], ['ā\n/ɑː, ɒː, ɔ/', 'A'], ['e\n/e, ɪ, i/', 'e'], ['ē\n/eː/', 'e2'],
-					['ī\n/iː/', 'i'], ['o\n/o, ʊ, u/', 'O'], ['ō\n/oː, ɵ/', 'O2'], ['ū\n/uː/', 'U'],
+					['a\nـَ\nа', 'a'], ['i\nـِ\nи', 'I'], ['u\nـُ\nу', 'u'],
+					['ā\nا، آ\nо', 'A'], ['ē\nی\nе, э', 'e'], ['ī\nی\nи, ӣ', 'i'],
+					['ō\nو\nӯ', 'O'], ['ū\nو\nу', 'U'],
 				],
 			},
 		],
-		sample: 'tamAme qafrAde baSar qAzAd ba dOnyA me2qAyand wa qaz lehAze haysiyyat wa hOG3UG3 bA ham barAbarand . hama dArAye qaG3l wa wejdAn me2bASand wa bAyad nesbat ba yakdigar bA rUhe barAdari raftAr kOnand .',
-		original: 'تمام افراد بشر آزاد به دنیا می‌آیند و از لحاظ حیثیت و حقوق با هم برابرند. همه دارای عقل و وجدان می‌باشند و باید نسبت به یکدیگر با روح برادری رفتار کنند.',
+		samples: [
+			{
+				code: 'fa',
+				name: 'Persian',
+				dir: 'rtl',
+				sample: 'tamAmI qafrAdI baSar qAzAd ba dunyA meqAyand wa qaz lIhAzI haysiyyat wa huG3UG3 bA ham barAbarand . hama dArAyI qaG3l wa wIjdAn mebASand wa bAyad nIsbat ba yakdigar bA rUhI barAdari raftAr kunand .',
+				original: 'تمام افراد بشر آزاد به دنیا می‌آیند و از لحاظ حیثیت و حقوق با هم برابرند. همه دارای عقل و وجدان می‌باشند و باید نسبت به یکدیگر با روح برادری رفتار کنند.',
+			},
+			{
+				code: 'tg',
+				name: 'Tajik',
+				sample: 'tamAmI qAdamAn qAzAd wa qaz lIhAzI Sarafu huG3UG3 ba ham barAbar ba dunyA meqAyand . qAnhA sAhIbI qaG3lu wIjdAnand wa bAyad bA yakdigar munAsIbatI barAdarAna dASta bASand .',
+				original: 'Тамоми одамон озод ва аз лиҳози шарафу ҳуқуқ ба ҳам баробар ба дунё меоянд. Онҳо соҳиби ақлу виҷдонанд ва бояд бо якдигар муносибати бародарона дошта бошанд.',
+			},
+		],
 	},
 	{
 		code: 'pl',
