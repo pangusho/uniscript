@@ -988,20 +988,22 @@ const SAMPLE_LANGUAGES = [
 		name: 'Portuguese',
 		notes: [
 			'This mapping stays close to Portuguese orthography so it works for both Brazilian and European Portuguese.',
-			'<strong>Consonants:</strong> <code>t</code>, <code>d</code>, <code>l</code>, and coda <code>r</code> and <code>s</code> are kept phonemic. Silent <code>h</code> is omitted, and <code>ch</code> and <code>x</code> (/ʃ/) are kept distinct as <uni>c</uni> and <uni>S</uni> (while <code>x</code> for /ks/ is written as <uni>ks</uni>). The strong (velar/uvular) /ʁ/—word-initial <code>r</code>, intervocalic <code>rr</code>, and <code>r</code> after <code>l</code>, <code>n</code>, or <code>s</code>—is written as <uni>G</uni> (e.g., <code>razão</code> → <uni>GAzA14O</uni>, <code>carro</code> → <uni>kA3GO</uni>, <code>honra</code> → <uni>O14GA</uni>), while <uni>r</uni> is used elsewhere (including syllable-final <code>r</code>, which varies between /ɾ/ and /ʁ/ across dialects), and <uni>y</uni> is reserved for <code>lh</code> (/ʎ/).',
+			'<strong>Consonants:</strong> <code>t</code>, <code>d</code>, <code>l</code>, and coda <code>r</code>, <code>s</code>, and <code>z</code> are kept phonemic. Silent <code>h</code> is omitted, <code>x</code> for /ks/ is written as <uni>ks</uni>, and <uni>y</uni> is reserved for <code>lh</code> (/ʎ/). The strong (velar/uvular) /ʁ/—word-initial <code>r</code>, intervocalic <code>rr</code>, and <code>r</code> after <code>l</code>, <code>n</code>, or <code>s</code>—is written as <uni>G</uni> (e.g., <code>razão</code> → <uni>GADA14O</uni>, <code>carro</code> → <uni>kA3GO</uni>, <code>honra</code> → <uni>O14GA</uni>), while <uni>r</uni> is used elsewhere (including syllable-final <code>r</code>, which varies between /ɾ/ and /ʁ/ across dialects).',
+			'<strong>Affricates:</strong> Historical affricates are kept distinct from their corresponding fricatives: <code>ch</code> takes <uni>c</uni> rather than <uni>S</uni> (for <code>x</code>); soft <code>c</code>, <code>ç</code>, and <code>sc</code>/<code>sç</code>/<code>xc</code> (for /s/) take <uni>T</uni> rather than <uni>s</uni>; and <code>z</code> takes <uni>D</uni> rather than <uni>z</uni>, including word-finally (e.g., <code>chá</code>/<code>xá</code> → <uni>cA3</uni>/<uni>SA3</uni>, <code>cem</code>/<code>sem</code> → <uni>Te4</uni>/<uni>se4</uni>, <code>paço</code>/<code>passo</code> → <uni>pA3TO</uni>/<uni>pA3sO</uni>, <code>cozer</code>/<code>coser</code> → <uni>kODe1r</uni>/<uni>kOze1r</uni>, <code>paz</code> → <uni>pAD</uni>).',
 			'<strong>Vowels:</strong> Vowels follow spelling rather than unstressed reduction, so final <code>o</code> and <code>e</code> stay <uni>O</uni> and <uni>e</uni>, <code>ão</code> is written as <uni>A4O</uni> (e.g., <code>são</code> → <uni>sA4O</uni>), and <code>em</code> is written as <uni>e4</uni> (e.g., <code>devem</code> → <uni>de3ve4</uni>).',
-			'<strong>Stress:</strong> On polysyllabic words, stress is marked with <uni>1</uni> for high/closed oral vowels (<code>â, ê, ô, í, ú</code>; e.g., <code>todos</code> → <uni>tO1dOs</uni>, <code>humanos</code> → <uni>UmA1nOs</uni>, <code>avô</code> → <uni>AvO1</uni>) and <uni>3</uni> for low/open oral vowels (<code>á, é, ó</code>; e.g., <code>avó</code> → <uni>AvO3</uni>, <code>casa</code> → <uni>kA3zA</uni>), even when unaccented in Portuguese. Stressed nasal vowels are written with <uni>1</uni> in addition to <uni>4</uni> (e.g., <code>razão</code> → <uni>GAzA14O</uni>, <code>tempo</code> → <uni>te14pO</uni>). Monosyllables are marked with <uni>1</uni> or <uni>3</uni> only when written with an acute or circumflex accent in Portuguese (e.g., <code>é</code> → <uni>e3</uni>, <code>nós</code> → <uni>nO3s</uni>, <code>pôs</code> → <uni>pO1s</uni>, <code>têm</code> → <uni>te14</uni>).',
+			'<strong>Stress:</strong> On polysyllabic words, stress is marked with <uni>1</uni> for high/closed oral vowels (<code>â, ê, ô, í, ú</code>; e.g., <code>todos</code> → <uni>tO1dOs</uni>, <code>humanos</code> → <uni>UmA1nOs</uni>, <code>avô</code> → <uni>AvO1</uni>) and <uni>3</uni> for low/open oral vowels (<code>á, é, ó</code>; e.g., <code>avó</code> → <uni>AvO3</uni>, <code>casa</code> → <uni>kA3zA</uni>), even when unaccented in Portuguese. Stressed nasal vowels are written with <uni>1</uni> in addition to <uni>4</uni> (e.g., <code>razão</code> → <uni>GADA14O</uni>, <code>tempo</code> → <uni>te14pO</uni>). Monosyllables are marked with <uni>1</uni> or <uni>3</uni> only when written with an acute or circumflex accent in Portuguese (e.g., <code>é</code> → <uni>e3</uni>, <code>nós</code> → <uni>nO3s</uni>, <code>pôs</code> → <uni>pO1s</uni>, <code>têm</code> → <uni>te14</uni>).',
 		],
 		tables: [
 			{
 				title: 'Consonants',
 				sourceLabel: 'Portuguese / IPA',
 				items: [
-					['b\n/b/', 'b'], ['c, qu\n/k/', 'k'], ['c, ç, s, ss,\nsc, x\n/s/', 's'], ['ch\n/ʃ/', 'c'],
+					['b\n/b/', 'b'], ['c, qu\n/k/', 'k'], ['c, ç, sc\n/s/', 'T'], ['ch\n/ʃ/', 'c'],
 					['d\n/d/', 'd'], ['f\n/f/', 'f'], ['g, gu\n/ɡ/', 'g'], ['g, j\n/ʒ/', 'Z'],
 					['l\n/l/', 'l'], ['lh\n/ʎ/', 'y'], ['m\n/m/', 'm'], ['n\n/n/', 'n'],
 					['nh\n/ɲ/', 'N'], ['p\n/p/', 'p'], ['r\n/ɾ/', 'r'], ['r, rr\n/ʁ/', 'G'],
-					['s, z, x\n/z/', 'z'], ['t\n/t/', 't'], ['v\n/v/', 'v'], ['x\n/ʃ/', 'S'],
+					['s, ss, x\n/s/', 's'], ['s, x\n/z/', 'z'], ['t\n/t/', 't'], ['v\n/v/', 'v'],
+					['x\n/ʃ/', 'S'], ['z\n/z/', 'D'],
 				],
 			},
 			{
@@ -1015,7 +1017,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'tO1dOs Os se1res UmA1nOs nA3se4 li1vres e igUA3is e4 dignidA3de e dire1itOs . sA4O dOtA3dOs de GAzA14O e kO4sie14siA e de3ve4 AZi1r e4 GelAsA14O U4s AOs O1UtrOs kO4 espi1ritO de frAternidA3de .',
+		sample: 'tO1dOs Os se1res UmA1nOs nA3Te4 li1vres e igUA3is e4 dignidA3de e dire1itOs . sA4O dOtA3dOs de GADA14O e kO4Tie14TiA e de3ve4 AZi1r e4 GelATA14O U4s AOs O1UtrOs kO4 espi1ritO de frAternidA3de .',
 		original: 'Todos os seres humanos nascem livres e iguais em dignidade e direitos. São dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade.',
 	},
 	{
