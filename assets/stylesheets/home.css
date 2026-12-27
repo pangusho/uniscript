@@ -96,6 +96,42 @@
 	margin-top: 5px;
 }
 
+#language-menu {
+	right: 0;
+	left: auto;
+	width: 420px;
+	column-count: 3;
+	column-gap: 0;
+	column-rule: 1px solid #eee;
+	box-sizing: border-box;
+}
+
+#language-menu > li {
+	break-inside: avoid;
+	-webkit-column-break-inside: avoid;
+}
+
+#language-menu > li > a {
+	padding: 3px 16px;
+}
+
+@media (max-width: 540px) {
+	#language-menu {
+		width: 280px;
+		column-count: 2;
+	}
+}
+
+@media (max-width: 340px) {
+	#language-menu {
+		width: auto;
+		min-width: 160px;
+		column-count: 1;
+		max-height: 60vh;
+		overflow-y: auto;
+	}
+}
+
 #textarea-output {
 	margin: 0px auto;
 	border: 1px solid black;

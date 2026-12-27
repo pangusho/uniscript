@@ -1438,8 +1438,8 @@ const SAMPLE_LANGUAGES = [
 
 const SAMPLE_ENTRIES = SAMPLE_LANGUAGES.flatMap(function (lang) {
 	return lang.samples
-		? lang.samples.map(function (s) { return { code: s.code, name: s.name, sample: s.sample }; })
-		: [{ code: lang.code, name: lang.name, sample: lang.sample }];
+		? lang.samples.map(function (s) { return { code: s.code, name: s.name, section: lang.code, sample: s.sample }; })
+		: [{ code: lang.code, name: lang.name, section: lang.code, sample: lang.sample }];
 }).sort(function (a, b) {
 	return a.name.localeCompare(b.name);
 });

@@ -185,11 +185,13 @@ document.addEventListener('DOMContentLoaded', function () {
 		});
 	}
 
-	SAMPLE_LANGUAGES.forEach(function (lang) {
-		const link = el('a', 'lang-index-link', lang.name);
-		link.href = '#' + lang.code;
+	SAMPLE_ENTRIES.forEach(function (entry) {
+		const link = el('a', 'lang-index-link', entry.name);
+		link.href = '#' + entry.section;
 		indexEl.appendChild(link);
+	});
 
+	SAMPLE_LANGUAGES.forEach(function (lang) {
 		const section = el('section', 'example-section');
 		section.id = lang.code;
 
