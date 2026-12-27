@@ -626,39 +626,6 @@ const SAMPLE_LANGUAGES = [
 		original: 'Minden emberi lény szabadon születik és egyenlő méltósága és joga van. Az emberek, ésszel és lelkiismerettel bírván, egymással szemben testvéri szellemben kell hogy viseltessenek.',
 	},
 	{
-		code: 'id',
-		name: 'Indonesian',
-		notes: [
-			'<strong>Glottal stops:</strong> The glottal stop /ʔ/ is written as <uni>q</uni> at the start of vowel-initial words (e.g., <code>orang</code> → <uni>qOrAx</uni>, <code>ibu</code> → <uni>qibU</uni>), kept after prefixes such as <code>di-</code> so the preceding vowel does not glide into the next (e.g., <code>diambil</code> → <uni>diqAmbil</uni>), and written between two different vowels that do not glide together (e.g., <code>soal</code> → <uni>sOqAl</uni>, <code>daerah</code> → <uni>dAqerAh</uni>). Suffixes such as <code>-an</code> and <code>-i</code> never take <uni>q</uni>: they glide after a different vowel (e.g., <code>temui</code> → <uni>tEmUi</uni>), and also omit <uni>q</uni> after an identical vowel to stay uniform (e.g., <code>cobaan</code> → <uni>cObAAn</uni>).',
-			'<strong>Syllable-final k:</strong> Assigned by etymology—write <uni>q</uni> when it comes from Arabic <code>ع</code> or <code>ء</code> (e.g., <code>rakyat</code> → <uni>rAqyAt</uni>, <code>mukmin</code> → <uni>mUqmin</uni>) or never had a <code>-k</code> etymologically (e.g., <code>bapak</code> → <uni>bApAq</uni>, from Kawi <code>bapa</code>; <code>tidak</code> → <uni>tidAq</uni>, from <code>ti-</code> + <code>ada</code>). Keep <uni>k</uni> when it comes from Western or Sanskrit <code>-k</code> (e.g., <code>klinik</code> → <uni>klinik</uni>, <code>bakti</code> → <uni>bAkti</uni>), Arabic <code>ك</code> or <code>ق</code> (e.g., <code>hak</code> → <uni>hAk</uni>), or a historical <code>-k</code> (e.g., <code>anak</code> → <uni>qAnAk</uni>, from Proto-Austronesian <code>*aNak</code>).',
-			'<strong>Diphthongs:</strong> Diphthongs are distinguished from two-syllable vowel sequences: diphthongs use <uni>y</uni> or <uni>w</uni> (e.g., <code>pantai</code> → <uni>pAntAy</uni>, <code>pulau</code> → <uni>pUlAw</uni>), whereas two-syllable sequences are written with two separate vowels (e.g., <code>baik</code> → <uni>bAik</uni>, <code>laut</code> → <uni>lAUt</uni>).',
-			'<strong>Others:</strong> Before <code>c</code> and <code>j</code>, <code>n</code> is written as <uni>N</uni> (e.g., <code>kunci</code> → <uni>kUNci</uni>, <code>panjang</code> → <uni>pANjAx</uni>).',
-		],
-		tables: [
-			{
-				title: 'Consonants',
-				sourceLabel: 'Indonesian / IPA',
-				items: [
-					['b', 'b'], ['c', 'c'], ['d', 'd'], ['f, v', 'f'], ['g', 'g'],
-					['h', 'h'], ['j', 'j'], ['k', 'k'], ['kh', 'K'], ['l', 'l'],
-					['m', 'm'], ['n', 'n'], ['ng', 'x'], ['ny', 'N'], ['p', 'p'],
-					['r', 'r'], ['s', 's'], ['sy', 'S'], ['t', 't'], ['w', 'w'],
-					['y', 'y'], ['z', 'z'], ['ʼ /ʔ/', 'q'],
-				],
-			},
-			{
-				title: 'Vowels & diphthongs',
-				sourceLabel: 'Indonesian / IPA',
-				items: [
-					['a', 'A'], ['e /e, ɛ/', 'e'], ['e /ə/', 'E'], ['i', 'i'],
-					['o', 'O'], ['u', 'U'], ['ai', 'Ay'], ['au', 'Aw'], ['oi', 'Oy'],
-				],
-			},
-		],
-		sample: 'sEmUA qOrAx dilAhirkAn mErdekA dAn mEmpUNAi mArtAbAt dAn hAk-hAk yAx sAmA . mErekA dikArUniAi qAkAl dAn hAti nUrAni dAn hEndAkNA bErgAUl sAtU sAmA lAin dAlAm sEmAxAt pErsAwdArAAn .',
-		original: 'Semua orang dilahirkan merdeka dan mempunyai martabat dan hak-hak yang sama. Mereka dikaruniai akal dan hati nurani dan hendaknya bergaul satu sama lain dalam semangat persaudaraan.',
-	},
-	{
 		code: 'it',
 		name: 'Italian',
 		notes: [
@@ -750,6 +717,52 @@ const SAMPLE_LANGUAGES = [
 		],
 		sample: 'mOdIn ingAnIn taEnAl ddabUtE DAyUlOUmyE gI DOnEmgwA gwEnlie issE dOxdIxhAdA . ingAnIn TEnbUDEgIlO isExgwA yAxsimIl bUyEbAdAssImyE sElO hyExDeawi DExsinIlO haxdOxhAyEyA hAndA .',
 		original: '모든 인간은 태어날 때부터 자유로우며 그 존엄과 권리에 있어 동등하다. 인간은 천부적으로 이성과 양심을 부여받았으며 서로 형제애의 정신으로 행동하여야 한다.',
+	},
+	{
+		code: 'id',
+		name: 'Malay',
+		notes: [
+			'This mapping covers both Indonesian and Malay.',
+			'<strong>Glottal stops:</strong> The glottal stop /ʔ/ is written as <uni>q</uni> at the start of vowel-initial words (e.g., <code>orang</code> → <uni>qOrAx</uni>, <code>ibu</code> → <uni>qibU</uni>), kept after prefixes such as <code>di-</code> so the preceding vowel does not glide into the next (e.g., <code>diambil</code> → <uni>diqAmbil</uni>), and written between two different vowels that do not glide together (e.g., <code>soal</code> → <uni>sOqAl</uni>, <code>daerah</code> → <uni>dAqerAh</uni>). Suffixes such as <code>-an</code> and <code>-i</code> never take <uni>q</uni>: they glide after a different vowel (e.g., <code>temui</code> → <uni>tEmUi</uni>), and also omit <uni>q</uni> after an identical vowel to stay uniform (e.g., <code>bacaan</code> → <uni>bAcAAn</uni>).',
+			'<strong>Syllable-final k:</strong> Assigned by etymology—write <uni>q</uni> when it comes from Arabic <code>ع</code> or <code>ء</code> (e.g., <code>rakyat</code> → <uni>rAqyAt</uni>, <code>mukmin</code> → <uni>mUqmin</uni>) or never had a <code>-k</code> etymologically (e.g., <code>nenek</code> → <uni>neneq</uni>, from Proto-Malayic <code>*niniʔ</code>; <code>tidak</code> → <uni>tidAq</uni>, from <code>ti-</code> + <code>ada</code>). Keep <uni>k</uni> when it comes from Western or Sanskrit <code>-k</code> (e.g., <code>klinik</code> → <uni>klinik</uni>, <code>bakti</code> → <uni>bAkti</uni>), Arabic <code>ك</code> or <code>ق</code> (e.g., <code>hak</code> → <uni>hAk</uni>), or a historical <code>-k</code> (e.g., <code>anak</code> → <uni>qAnAk</uni>, from Proto-Austronesian <code>*aNak</code>).',
+			'<strong>Diphthongs:</strong> Diphthongs are distinguished from two-syllable vowel sequences: diphthongs use <uni>y</uni> or <uni>w</uni> (e.g., <code>pantai</code> → <uni>pAntAy</uni>, <code>pulau</code> → <uni>pUlAw</uni>), whereas two-syllable sequences are written with two separate vowels (e.g., <code>baik</code> → <uni>bAik</uni>, <code>laut</code> → <uni>lAUt</uni>).',
+			'<strong>Others:</strong> Before <code>c</code> and <code>j</code>, <code>n</code> is written as <uni>N</uni> (e.g., <code>kunci</code> → <uni>kUNci</uni>, <code>panjang</code> → <uni>pANjAx</uni>). Loanword <code>v</code> is written as <uni>f</uni> in Indonesian, but <uni>v</uni> in Malay. Final <code>a</code> and <code>r</code> stay <uni>A</uni> and <uni>r</uni> rather than reflecting Johor-Riau vowel reduction or <code>r</code>-dropping.',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Malay / IPA',
+				items: [
+					['b', 'b'], ['c', 'c'], ['d', 'd'], ['f, v', 'f'], ['g', 'g'],
+					['gh', 'G'], ['h', 'h'], ['j', 'j'], ['k', 'k'], ['kh', 'K'],
+					['l', 'l'], ['m', 'm'], ['n', 'n'], ['ng', 'x'], ['ny', 'N'],
+					['p', 'p'], ['r', 'r'], ['s', 's'], ['sy', 'S'], ['t', 't'],
+					['v', 'v'], ['w', 'w'], ['y', 'y'], ['z', 'z'], ['ʼ /ʔ/', 'q'],
+				],
+			},
+			{
+				title: 'Vowels & diphthongs',
+				sourceLabel: 'Malay / IPA',
+				items: [
+					['a', 'A'], ['e /e, ɛ/', 'e'], ['e /ə/', 'E'], ['i', 'i'],
+					['o', 'O'], ['u', 'U'], ['ai', 'Ay'], ['au', 'Aw'], ['oi', 'Oy'],
+				],
+			},
+		],
+		samples: [
+			{
+				code: 'id',
+				name: 'Indonesian',
+				sample: 'sEmUA qOrAx dilAhirkAn mErdekA dAn mEmpUNAi mArtAbAt dAn hAk-hAk yAx sAmA . mErekA dikArUniAi qAkAl dAn hAti nUrAni dAn hEndAkNA bErgAUl sAtU sAmA lAin dAlAm sEmAxAt pErsAwdArAAn .',
+				original: 'Semua orang dilahirkan merdeka dan mempunyai martabat dan hak-hak yang sama. Mereka dikaruniai akal dan hati nurani dan hendaknya bergaul satu sama lain dalam semangat persaudaraan.',
+			},
+			{
+				code: 'ms',
+				name: 'Malay',
+				sample: 'sEmUA mAnUsiA dilAhirkAn bebAs dAn sAmArAtA dAri sEgi kEmUliAAn dAn hAk-hAk . mErekA mEmpUNAi pEmikirAn dAn pErAsAAn hAti dAn hEndAklAh bErtindAk di qAntArA sAtU sAmA lAin dExAn sEmAxAt pErsAwdArAAn .',
+				original: 'Semua manusia dilahirkan bebas dan samarata dari segi kemuliaan dan hak-hak. Mereka mempunyai pemikiran dan perasaan hati dan hendaklah bertindak di antara satu sama lain dengan semangat persaudaraan.',
+			},
+		],
 	},
 	{
 		code: 'zh',
