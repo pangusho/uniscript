@@ -118,7 +118,7 @@ const SAMPLE_LANGUAGES = [
 				items: [
 					['ক', 'k'], ['খ', 'kq'], ['গ', 'g'], ['ঘ', 'gq'], ['ঙ, ং', 'x'],
 					['চ', 'c'], ['ছ', 'cq'], ['জ, য', 'j'], ['ঝ', 'jq'],
-					['ট', 't'], ['ঠ', 'tq'], ['ড', 'd'], ['ঢ', 'dq'], ['ড়', 'd4'], ['ঢ়', 'd4q'],
+					['ট', 't'], ['ঠ', 'tq'], ['ড', 'd'], ['ঢ', 'dq'], ['ড়', 'd3'], ['ঢ়', 'd3q'],
 					['ত, ৎ', 'T'], ['থ', 'Tq'], ['দ', 'D'], ['ধ', 'Dq'], ['ন, ণ, ঞ', 'n'],
 					['প', 'p'], ['ফ', 'pq'], ['ব', 'b'], ['ভ', 'bq'], ['ম', 'm'],
 					['য়', 'y'], ['র', 'r'], ['ল', 'l'], ['শ, ষ, স\n/ʃ/', 'S'], ['স, শ, ষ\n/s/', 's'], ['হ', 'h'],
@@ -141,7 +141,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'my',
 		name: 'Burmese',
 		notes: [
-			'This mapping follows Burmese spelling across dialects.',
+			'This transcription follows Burmese spelling across dialects.',
 			'<strong>Consonants:</strong> Underlying consonants are kept without voicing sandhi (e.g., <code>မီးပူ</code> /míbù/ → <uni>mi1bU</uni>), and vowel-initial syllables begin with <uni>q</uni> (<code>အ</code>). The distinction between <code>ယ</code> (<uni>y</uni>) and <code>ရ</code> (<uni>r</uni>) is maintained both initially and as medials (e.g., <code>ယာ</code>/<code>ရာ</code> → <uni>yA</uni>/<uni>rA</uni>, <code>ကျား</code>/<code>ကြား</code> → <uni>gyA1</uni>/<uni>grA1</uni>). The diacritic <uni>3</uni> marks voiceless sonorants (<code>ှ</code>) on the initial consonant (e.g., <code>လှ</code> → <uni>l3A2</uni>, <code>နှစ်</code> → <uni>n3ij</uni>). The /ʃ/ sound follows Burmese spelling rather than using a single letter (e.g., <code>ရှာ</code> → <uni>r3A</uni>, <code>ယှဉ်</code> → <uni>y3iN</uni>, <code>လျှာ</code> → <uni>l3yA</uni>, <code>သျှောင်</code> → <uni>sy3Ox</uni>). Inside a word, insert an unspaced <uni>,</uni> before a consonant cluster (two or more consonants) when the preceding syllable ends in a vowel (e.g., <code>မကြာ</code> → <uni>mA,grA</uni>, <code>အကြွေး</code> → <uni>qA,grwe1</uni>; contrast <code>လက်ရေး</code> → <uni>lAgre1</uni>).',
 			'<strong>Vowels:</strong> Closed rhymes follow Burmese spelling (shown below), except that in native words <code>ကိုက်</code> and <code>ကိုင်</code> use <uni>ag</uni> and <uni>ax</uni> (rather than <uni>o</uni>), <code>ကစ်</code> and <code>ကဉ်</code> use <uni>ij</uni> and <uni>iN</uni> (rather than <uni>A</uni>), and oral <code>ကည်</code> omits <uni>N</uni> and writes the pronounced vowel (e.g., <code>ပြည်</code> → <uni>bri</uni>, <code>ရည်</code> → <uni>re</uni>, <code>လည်း</code> → <uni>la1</uni>).',
 			'<strong>Tones:</strong> The low tone, checked syllables, and toneless bound prefixes (e.g., <code>အ-</code> → <uni>qA</uni>, <code>မ-</code> → <uni>mA</uni>) are left unmarked; <uni>1</uni> marks the high tone and <uni>2</uni> marks the creaky tone.',
@@ -151,7 +151,7 @@ const SAMPLE_LANGUAGES = [
 		tables: [
 			{
 				title: 'Consonants',
-				sourceLabel: 'Myanmar / IPA',
+				sourceLabel: 'Burmese / IPA',
 				items: [
 					['က\n/k/', 'g'], ['ခ\n/kʰ/', 'k'], ['ဂ, ဃ\n/ɡ/', 'G'], ['င\n/ŋ/', 'x'], ['ငှ\n/ŋ̊/', 'x3'],
 					['စ\n/s/', 'j'], ['ဆ\n/sʰ/', 'c'], ['ဇ, ဈ\n/z/', 'Z'], ['ဉ, ည\n/ɲ/', 'N'], ['ညှ\n/ɲ̊/', 'N3'],
@@ -164,7 +164,7 @@ const SAMPLE_LANGUAGES = [
 			},
 			{
 				title: 'Vowels (shown on က)',
-				sourceLabel: 'Myanmar / IPA',
+				sourceLabel: 'Burmese / IPA',
 				items: [
 					['ကာ\n/a/', 'A'], ['ကီ\n/i/', 'i'], ['ကူ\n/u/', 'U'],
 					['ကေ\n/e/', 'e'], ['ကယ်\n/ɛ/', 'a'], ['ကော်\n/ɔ/', 'O'], ['ကို\n/o/', 'o'],
@@ -172,7 +172,7 @@ const SAMPLE_LANGUAGES = [
 			},
 			{
 				title: 'Closed rhymes (shown on က)',
-				sourceLabel: 'Myanmar / IPA',
+				sourceLabel: 'Burmese / IPA',
 				items: [
 					['ကက်\n/ɛʔ/', 'Ag'], ['ကင်\n/ɪɴ/', 'Ax'],
 					['ကတ်\n/aʔ/', 'AD'], ['ကန်, ကဏ်\n/aɴ/', 'An'],
@@ -190,7 +190,7 @@ const SAMPLE_LANGUAGES = [
 			},
 			{
 				title: 'Tones',
-				sourceLabel: 'Tone',
+				sourceLabel: 'Burmese / IPA',
 				items: [
 					['ကာ /kà/\nlow', '', true],
 					['ကား /ká/\nhigh', '1', true],
@@ -205,7 +205,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'yue',
 		name: 'Cantonese',
 		notes: [
-			'This phonemic mapping (shown in Jyutping) keeps initial <code>n</code> distinct from <code>l</code> and preserves initial <code>ng</code> as <uni>x</uni>. Bare vowel-initial syllables begin with a glottal stop <uni>q</uni> (e.g., <code>愛</code> → <uni>qOy</uni>). Final stops <code>-p</code>, <code>-t</code>, and <code>-k</code> are written as <uni>p</uni>, <uni>t</uni>, and <uni>k</uni>, final <code>-ng</code> as <uni>x</uni>, and final glides <code>-i</code> and <code>-u</code> as <uni>y</uni> and <uni>w</uni> (e.g., <code>開</code> → <uni>hO1y</uni>, <code>高</code> → <uni>gO1w</uni>).',
+			'This phonemic transcription (shown in Jyutping) keeps initial <code>n</code> distinct from <code>l</code> and preserves initial <code>ng</code> as <uni>x</uni>. Bare vowel-initial syllables begin with a glottal stop <uni>q</uni> (e.g., <code>愛</code> → <uni>qOy</uni>). Final stops <code>-p</code>, <code>-t</code>, and <code>-k</code> are written as <uni>p</uni>, <uni>t</uni>, and <uni>k</uni>, final <code>-ng</code> as <uni>x</uni>, and final glides <code>-i</code> and <code>-u</code> as <uni>y</uni> and <uni>w</uni> (e.g., <code>開</code> → <uni>hO1y</uni>, <code>高</code> → <uni>gO1w</uni>).',
 			'The complementary vowels <code>oe</code> and <code>eo</code> merge as <uni>o</uni> (<code>eo</code> occurs only before <code>-i</code>, <code>-n</code>, and <code>-t</code>), while long <code>aa</code> and short <code>a</code> are written as <uni>A</uni> and <uni>E</uni> (e.g., <code>三</code> → <uni>sA1m</uni>, <code>心</code> → <uni>sE1m</uni>). Tone marks sit on the vowel, with the mid-level tone (3) left unmarked; checked syllables ending in <code>-p</code>, <code>-t</code>, or <code>-k</code> reuse tones 1, 3, and 6 (e.g., <code>一</code> → <uni>yE1t</uni>, <code>八</code> → <uni>bAt</uni>, <code>六</code> → <uni>lU3k</uni>), and syllabic nasals carry the tone mark directly (e.g., <code>唔</code> → <uni>m4</uni>, <code>五</code> → <uni>x23</uni>).',
 		],
 		tables: [
@@ -410,7 +410,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'de',
 		name: 'German',
 		notes: [
-			'Long vowels are marked with <uni>2</uni> regardless of how length is spelled in German (e.g., <code>ie</code>, silent <code>h</code>, or a doubled letter). Unstressed /ə/ is written as <uni>E</uni>, including in vocalized unstressed <code>-er</code> ([ɐ]). Umlauted vowels use the 180°-rotated (front) counterpart of each base vowel (<uni>A</uni>/<uni>a</uni>, <uni>O</uni>/<uni>o</uni>, <uni>U</uni>/<uni>u</uni>), so <code>eu</code> and <code>äu</code> are written <uni>au</uni> to mirror <code>au</code> → <uni>AU</uni> (e.g., <code>Haus</code> → <uni>hAUz</uni>, <code>Häuser</code> → <uni>hauzEr</uni>, <code>neu</code> → <uni>nau</uni>).',
+			'Long vowels are marked with <uni>2</uni> regardless of how length is spelled in German (e.g., <code>ie</code>, silent <code>h</code>, or a doubled letter). Unstressed /ə/ is written as <uni>E</uni>, including in vocalized unstressed <code>-er</code> ([ɐ]). Umlauted vowels use the 180°-rotated (front) counterpart of each base vowel (<uni>A</uni>/<uni>a</uni>, <uni>O</uni>/<uni>o</uni>, <uni>U</uni>/<uni>u</uni>), so <code>eu</code> and <code>äu</code> are written <uni>au</uni> to mirror <code>au</code> → <uni>AU</uni> (e.g., <code>Baum</code> → <uni>bAUm</uni>, <code>Bäume</code> → <uni>baumE</uni>, <code>neu</code> → <uni>nau</uni>).',
 			'Both pronunciations of <code>ch</code> (/ç/ and /x/) are written as <uni>K</uni>, syllable-initial <code>sp-</code> and <code>st-</code> are written as <uni>Sp</uni> and <uni>St</uni>, <code>x</code> is written as <uni>ks</uni>, and <code>qu</code> is written as <uni>kv</uni>. Syllable-final obstruents keep their underlying voiced letter rather than reflecting final devoicing—preserving <code>b</code>, <code>d</code>, <code>g</code> (including <code>-ig</code>), alternating loanword <code>v</code>, and alternating <code>s</code> as <uni>z</uni> (e.g., <code>Hund</code> → <uni>hUnd</uni>, <code>Tag</code> → <uni>tA2g</uni>, <code>König</code> → <uni>ko2nig</uni>, <code>aktiv</code> → <uni>Akti2v</uni>, <code>Haus</code> → <uni>hAUz</uni>), while non-alternating <code>s</code>, <code>ss</code>, and <code>ß</code> remain <uni>s</uni> (e.g., <code>Bus</code> → <uni>bUs</uni>, <code>Fuß</code> → <uni>fU2s</uni>).',
 		],
 		tables: [
@@ -446,7 +446,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'el',
 		name: 'Greek',
 		notes: [
-			'This mapping follows Modern Greek pronunciation, while keeping historical <code>υ</code>, <code>οι</code>, and <code>υι</code> distinct as <uni>u</uni> rather than <uni>i</uni>. The digraphs <code>αυ</code>, <code>ευ</code>, and <code>ηυ</code> are written as <uni>Aw</uni>, <uni>ew</uni>, and <uni>iw</uni> regardless of voicing (e.g., <code>αυτό</code> → <uni>AwtO1</uni>, <code>αύριο</code> → <uni>A1wriO</uni>, <code>φεύγω</code> → <uni>fe1wGO</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
+			'This transcription follows Modern Greek pronunciation, while keeping historical <code>υ</code>, <code>οι</code>, and <code>υι</code> distinct as <uni>u</uni> rather than <uni>i</uni>. The digraphs <code>αυ</code>, <code>ευ</code>, and <code>ηυ</code> are written as <uni>Aw</uni>, <uni>ew</uni>, and <uni>iw</uni> regardless of voicing (e.g., <code>αυτό</code> → <uni>AwtO1</uni>, <code>αύριο</code> → <uni>A1wriO</uni>, <code>φεύγω</code> → <uni>fe1wGO</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
 			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>A1xKOs</uni>). The voiced-stop digraphs <code>μπ</code>, <code>ντ</code>, and <code>γκ</code>/<code>γγ</code> drop the nasal word-initially as <uni>b</uni>, <uni>d</uni>, and <uni>g</uni> (e.g., <code>μπάλα</code> → <uni>bA1lA</uni>, <code>ντομάτα</code> → <uni>dOmA1tA</uni>, <code>γκάζι</code> → <uni>gA1zi</uni>). Elsewhere, native words and loans that had a nasal in the source language keep it as <uni>mb</uni>, <uni>nd</uni>, and <uni>xg</uni> (e.g., <code>έμπορος</code> → <uni>e1mbOrOs</uni>, <code>πάντα</code> → <uni>pA1ndA</uni>, <code>άγγελος</code> → <uni>A1xgelOs</uni>, <code>καγκουρό</code> → <uni>kAxgUrO1</uni>), while loans without one take plain <uni>b</uni>, <uni>d</uni>, and <uni>g</uni> (e.g., <code>ρομπότ</code> → <uni>rObO1t</uni>, <code>βίντεο</code> → <uni>vi1deO</uni>, <code>σπαγγέτι</code> → <uni>spAge1ti</uni>, <code>μπλογκ</code> → <uni>blOg</uni>). Across a morpheme boundary, <code>γγ</code> is written as <uni>xG</uni>, preserving the stem’s <uni>G</uni> (e.g., <code>συγγενής</code> → <uni>suxGeni1s</uni>, <code>εγγραφή</code> → <uni>exGrAfi1</uni>).',
 		],
 		tables: [
@@ -592,7 +592,7 @@ const SAMPLE_LANGUAGES = [
 				code: 'ur',
 				name: 'Urdu',
 				dir: 'rtl',
-				sample: 'TAmA2m insA2n A2zA2D Or hUk1U2k1 o izzAT ke eTbA2r se bArA2bAr paDA2 hUe ha4 . Unhe4 zAmi2r Or Ak1l wADi2AT hUi2 ha . is lie Unhe4 ek DU2sre ke sA2Tq bqA2i2 cA2re kA2 sUlU2k kArnA2 cA2hie .',
+				sample: 'TAmA2m insA2n A2zA2D Or hUk1U2k1 o izzAT ke eTibA2r se bArA2bAr paDA2 hUe ha4 . Unhe4 zAmi2r Or Ak1l wADi2AT hUi2 ha . is lie Unhe4 ek DU2sre ke sA2Tq bqA2i2 cA2re kA2 sUlU2k kArnA2 cA2hie .',
 				original: 'تمام انسان آزاد اور حقوق و عزت کے اعتبار سے برابر پیدا ہوئے ہیں۔ انہیں ضمیر اور عقل ودیعت ہوئی ہے۔ اس لیے انہیں ایک دوسرے کے ساتھ بھائی چارے کا سلوک کرنا چاہیے۔',
 			},
 		],
@@ -666,7 +666,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'ja',
 		name: 'Japanese',
 		notes: [
-			'This mapping follows Kunrei-shiki/Nihon-shiki romanization, using <uni>f</uni> for /h/, so <code>し</code>, <code>じ</code>, <code>ち</code>, <code>つ</code>, and <code>ふ</code> are written as <uni>si</uni>, <uni>zi</uni>, <uni>ti</uni>, <uni>tI</uni>, and <uni>fI</uni>.',
+			'This transcription follows Kunrei-shiki/Nihon-shiki romanization, using <uni>f</uni> for /h/, so <code>し</code>, <code>じ</code>, <code>ち</code>, <code>つ</code>, and <code>ふ</code> are written as <uni>si</uni>, <uni>zi</uni>, <uni>ti</uni>, <uni>tI</uni>, and <uni>fI</uni>.',
 			'Long vowels follow kana spelling (e.g., <code>おう</code> → <uni>OI</uni>, <code>うう</code> → <uni>II</uni>, <code>えい</code> → <uni>ei</uni>), and the katakana long-vowel mark <code>ー</code> doubles the preceding vowel (e.g., <code>カレー</code> → <uni>kAree</uni>, <code>ラーメン</code> → <uni>rA1Amex</uni>). The geminate <code>っ</code> is written by doubling the following consonant (e.g., <code>きって</code> → <uni>kitte</uni>), and the moraic nasal <code>ん</code> is written as <uni>x</uni>. Pitch-accent downstep is marked with <uni>1</uni> on the accented vowel, while unaccented (heiban) words are left unmarked (e.g., <code>箸</code> → <uni>fA1si</uni>, <code>橋</code> → <uni>fAsi1</uni>, <code>端</code> → <uni>fAsi</uni>). The particles <code>は</code>, <code>を</code>, and <code>へ</code> are written as <uni>wA</uni>, <uni>O</uni>, and <uni>e</uni>.',
 		],
 		tables: [
@@ -815,7 +815,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'mn',
 		name: 'Mongolian',
 		notes: [
-			'This mapping adapts Cyrillic to Mongolian’s vowel harmony and stem structure rather than Russian-derived conventions.',
+			'This transcription adapts Cyrillic to Mongolian’s vowel harmony and stem structure rather than Russian-derived conventions.',
 			'<strong>Iotated letters:</strong> Iotated letters split into <uni>y</uni> + vowel by harmony (<code>я</code> → <uni>yA</uni>, <code>ё</code> → <uni>yO</uni>, <code>е</code> → <uni>ya</uni>/<uni>yo</uni>, <code>ю</code> → <uni>yU</uni>/<uni>yu</uni>; e.g., <code>бие</code> → <uni>biya</uni>, <code>ес</code> → <uni>yos</uni>, <code>оюун</code> → <uni>OyUUn</uni>, <code>юүлэх</code> → <uni>yuulaK</uni>).',
 			'<strong>Hard and soft signs:</strong> Dummy separators <code>ъ</code> and <code>ь</code> are omitted, while palatalizing <code>ь</code> merges into <uni>i</uni> so stems stay invariant (e.g., <code>хар</code>/<code>харна</code>/<code>харъя</code> “look” → <uni>KAr</uni>/<uni>KArnA</uni>/<uni>KAryA</uni>, <code>хэл</code>/<code>хэлнэ</code>/<code>хэлье</code> “say” → <uni>Kal</uni>/<uni>Kalna</uni>/<uni>Kalya</uni>, <code>харь</code>/<code>харина</code>/<code>харья</code> “return” → <uni>KAri</uni>/<uni>KArinA</uni>/<uni>KAriyA</uni>).',
 			'<strong>Allophonic alternations:</strong> Silent final vowels are kept so <uni>n</uni> and <uni>g</uni> do not need separate letters: a trailing vowel marks word-final <uni>n</uni> as [n] rather than [ŋ] and <uni>g</uni> as [ɢ] rather than [ɡ]. Likewise, <uni>II</uni> marks non-palatalizing back-vowel long /iː/ (keeping [n] and [ɢ] after a dropped final vowel) in contrast to palatalizing <uni>ii</uni>—compare bare and genitive forms: <code>хана</code>/<code>ханын</code> “wall” → <uni>KAnA</uni>/<uni>KAnIIn</uni>, <code>хан</code>/<code>ханы</code> “khan” → <uni>KAn</uni>/<uni>KAnII</uni>, <code>хань</code>/<code>ханийн</code> “spouse” → <uni>KAni</uni>/<uni>KAniin</uni>; and <code>бага</code>/<code>багын</code> “small” → <uni>bAgA</uni>/<uni>bAgIIn</uni>, <code>баг</code>/<code>багийн</code> “team” → <uni>bAg</uni>/<uni>bAgiin</uni>.',
@@ -945,7 +945,7 @@ const SAMPLE_LANGUAGES = [
 				code: 'fa',
 				name: 'Persian',
 				dir: 'rtl',
-				sample: 'tamAmI qafrAdI baSar qAzAd ba dunyA meqAyand wa qaz lIhAzI haysiyyat wa huG3UG3 bA ham barAbarand . hama dArAyI qaG3l wa wIjdAn mebASand wa bAyad nIsbat ba yakdigar bA rUhI barAdari raftAr kunand .',
+				sample: 'tamAmI qafrAdI baSar qAzAd ba dunyA meqAyand wa qaz lIhAzI haysIyyat wa huG3UG3 bA ham barAbarand . hama dArAyI qaG3l wa wIjdAn mebASand wa bAyad nIsbat ba yakdigar bA rUhI barAdari raftAr kunand .',
 				original: 'تمام افراد بشر آزاد به دنیا می‌آیند و از لحاظ حیثیت و حقوق با هم برابرند. همه دارای عقل و وجدان می‌باشند و باید نسبت به یکدیگر با روح برادری رفتار کنند.',
 			},
 			{
@@ -991,9 +991,9 @@ const SAMPLE_LANGUAGES = [
 		code: 'pt',
 		name: 'Portuguese',
 		notes: [
-			'This mapping stays close to Portuguese orthography so it works for both Brazilian and European Portuguese.',
-			'<strong>Consonants:</strong> <code>t</code>, <code>d</code>, <code>l</code>, and coda <code>r</code>, <code>s</code>, and <code>z</code> are kept phonemic. Silent <code>h</code> is omitted, <code>x</code> for /ks/ is written as <uni>ks</uni>, and <uni>y</uni> is reserved for <code>lh</code> (/ʎ/). The strong (velar/uvular) /ʁ/—word-initial <code>r</code>, intervocalic <code>rr</code>, and <code>r</code> after <code>l</code>, <code>n</code>, or <code>s</code>—is written as <uni>G</uni> (e.g., <code>razão</code> → <uni>GADA14O</uni>, <code>carro</code> → <uni>kA3GO</uni>, <code>honra</code> → <uni>O14GA</uni>), while <uni>r</uni> is used elsewhere (including syllable-final <code>r</code>, which varies between /ɾ/ and /ʁ/ across dialects).',
-			'<strong>Affricates:</strong> Historical affricates are kept distinct from their corresponding fricatives: <code>ch</code> takes <uni>c</uni> rather than <uni>S</uni> (for <code>x</code>); soft <code>c</code>, <code>ç</code>, and <code>sc</code>/<code>sç</code>/<code>xc</code> (for /s/) take <uni>T</uni> rather than <uni>s</uni>; and <code>z</code> takes <uni>D</uni> rather than <uni>z</uni>, including word-finally (e.g., <code>chá</code>/<code>xá</code> → <uni>cA3</uni>/<uni>SA3</uni>, <code>cem</code>/<code>sem</code> → <uni>Te4</uni>/<uni>se4</uni>, <code>paço</code>/<code>passo</code> → <uni>pA3TO</uni>/<uni>pA3sO</uni>, <code>cozer</code>/<code>coser</code> → <uni>kODe1r</uni>/<uni>kOze1r</uni>, <code>paz</code> → <uni>pAD</uni>).',
+			'This transcription stays close to Portuguese orthography so it works for both Brazilian and European Portuguese.',
+			'<strong>Consonants:</strong> <code>t</code>, <code>d</code>, <code>l</code>, and coda <code>r</code>, <code>s</code>, and <code>z</code> are kept phonemic. Silent <code>h</code> is omitted, <code>x</code> for /ks/ is written as <uni>ks</uni>, and <uni>y</uni> is reserved for <code>lh</code> (/ʎ/). The strong (velar/uvular) /ʁ/—word-initial <code>r</code>, intervocalic <code>rr</code>, and <code>r</code> after <code>l</code>, <code>n</code>, or <code>s</code>—is written as <uni>G</uni> (e.g., <code>rato</code> → <uni>GA3tO</uni>, <code>carro</code> → <uni>kA3GO</uni>, <code>honra</code> → <uni>O14GA</uni>), while <uni>r</uni> is used elsewhere (including syllable-final <code>r</code>, which varies between /ɾ/ and /ʁ/ across dialects).',
+			'<strong>Affricates:</strong> Historical affricates are kept distinct from their corresponding fricatives: <code>ch</code> takes <uni>c</uni> rather than <uni>S</uni> (for <code>x</code>); soft <code>c</code>, <code>ç</code>, and <code>sc</code>/<code>sç</code>/<code>xc</code> (for /s/) take <uni>T</uni> rather than <uni>s</uni>; and <code>z</code> takes <uni>D</uni> rather than <uni>z</uni> (e.g., <code>chá</code>/<code>xá</code> → <uni>cA3</uni>/<uni>SA3</uni>, <code>cem</code>/<code>sem</code> → <uni>Te4</uni>/<uni>se4</uni>, <code>paço</code>/<code>passo</code> → <uni>pA3TO</uni>/<uni>pA3sO</uni>, <code>cozer</code>/<code>coser</code> → <uni>kODe1r</uni>/<uni>kOze1r</uni>).',
 			'<strong>Vowels:</strong> Vowels follow spelling rather than unstressed reduction, so final <code>o</code> and <code>e</code> stay <uni>O</uni> and <uni>e</uni>, <code>ão</code> is written as <uni>A4O</uni> (e.g., <code>são</code> → <uni>sA4O</uni>), and <code>em</code> is written as <uni>e4</uni> (e.g., <code>devem</code> → <uni>de3ve4</uni>).',
 			'<strong>Stress:</strong> On polysyllabic words, stress is marked with <uni>1</uni> for high/closed oral vowels (<code>â, ê, ô, í, ú</code>; e.g., <code>todos</code> → <uni>tO1dOs</uni>, <code>humanos</code> → <uni>UmA1nOs</uni>, <code>avô</code> → <uni>AvO1</uni>) and <uni>3</uni> for low/open oral vowels (<code>á, é, ó</code>; e.g., <code>avó</code> → <uni>AvO3</uni>, <code>casa</code> → <uni>kA3zA</uni>), even when unaccented in Portuguese. Stressed nasal vowels are written with <uni>1</uni> in addition to <uni>4</uni> (e.g., <code>razão</code> → <uni>GADA14O</uni>, <code>tempo</code> → <uni>te14pO</uni>). Monosyllables are marked with <uni>1</uni> or <uni>3</uni> only when written with an acute or circumflex accent in Portuguese (e.g., <code>é</code> → <uni>e3</uni>, <code>nós</code> → <uni>nO3s</uni>, <code>pôs</code> → <uni>pO1s</uni>, <code>têm</code> → <uni>te14</uni>).',
 		],
@@ -1157,7 +1157,7 @@ const SAMPLE_LANGUAGES = [
 		notes: [
 			'<strong>Consonants:</strong> The sje-sound (/ɧ/, spelled <code>sj</code>, <code>skj</code>, <code>stj</code>, and soft <code>sk</code>) is written as <uni>S</uni> (e.g., <code>sju</code> → <uni>SI</uni>, <code>sked</code> → <uni>Sed</uni>), while the tje-sound (/ɕ/, spelled <code>tj</code>, <code>kj</code>, and soft <code>k</code>) is written as <uni>c</uni> (e.g., <code>kjol</code> → <uni>cUl</uni>, <code>köpa</code> → <uni>co3pA</uni>). To preserve an older and dialectal distinction, <code>dj</code>, <code>gj</code>, and soft <code>g</code> are written as <uni>j</uni> (e.g., <code>djur</code> → <uni>jIr</uni>, <code>ge</code> → <uni>je</uni>), whereas <code>j</code>, <code>hj</code>, and <code>lj</code> are written as <uni>y</uni> (e.g., <code>hjälp</code> → <uni>yalp</uni>, <code>ljus</code> → <uni>yIs</uni>). The letter <code>x</code> is written as <uni>ks</uni>, <code>ck</code> as <uni>kk</uni>, and <code>gn</code> as <uni>xn</uni> when pronounced /ŋn/, while retroflex clusters (<code>rd</code>, <code>rl</code>, <code>rn</code>, <code>rs</code>, <code>rt</code>) are kept as <uni>r</uni> plus the following consonant.',
 			'<strong>Length:</strong> Because stressed-syllable vowel and consonant length are complementary in Swedish, vowel length is left unmarked and geminated consonants are doubled instead—even where standard Swedish does not double them, such as final <code>m</code>, final <code>n</code>, and <code>och</code> (e.g., <code>hem</code> → <uni>hemm</uni>, <code>men</code> → <uni>menn</uni>, <code>och</code> → <uni>Okk</uni>, <code>de</code> → <uni>dOmm</uni>).',
-			'<strong>Pitch accent:</strong> On polysyllabic words, the stressed vowel is marked with <uni>1</uni> for accent 1 (acute) or <uni>3</uni> for accent 2 (grave) (e.g., <code>anden</code> “the duck” → <uni>A1nden</uni> vs. “the spirit” → <uni>A3nden</uni>, <code>banan</code> “the track” → <uni>bA1nAn</uni> vs. “banana” → <uni>bAnA1n</uni>).',
+			'<strong>Pitch accent:</strong> On polysyllabic words, the stressed vowel is marked with <uni>1</uni> for accent 1 (acute) or <uni>3</uni> for accent 2 (grave) (e.g., <code>anden</code> “the duck” → <uni>A1nden</uni> vs. “the spirit” → <uni>A3nden</uni>).',
 		],
 		tables: [
 			{
@@ -1217,7 +1217,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'ta',
 		name: 'Tamil',
 		notes: [
-			'In this phonemic mapping, native stops are always written as unvoiced even when voiced or lenited between vowels or after nasals. All retroflex consonants are marked with <uni>1</uni>. Long vowels are marked with <uni>2</uni>.',
+			'In this phonemic transcription, native stops are always written as unvoiced even when voiced or lenited between vowels or after nasals. All retroflex consonants are marked with <uni>1</uni>. Long vowels are marked with <uni>2</uni>.',
 		],
 		tables: [
 			{
@@ -1360,7 +1360,7 @@ const SAMPLE_LANGUAGES = [
 		code: 'vi',
 		name: 'Vietnamese',
 		notes: [
-			'This mapping preserves standard Quốc ngữ distinctions (<code>tr</code>/<code>ch</code>, <code>s</code>/<code>x</code>, <code>r</code>/<code>d</code>/<code>gi</code>), merging <code>c, k, q</code> → <uni>k</uni>, <code>g, gh</code> → <uni>G</uni>, and <code>ng, ngh</code> → <uni>x</uni>. Both medial and final <code>o</code> and <code>u</code> (/w/) are written as <uni>w</uni>, and final <code>i</code> and <code>y</code> (/j/) are written as <uni>y</uni> (e.g., <code>qu</code> → <uni>kw</uni>, <code>hóa</code> → <uni>hwA1</uni>).',
+			'This transcription preserves standard Quốc ngữ distinctions (<code>tr</code>/<code>ch</code>, <code>s</code>/<code>x</code>, <code>r</code>/<code>d</code>/<code>gi</code>), merging <code>c, k, q</code> → <uni>k</uni>, <code>g, gh</code> → <uni>G</uni>, and <code>ng, ngh</code> → <uni>x</uni>. Both medial and final <code>o</code> and <code>u</code> (/w/) are written as <uni>w</uni>, and final <code>i</code> and <code>y</code> (/j/) are written as <uni>y</uni> (e.g., <code>qu</code> → <uni>kw</uni>, <code>hóa</code> → <uni>hwA1</uni>).',
 			'Short <code>ă</code> and <code>â</code> are written as <uni>A</uni> and <uni>E</uni>, and occur only in closed syllables (including those ending in a glide <uni>w</uni> or <uni>y</uni>). To distinguish them while keeping diacritics free for the six tones, long <code>a</code> and <code>ơ</code> are doubled (<uni>AA</uni> and <uni>EE</uni>) in closed syllables (e.g., <code>ban</code> → <uni>bAAn</uni>, <code>với</code> → <uni>vEE1y</uni>; <code>au</code>/<code>ao</code> → <uni>Aw</uni>/<uni>AAw</uni>, <code>ay</code>/<code>ai</code> → <uni>Ay</uni>/<uni>AAy</uni>), and stay single (<uni>A</uni> and <uni>E</uni>) in open syllables (e.g., <code>ra</code> → <uni>rA</uni>, <code>mơ</code> → <uni>mE</uni>). Before <code>nh</code> and <code>ch</code>, <code>a</code> is written as <uni>a</uni> rather than <uni>AA</uni> (<code>anh</code> → <uni>aN</uni>, <code>ach</code> → <uni>ac</uni>, not <uni>AAN</uni> or <uni>AAc</uni>). The level ngang tone is left unmarked, and the other tones are placed on the main (or second) vowel.',
 		],
 		tables: [
