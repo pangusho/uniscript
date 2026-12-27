@@ -442,16 +442,16 @@ const SAMPLE_LANGUAGES = [
 		code: 'el',
 		name: 'Greek',
 		notes: [
-			'This mapping follows Modern Greek pronunciation, while keeping historical <code>υ</code>, <code>οι</code>, and <code>υι</code> distinct as <uni>u</uni> rather than <uni>i</uni>. The digraphs <code>αυ</code>, <code>ευ</code>, and <code>ηυ</code> are written as <uni>Aw</uni>, <uni>ew</uni>, and <uni>iw</uni> regardless of voicing (e.g., <code>αυτό</code> → <uni>AwtO1</uni>, <code>αύριο</code> → <uni>A1wriO</uni>, <code>φεύγω</code> → <uni>fe1wGO</uni>).',
-			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>A1xKOs</uni>). The voiced-stop digraphs <code>μπ</code>, <code>ντ</code>, <code>γκ</code>, and <code>γγ</code> keep their underlying spelling as <uni>mp</uni>, <uni>nt</uni>, <uni>xk</uni>, and <uni>xG</uni> (e.g., <code>μπαμπάς</code> → <uni>mpAmpA1s</uni>, <code>ντομάτα</code> → <uni>ntOmA1tA</uni>, <code>γκάζι</code> → <uni>xkA1zi</uni>, <code>άγγελος</code> → <uni>A1xGelOs</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
+			'This mapping follows Modern Greek pronunciation, while keeping historical <code>υ</code>, <code>οι</code>, and <code>υι</code> distinct as <uni>u</uni> rather than <uni>i</uni>. The digraphs <code>αυ</code>, <code>ευ</code>, and <code>ηυ</code> are written as <uni>Aw</uni>, <uni>ew</uni>, and <uni>iw</uni> regardless of voicing (e.g., <code>αυτό</code> → <uni>AwtO1</uni>, <code>αύριο</code> → <uni>A1wriO</uni>, <code>φεύγω</code> → <uni>fe1wGO</uni>). Stress (tonos) is marked with <uni>1</uni>, and doubled consonants are preserved (e.g., <code>νν</code> → <uni>nn</uni>).',
+			'Before the velar consonants <code>γ</code>, <code>κ</code>, <code>ξ</code>, and <code>χ</code>, the letter <code>γ</code> is written as <uni>x</uni> (e.g., <code>άγχος</code> → <uni>A1xKOs</uni>). The voiced-stop digraphs <code>μπ</code>, <code>ντ</code>, and <code>γκ</code>/<code>γγ</code> drop the nasal word-initially as <uni>b</uni>, <uni>d</uni>, and <uni>g</uni> (e.g., <code>μπάλα</code> → <uni>bA1lA</uni>, <code>ντομάτα</code> → <uni>dOmA1tA</uni>, <code>γκάζι</code> → <uni>gA1zi</uni>). Elsewhere, native words and loans that had a nasal in the source language keep it as <uni>mb</uni>, <uni>nd</uni>, and <uni>xg</uni> (e.g., <code>έμπορος</code> → <uni>e1mbOrOs</uni>, <code>πάντα</code> → <uni>pA1ndA</uni>, <code>άγγελος</code> → <uni>A1xgelOs</uni>, <code>καγκουρό</code> → <uni>kAxgUrO1</uni>), while loans without one take plain <uni>b</uni>, <uni>d</uni>, and <uni>g</uni> (e.g., <code>ρομπότ</code> → <uni>rObO1t</uni>, <code>βίντεο</code> → <uni>vi1deO</uni>, <code>σπαγγέτι</code> → <uni>spAge1ti</uni>, <code>μπλογκ</code> → <uni>blOg</uni>). Across a morpheme boundary, <code>γγ</code> is written as <uni>xG</uni>, preserving the stem’s <uni>G</uni> (e.g., <code>συγγενής</code> → <uni>suxGeni1s</uni>, <code>εγγραφή</code> → <uni>exGrAfi1</uni>).',
 		],
 		tables: [
 			{
 				title: 'Consonants',
 				sourceLabel: 'Greek',
 				items: [
-					['β', 'v'], ['γ', 'G'], ['γ (before\nγ, κ, ξ, χ)', 'x'], ['δ', 'D'], ['ζ', 'z'], ['θ', 'T'],
-					['κ', 'k'], ['λ', 'l'], ['μ', 'm'], ['ν', 'n'], ['ξ', 'ks'],
+					['β', 'v'], ['γ', 'G'], ['γ (before\nγ, κ, ξ, χ)', 'x'], ['γκ, γγ', 'g'], ['δ', 'D'], ['ζ', 'z'], ['θ', 'T'],
+					['κ', 'k'], ['λ', 'l'], ['μ', 'm'], ['μπ', 'b'], ['ν', 'n'], ['ντ', 'd'], ['ξ', 'ks'],
 					['π', 'p'], ['ρ', 'r'], ['σ, ς', 's'], ['τ', 't'], ['φ', 'f'],
 					['χ', 'K'], ['ψ', 'ps'],
 				],
@@ -466,7 +466,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'O1lu u A1nTrOpu GenniU1nte ele1wTeru ke i1su stin AksiOpre1piA ke tA DikeO1mAtA . i1ne prukisme1nu me lOGiki1 ke suni1Disi , ke Ofi1lUn nA sumperife1rOnte metAksu1 tUs me pne1wmA ADelfOsu1nis .',
+		sample: 'O1lu u A1nTrOpu GenniU1nde ele1wTeru ke i1su stin AksiOpre1piA ke tA DikeO1mAtA . i1ne prukisme1nu me lOGiki1 ke suni1Disi , ke Ofi1lUn nA sumberife1rOnde metAksu1 tUs me pne1wmA ADelfOsu1nis .',
 		original: 'Όλοι οι άνθρωποι γεννιούνται ελεύθεροι και ίσοι στην αξιοπρέπεια και τα δικαιώματα. Είναι προικισμένοι με λογική και συνείδηση, και οφείλουν να συμπεριφέρονται μεταξύ τους με πνεύμα αδελφοσύνης.',
 	},
 	{
