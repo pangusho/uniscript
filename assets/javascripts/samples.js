@@ -477,14 +477,14 @@ const SAMPLE_LANGUAGES = [
 		code: 'gn',
 		name: 'Guarani',
 		notes: [
-			'<uni>1</uni> and <uni>4</uni> are marked only where written in Guarani spelling, omitting <uni>1</uni> when <uni>4</uni> is written on the same vowel (e.g., <code>iporãva</code> → <uni>ipOrA4vA</uni>, <code>iñapytĩʼỹre</code> → <uni>iNApIti4qI4re</uni>). Unadapted Spanish words also use standalone <code>b</code>, <code>d</code>, <code>f</code>, and <code>ll</code> (<uni>b</uni>, <uni>d</uni>, <uni>f</uni>, <uni>y</uni>; e.g., <code>dignidad</code> → <uni>dignidAd</uni>).',
+			'<uni>1</uni> and <uni>4</uni> are marked only where written in Guarani spelling, omitting <uni>1</uni> when <uni>4</uni> is written on the same vowel (e.g., <code>iporãva</code> → <uni>ipOrA4vA</uni>, <code>iñapytĩʼỹre</code> → <uni>iNApIti4qI4re</uni>). Unadapted Spanish words also use standalone <code>b</code>, <code>d</code>, <code>f</code>, <code>g</code>, and <code>ll</code> (<uni>b</uni>, <uni>d</uni>, <uni>f</uni>, <uni>g</uni>, <uni>y</uni>; e.g., <code>dignidad</code> → <uni>dignidAd</uni>).',
 		],
 		tables: [
 			{
 				title: 'Consonants',
 				sourceLabel: 'Guarani',
 				items: [
-					['ch', 'S'], ['g', 'g'], ['g̃', 'x'], ['h', 'h'], ['j', 'j'],
+					['ch', 'S'], ['g', 'G'], ['g̃', 'x'], ['h', 'h'], ['j', 'j'],
 					['k', 'k'], ['l', 'l'], ['m', 'm'], ['mb', 'mb'], ['n', 'n'],
 					['nd', 'nd'], ['ng', 'xg'], ['nt', 'nt'], ['ñ', 'N'], ['p', 'p'],
 					['r', 'r'], ['rr', 'Z'], ['s', 's'], ['t', 't'], ['v', 'v'],
@@ -501,7 +501,7 @@ const SAMPLE_LANGUAGES = [
 				],
 			},
 		],
-		sample: 'mAImA IvIpO1rA OU kO IvI A1ri iNApIti4qI4re hA petei4SA dignidAd hA dereSO jegUerekO1pe , hA ikAtU rUpi OikUAA ANete1vA hA ANeteqI4vA , ipOrA4vA hA ivAi1vA , tekOteve4 pehexgUe1iSA OikO ONOndivekUe1rA .',
+		sample: 'mAImA IvIpO1rA OU kO IvI A1ri iNApIti4qI4re hA petei4SA dignidAd hA dereSO jeGUerekO1pe , hA ikAtU rUpi OikUAA ANete1vA hA ANeteqI4vA , ipOrA4vA hA ivAi1vA , tekOteve4 pehexgUe1iSA OikO ONOndivekUe1rA .',
 		original: 'Mayma yvypóra ou ko yvy ári iñapytĩʼỹre ha peteĩcha dignidad ha derecho jeguerekópe; ha ikatu rupi oikuaa añetéva ha añeteʼỹva, iporãva ha ivaíva, tekotevẽ pehenguéicha oiko oñondivekuéra.',
 	},
 	{
