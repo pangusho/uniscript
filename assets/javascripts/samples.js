@@ -1087,6 +1087,42 @@ const SAMPLE_LANGUAGES = [
 		original: 'Все люди рождаются свободными и равными в своём достоинстве и правах. Они наделены разумом и совестью и должны поступать в отношении друг друга в духе братства.',
 	},
 	{
+		code: 'so',
+		name: 'Somali',
+		notes: [
+			'<strong>Consonants:</strong> Stops remain phonemic without marking intervocalic lenition. Geminate consonants are doubled, including geminate <code>dh</code> (left single in Somali spelling) as <uni>dd</uni> (e.g., <code>gabadh</code>/<code>gabadha</code> → <uni>gAbA1d</uni>/<uni>gAbA1ddA</uni> “girl”/“the girl”). Underlying syllable-final <uni>m</uni>, <uni>k</uni>, and <uni>T</uni> are kept rather than neutralized to <uni>n</uni>, <uni>g</uni>, and <uni>D</uni> (e.g., <code>nin</code>/<code>niman</code> → <uni>nI1m</uni>/<uni>nImA1n</uni> “man”/“men”, <code>ilig</code>/<code>ilko</code> → <uni>I1lIk</uni>/<uni>IlkO1</uni> “tooth”/“teeth”, <code>gunud</code>/<code>guntay</code> → <uni>gUnU1T</uni>/<uni>gUnTAy</uni> “knot”/“tied a knot”); other surface assimilations across suffixes follow standard spelling. Predictable word-initial glottal stops are omitted, while medial and final <code>ʼ</code> are written <uni>q</uni> (e.g., <code>goʼ</code> → <uni>gO1q</uni> “cloth”, <code>laʼaan</code> → <uni>lAqAA1n</uni> “lack”).',
+			'<strong>Vowels:</strong> The back (−ATR, light) and front (+ATR, heavy) harmonic sets map onto Uniscript’s back and front vowel pairs (e.g., <code>bur</code> → <uni>bU1r</uni> “flour” vs. <uni>bu1r</uni> “club”, <code>cad</code> → <uni>GA1D</uni> “white” vs. <uni>Ga1D</uni> “piece”). Harmony applies across the entire orthographic word, so fused clitics take the same vowel set as their host, without spreading across spaces. Long vowels are doubled so every mora is visible. Diphthongs keep <uni>y</uni> and <uni>w</uni>, matching standard spelling (e.g., <code>diiday</code> → <uni>DiiDay</uni> “refused”), doubling the vowel in long-vowel diphthongs.',
+			'<strong>Pitch accent:</strong> <uni>1</uni> marks each high-pitched mora as pronounced in context—omitting <uni>1</uni> when an unfocused subject drops its tone, and reflecting grammatical tone shifts—while low morae stay unmarked. On long vowels and diphthongs, <uni>1</uni> on the first mora gives a falling tone and on the second gives a high tone (e.g., <code>ínan</code>/<code>inán</code> → <uni>I1nAm</uni>/<uni>InA1m</uni> “boy”/“girl”, <code>béer</code>/<code>beér</code> → <uni>bE1Er</uni>/<uni>bEE1r</uni> “liver”/“farm”, <code>náyl</code>/<code>naýl</code> → <uni>nA1yl</uni>/<uni>nAy1l</uni> “male lamb”/“female lamb”).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Somali / IPA',
+				items: [
+					['b', 'b'], ['c\n/ʕ/', 'G'], ['d', 'D'], ['dh\n/ɖ/', 'd'], ['f', 'f'],
+					['g', 'g'], ['h', 'h'], ['j\n/dʒ/', 'j'], ['k', 'k'], ['kh\n/x, χ/', 'K'],
+					['l', 'l'], ['m', 'm'], ['n', 'n'], ['q\n/q/', 'k1'], ['r', 'r'],
+					['s', 's'], ['sh\n/ʃ/', 'S'], ['t', 'T'], ['w', 'w'], ['x\n/ħ/', 'K1'],
+					['y', 'y'], ['ʼ\n/ʔ/', 'q'],
+				],
+			},
+			{
+				title: 'Vowels & pitch accent',
+				sourceLabel: 'Somali / IPA',
+				items: [
+					['a (−ATR)\n/ɑ/', 'A'], ['a (+ATR)\n/æ/', 'a'],
+					['e (−ATR)\n/ɛ/', 'E'], ['e (+ATR)\n/e/', 'e'],
+					['i (−ATR)\n/ɪ/', 'I'], ['i (+ATR)\n/i/', 'i'],
+					['o (−ATR)\n/ɔ/', 'O'], ['o (+ATR)\n/ɵ/', 'o'],
+					['u (−ATR)\n/ʊ/', 'U'], ['u (+ATR)\n/ʉ/', 'u'],
+					['high mora', '1', true],
+				],
+			},
+		],
+		sample: 'AADAnA1hA dammaanTii1s wU1K1UU dASAA IsAgO1O K1O1r Ah kA1nA sImA1n K1A1ggA SArA1fTA IyO K1Uk1UU1k1DA . wA1K1AA AllE , IlAAh , siiyay Ak1OO1n IyO wA1GyI , wA1AnA In k1O1f lA ArkAA k1O1fkA kAlE1 UlA1 dAk1mAA sI1 wAlAAlTInImO1 Ah .',
+		original: 'Aadanaha dhammaantiis wuxuu dhashaa isagoo xor ah kana siman xagga sharafta iyo xuquuqda. Waxaa Alle (Ilaah) siiyay aqoon iyo wacyi, waana in qof la arkaa qofka kale ula dhaqmaa si walaaltinimo ah.',
+	},
+	{
 		code: 'es',
 		name: 'Spanish',
 		notes: [
@@ -1296,6 +1332,43 @@ const SAMPLE_LANGUAGES = [
 		],
 		sample: 'mA1nU1s TA1xlAA2y gEE3z mAA mii qi3ssA3rA3 la1 sA3mEE2pAA4k gAn nAy gii3ADDi3sA3g la1 si3TTi1 . DAA3x mii hee3Dpo2l la1 mA1nooTAm , la1 kUUAr bA3Di3vA3D DOO3 gAn zUU4Ay jee3DDA3nAArom haa3x pA1rAAzOOrpAA4p .',
 		original: 'มนุษย์ทั้งหลายเกิดมามีอิสระและเสมอภาคกันในเกียรติศักดิ์และสิทธิ ต่างมีเหตุผลและมโนธรรม และควรปฏิบัติต่อกันด้วยเจตนารมณ์แห่งภราดรภาพ',
+	},
+	{
+		code: 'bo',
+		name: 'Tibetan',
+		notes: [
+			'This transcription stays close to Tibetan spelling while dropping silent letters that no longer affect pronunciation in Standard (Lhasa) Tibetan.',
+			'<strong>Tones:</strong> No vowel tone marks are used. Consonants with a bottom stem or an underdot <uni>3</uni> are high; all others are low. The onset’s first consonant sets high vs. low tone, and a high coda gives a falling tone (open syllables and low codas stay level or rising).',
+			'<strong>Onsets:</strong> Silent prefixes and superscripts are dropped. Vowel-initial syllables always start with <uni>q</uni> or <uni>q3</uni>. After stops and affricates, <uni>q</uni> marks aspiration (<code>བོད</code> → <uni>bqOt</uni> “Tibet”), and the aspiration stays invariant inside words and particles. Irregular spellings follow pronunciation: <code>ཟླ</code> → <uni>d</uni>, lenited non-initial <code>བ</code>/<code>བོ</code> → <uni>w</uni> (<code>ཟླ་བ</code> → <uni>dAwA</uni> “moon”), and <code>དབ</code> → <uni>w3</uni> with /a/, <uni>q3</uni> before other vowels (<code>དབུས</code> → <uni>q3Us</uni> “center”), or <uni>y3</uni>/<uni>r3</uni> in <code>དབྱ</code>/<code>དབྲ</code>.',
+			'<strong>Medials:</strong> Subjoined <code>ཡ</code> stays <uni>y</uni> after velars (<uni>ky</uni>/<uni>kqy</uni>/<uni>gy</uni>/<uni>gqy</uni> /c, cʰ/) and labials (<uni>py</uni>/<uni>pqy</uni>/<uni>by</uni>/<uni>bqy</uni> /tɕ, tɕʰ/; <uni>my</uni>/<uni>m3y</uni> /ɲ/). Subjoined <code>ར</code> stays <uni>r</uni> on stops (<uni>kr</uni>/<uni>kqr</uni>/<uni>gr</uni>/<uni>gqr</uni>, and likewise <uni>tr</uni>, <uni>pr</uni>, for /ʈ, ʈʰ/) and in <code>ཧྲ</code> → <uni>hr</uni> (/ʂ/), dropping where silent (e.g., <code>སྲ</code> → <uni>s</uni>, <code>སྨྲ</code> → <uni>m3</uni>). <code>ལྷ</code> (/ɬ/) is flipped to <uni>hl</uni> so the high consonant comes first. Silent subjoined <code>ཝ</code> is dropped (e.g., <code>ཚྭ</code> → <uni>TqA</uni> “salt”).',
+			'<strong>Codas:</strong> Stops are written as high <uni>k</uni>, <uni>t</uni>, <uni>p</uni> (dropping silent post-suffix <code>ས</code>); <code>ས</code> is high <uni>s</uni>; nasals and liquids are low <uni>x</uni>, <uni>n</uni>, <uni>m</uni>, <uni>r</uni>, <uni>l</uni>; and silent final <code>འ</code> is dropped (<code>དགའ</code> → <uni>gA</uni>). Add <uni>3</uni> when a post-suffix gives a falling tone: <code>-ངས</code> → <uni>x3</uni>, <code>-མས</code> → <uni>m3</uni>, and dropped historical <code>-ད</code> on final <uni>n</uni>/<uni>r</uni>/<uni>l</uni> (e.g., <code>ཕྱིན</code> → <uni>pqyin3</uni> “went”, from <code>ཕྱིནད</code>). Coalesced genitive <code>འི</code> is written <uni>y</uni> (<code>པའི</code> → <uni>pAy</uni>), keeping one vowel per syllable. Final <uni>t</uni>, <uni>n</uni>/<uni>n3</uni>, <uni>l</uni>/<uni>l3</uni>, <uni>s</uni>, and <uni>y</uni> front <uni>A</uni>, <uni>O</uni>, <uni>U</uni> to /ɛ, ø, y/.',
+			'<strong>Syllable boundaries:</strong> Insert an unspaced <uni>,</uni> before a multi-consonant onset after a vowel (<code>ལོ་རྒྱུས</code> → <uni>lO,gyUs</uni> “history”; contrast <code>བོད་རིགས</code> → <uni>bqOtrik</uni> “Tibetan”). Pronounced historical prefixes inside compounds are written as the preceding coda (<code>རྒྱ་མཚོ</code> → <uni>gyAmTqO</uni> “ocean”, <code>བཅུ་གསུམ</code> → <uni>cUksUm</uni> “thirteen”).',
+		],
+		tables: [
+			{
+				title: 'Consonants',
+				sourceLabel: 'Tibetan / IPA',
+				items: [
+					['ཀ\nhigh /k/', 'k'], ['ཁ\nhigh /kʰ/', 'kq'], ['ག\nlow /kʰ/', 'gq'], ['སྒ, དག…\nlow /k/', 'g'], ['ང\nlow /ŋ/', 'x'], ['སྔ…\nhigh /ŋ/', 'x3'],
+					['ཅ\nhigh /tɕ/', 'c'], ['ཆ\nhigh /tɕʰ/', 'cq'], ['ཇ\nlow /tɕʰ/', 'jq'], ['རྗ, མཇ…\nlow /tɕ/', 'j'], ['ཉ\nlow /ɲ/', 'N'], ['སྙ…\nhigh /ɲ/', 'N3'],
+					['ཏ\nhigh /t/', 't'], ['ཐ\nhigh /tʰ/', 'tq'], ['ད\nlow /tʰ/', 'dq'], ['བད, རྡ…\nlow /t/', 'd'], ['ན\nlow /n/', 'n'], ['སྣ…\nhigh /n/', 'n3'],
+					['པ\nhigh /p/', 'p'], ['ཕ\nhigh /pʰ/', 'pq'], ['བ\nlow /pʰ/', 'bq'], ['སྦ, འབ…\nlow /p/', 'b'], ['མ\nlow /m/', 'm'], ['སྨ…\nhigh /m/', 'm3'],
+					['ཙ\nhigh /ts/', 'T'], ['ཚ\nhigh /tsʰ/', 'Tq'], ['ཛ\nlow /tsʰ/', 'Dq'], ['འཛ, རྫ…\nlow /ts/', 'D'], ['ཝ\nlow /w/', 'w'], ['དབ-\nhigh /w/', 'w3'],
+					['ཞ\nlow /ɕ/', 'Z'], ['ཟ\nlow /s/', 'z'], ['འ\nlow /ʔ/', 'q'], ['ཡ\nlow /j/', 'y'], ['གཡ, དབྱ\nhigh /j/', 'y3'],
+					['ར\nlow /ɹ/', 'r'], ['དབྲ\nhigh /ɹ/', 'r3'], ['ལ\nlow /l/', 'l'], ['བླ…\nhigh /l/', 'l3'], ['ཤ\nhigh /ɕ/', 'S'], ['ས\nhigh /s/', 's'],
+					['ཧ\nhigh /h/', 'h'], ['ཨ\nhigh /ʔ/', 'q3'],
+				],
+			},
+			{
+				title: 'Vowels (shown on ཀ)',
+				sourceLabel: 'Tibetan / IPA',
+				items: [
+					['ཀ\n/a, ɛ/', 'A'], ['ཀི\n/i/', 'i'], ['ཀུ\n/u, y/', 'U'], ['ཀེ\n/e/', 'e'], ['ཀོ\n/o, ø/', 'O'],
+				],
+			},
+		],
+		sample: 'grOwA miy rikgyUt yOx3 lA kyes TAm Nit nAs cqe,tqOx3 dqAx , tqOptqAx gqi rAxw3Ax drAN3Am dqU yOt lA , kqOxTqOr rAxbqyUx gqi l3OTAl dqAx sAmTqUl zAxpO dOnpAy qOsbqAp kyAx yOt . dqeZin pqAnTqUn cik gqis cik lA bqUpUn gqyi dUSes DinpAy bqyA,pyOt kyAx lAklen tAr gOspA yin .',
+		original: 'འགྲོ་བ་མིའི་རིགས་རྒྱུད་ཡོངས་ལ་སྐྱེས་ཙམ་ཉིད་ནས་ཆེ་མཐོངས་དང༌། ཐོབ་ཐང་གི་རང་དབང་འདྲ་མཉམ་དུ་ཡོད་ལ། ཁོང་ཚོར་རང་བྱུང་གི་བློ་རྩལ་དང་བསམ་ཚུལ་བཟང་པོ་འདོན་པའི་འོས་བབས་ཀྱང་ཡོད། དེ་བཞིན་ཕན་ཚུན་གཅིག་གིས་གཅིག་ལ་བུ་སྤུན་གྱི་འདུ་ཤེས་འཛིན་པའི་བྱ་སྤྱོད་ཀྱང་ལག་ལེན་བསྟར་དགོས་པ་ཡིན༎',
 	},
 	{
 		code: 'to',
